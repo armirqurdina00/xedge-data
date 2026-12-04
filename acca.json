@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:41:16+00:00",
+ "generatedAt": "2026-12-04T15:05:12+00:00",
  "slips": [
   {
    "id": "2026-12-04-acca",
@@ -61,10 +61,8 @@
      "result": "pending",
      "score": "",
      "points": [
-      "Telstar: xG 1.37 / xGA 1.84 overall; at home 1.76 / 1.54. Groningen: 1.75 / 1.63 overall; away 1.27 / 2.07. League average 1.81 home, 1.47 away.",
-      "Expected goals 2.01–1.33 (venue) and 1.51–1.76 (overall): O2.5 65% and 63%. football-data.co.uk xG is much higher (Telstar home 1.92 / 1.94, Groningen away 1.78 / 2.47) and gives 87%.",
-      "Counts: Telstar home over in 7 of 7 (13-20 goals); Groningen away 5 of 6 (16-14), 12 of 14 overall, scored in all 14, one clean sheet.",
-      "News: Groningen without Csinger (centre-back), Hernes, Janse and Jeng; winless in six with no clean sheet. Telstar have no confirmed absentees."
+      "football-data.co.uk xG is much higher (Telstar home 1.92 / 1.94, Groningen away 1.78 / 2.47) and gives 87%.",
+      "Groningen scored in all 14 games with one clean sheet, and are winless in six with no clean sheet."
      ],
      "against": "FootyStats alone puts it just under break-even; the two xG sources disagree by 1.6 goals; Telstar scored once in their last two; the price shortened to 1.50; a relegation game can be cagey.",
      "stats": {
@@ -75,9 +73,78 @@
       "leagueHome": 1.81,
       "leagueAway": 1.47,
       "model": 65.0,
+      "modelOverall": 63.0,
       "expHome": 2.01,
       "expAway": 1.33
-     }
+     },
+     "record": [
+      {
+       "team": "Telstar",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 7,
+       "goalsFor": 13,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Groningen",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 16,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Groningen",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 12,
+       "of": 14,
+       "goalsFor": null,
+       "goalsAgainst": null
+      }
+     ],
+     "news": [
+      {
+       "team": "Telstar",
+       "player": "",
+       "role": "",
+       "status": "no confirmed absentees"
+      },
+      {
+       "team": "Groningen",
+       "player": "Csinger",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Groningen",
+       "player": "Hernes",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Groningen",
+       "player": "Janse",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Groningen",
+       "player": "Jeng",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "FootyStats alone puts it just under break-even",
+      "The two xG sources disagree by 1.6 goals",
+      "Telstar scored once in their last two",
+      "The price shortened to 1.50",
+      "A relegation game can be cagey"
+     ]
     },
     {
      "n": "2",
@@ -92,10 +159,7 @@
      "result": "pending",
      "score": "",
      "points": [
-      "Helmond: xG 1.42 / xGA 1.85 overall; at home 1.51 / 1.85. Jong Utrecht: 1.63 / 1.84 overall; away 1.69 / 1.93. League average 1.73 home, 1.55 away.",
-      "Expected goals 1.69–2.02 (venue) and 1.68–1.74 (overall): O2.5 72% and 66%.",
-      "Counts: Helmond home over in 6 of 9 (21-15), no clean sheet in 16 games; Jong Utrecht away over in 7 of 8 (12-20), both teams scored in all 8.",
-      "News: nothing verified for either side."
+      "Helmond have no clean sheet in 16 games; both teams scored in all 8 of Jong Utrecht's away games."
      ],
      "against": "the midpoint (69%) is at break-even; 18th v 19th can tighten up; reserve sides change with first-team call-ups; no team news.",
      "stats": {
@@ -106,9 +170,50 @@
       "leagueHome": 1.73,
       "leagueAway": 1.55,
       "model": 72.0,
+      "modelOverall": 66.0,
       "expHome": 1.69,
       "expAway": 2.02
-     }
+     },
+     "record": [
+      {
+       "team": "Helmond Sport",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 21,
+       "goalsAgainst": 15
+      },
+      {
+       "team": "Jong Utrecht",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 12,
+       "goalsAgainst": 20
+      }
+     ],
+     "news": [
+      {
+       "team": "Helmond Sport",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Jong Utrecht",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The midpoint (69%) is at break-even",
+      "18th v 19th can tighten up",
+      "Reserve sides change with first-team call-ups",
+      "No team news"
+     ]
     },
     {
      "n": "3",
@@ -123,10 +228,7 @@
      "result": "pending",
      "score": "",
      "points": [
-      "Pisa: xG 1.81 / xGA 1.39 overall; at home 1.77 / 1.34. Sampdoria: 1.52 / 1.36 overall; away 1.46 / 1.23. League average 1.57 home, 1.43 away.",
-      "Expected goals 1.38–1.37 (venue) and 1.72–1.34 (overall): BTTS 56% and 61%.",
-      "Counts: Pisa home BTTS 6 of 7 with no clean sheet; Sampdoria away 5 of 8, one clean sheet, one blank in their last five away.",
-      "News: Pisa without striker Petagna plus four others; Sampdoria without first-choice keeper Vindahl, Delli Carri (suspended) and four others."
+      "Pisa have no clean sheet at home; Sampdoria have one clean sheet away and one blank in their last five away."
      ],
      "against": "Sampdoria average 0.88 goals away; both attacks are depleted; the venue calculation is exactly at break-even.",
      "stats": {
@@ -137,9 +239,67 @@
       "leagueHome": 1.57,
       "leagueAway": 1.43,
       "model": 56.0,
+      "modelOverall": 61.0,
       "expHome": 1.38,
       "expAway": 1.37
-     }
+     },
+     "record": [
+      {
+       "team": "Pisa",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": null,
+       "goalsAgainst": null
+      },
+      {
+       "team": "Sampdoria",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": null,
+       "goalsAgainst": null
+      }
+     ],
+     "news": [
+      {
+       "team": "Pisa",
+       "player": "Petagna",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Pisa",
+       "player": "4 others",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sampdoria",
+       "player": "Vindahl",
+       "role": "first-choice keeper",
+       "status": "out"
+      },
+      {
+       "team": "Sampdoria",
+       "player": "Delli Carri",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Sampdoria",
+       "player": "4 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Sampdoria average 0.88 goals away",
+      "Both attacks are depleted",
+      "The venue calculation is exactly at break-even"
+     ]
     },
     {
      "n": "4",
@@ -154,10 +314,8 @@
      "result": "pending",
      "score": "",
      "points": [
-      "Sheffield Utd: xG 1.39 / xGA 1.45 overall; at home 1.54 / 1.35. West Ham: 2.02 / 1.17 overall (best in the league on both); away 1.88 / 1.25. League average 1.64 home, 1.37 away.",
-      "Expected goals 1.18–1.85 (venue) and 1.18–1.78 (overall): O2.5 58% and 57%; about 54% after scaling xG down to the league's actual goals.",
-      "Counts: West Ham away over in 6 of 9 (19-13); Sheffield Utd home 4 of 9 (14-8).",
-      "News: West Ham without Bowen (9 goals, 8 assists) until 2027, plus Walker-Peters and Areola; Sheffield Utd without Peck (suspended), Seriki, Doherty and Rothwell."
+      "West Ham's xG and xGA are the best in the league overall (2.02 / 1.17).",
+      "The model falls to about 54% after scaling xG down to the league's actual goals."
      ],
      "against": "West Ham's three games under Scott Parker finished 1-1, 0-1, 1-0; Bowen's absence removes much of the attack behind their xG; Sheffield Utd's home games go over less than half the time. Estimate cut to 53%.",
      "stats": {
@@ -168,9 +326,80 @@
       "leagueHome": 1.64,
       "leagueAway": 1.37,
       "model": 58.0,
+      "modelOverall": 57.0,
       "expHome": 1.18,
       "expAway": 1.85
-     }
+     },
+     "record": [
+      {
+       "team": "Sheffield Utd",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 9,
+       "goalsFor": 14,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "West Ham",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 19,
+       "goalsAgainst": 13
+      }
+     ],
+     "news": [
+      {
+       "team": "Sheffield Utd",
+       "player": "Peck",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Sheffield Utd",
+       "player": "Seriki",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sheffield Utd",
+       "player": "Doherty",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sheffield Utd",
+       "player": "Rothwell",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Ham",
+       "player": "Bowen",
+       "role": "9 goals, 8 assists",
+       "status": "out until 2027"
+      },
+      {
+       "team": "West Ham",
+       "player": "Walker-Peters",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Ham",
+       "player": "Areola",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "West Ham's three games under Scott Parker finished 1-1, 0-1, 1-0",
+      "Bowen's absence removes much of the attack behind their xG",
+      "Sheffield Utd's home games go over less than half the time",
+      "Estimate cut to 53%"
+     ]
     }
    ],
    "rejected": [
