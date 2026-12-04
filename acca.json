@@ -1,0 +1,150 @@
+{
+ "generatedAt": "2026-12-04T12:20:13+00:00",
+ "slips": [
+  {
+   "id": "2026-12-04-acca",
+   "date": "2026-12-04",
+   "mode": "open",
+   "target": null,
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 7.43,
+   "hitProb": 14.6,
+   "impliedProb": 13.5,
+   "confidence": 60,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "About 65 matches with usable stats and a Bet365 price."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 18,
+     "max": 30,
+     "why": "xG and xGA for every leg from FootyStats, checked on the league pages; a second xG source only for Telstar v Groningen (7). Venue splits on 6–9 games (5). BTTS and over counts on 6–9 venue games, 13–18 overall (6)."
+    },
+    {
+     "name": "Team news",
+     "score": 6,
+     "max": 20,
+     "why": "Injuries and probable line-ups for Telstar v Groningen, Pisa v Sampdoria and Sheffield Utd v West Ham; nothing verified for Helmond v Jong Utrecht; no confirmed line-ups."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly FootyStats; football-data.co.uk xG as a second source for one leg; team news from club and press reports."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand (betexplorer and the API feed), read about 9 hours before kick-off."
+    }
+   ],
+   "whyTotal": "about 65 matches were researched across four regions and none clearly beats its price. These four are the ones where xG and the venue records both sit at or slightly above break-even, each by 1–2 points, so the slip stops at four. No leg qualifies as a value leg; treat the slip as about fair.",
+   "pricesNote": "Prices: re-read on betexplorer at 11:20 CET. Telstar v Groningen O2.5 had moved from 1.53 (feed) to 1.50 (updated 11:14 today). Helmond 1.44 (row from 3 Dec 18:03), Pisa BTTS 1.80 and Sheffield Utd O2.5 1.91 (rows from 30 Nov) match the feed. Check all four before placing.",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "20:00",
+     "home": "Telstar",
+     "away": "Groningen",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.5,
+     "est": 68.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Telstar: xG 1.37 / xGA 1.84 overall; at home 1.76 / 1.54. Groningen: 1.75 / 1.63 overall; away 1.27 / 2.07. League average 1.81 home, 1.47 away.",
+      "Expected goals 2.01–1.33 (venue) and 1.51–1.76 (overall): O2.5 65% and 63%. football-data.co.uk xG is much higher (Telstar home 1.92 / 1.94, Groningen away 1.78 / 2.47) and gives 87%.",
+      "Counts: Telstar home over in 7 of 7 (13-20 goals); Groningen away 5 of 6 (16-14), 12 of 14 overall, scored in all 14, one clean sheet.",
+      "News: Groningen without Csinger (centre-back), Hernes, Janse and Jeng; winless in six with no clean sheet. Telstar have no confirmed absentees."
+     ],
+     "against": "FootyStats alone puts it just under break-even; the two xG sources disagree by 1.6 goals; Telstar scored once in their last two; the price shortened to 1.50; a relegation game can be cagey."
+    },
+    {
+     "n": "2",
+     "kickoff": "20:00",
+     "home": "Helmond Sport",
+     "away": "Jong Utrecht",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.44,
+     "est": 71.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Helmond: xG 1.42 / xGA 1.85 overall; at home 1.51 / 1.85. Jong Utrecht: 1.63 / 1.84 overall; away 1.69 / 1.93. League average 1.73 home, 1.55 away.",
+      "Expected goals 1.69–2.02 (venue) and 1.68–1.74 (overall): O2.5 72% and 66%.",
+      "Counts: Helmond home over in 6 of 9 (21-15), no clean sheet in 16 games; Jong Utrecht away over in 7 of 8 (12-20), both teams scored in all 8.",
+      "News: nothing verified for either side."
+     ],
+     "against": "the midpoint (69%) is at break-even; 18th v 19th can tighten up; reserve sides change with first-team call-ups; no team news."
+    },
+    {
+     "n": "3",
+     "kickoff": "20:30",
+     "home": "Pisa",
+     "away": "Sampdoria",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.8,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Pisa: xG 1.81 / xGA 1.39 overall; at home 1.77 / 1.34. Sampdoria: 1.52 / 1.36 overall; away 1.46 / 1.23. League average 1.57 home, 1.43 away.",
+      "Expected goals 1.38–1.37 (venue) and 1.72–1.34 (overall): BTTS 56% and 61%.",
+      "Counts: Pisa home BTTS 6 of 7 with no clean sheet; Sampdoria away 5 of 8, one clean sheet, one blank in their last five away.",
+      "News: Pisa without striker Petagna plus four others; Sampdoria without first-choice keeper Vindahl, Delli Carri (suspended) and four others."
+     ],
+     "against": "Sampdoria average 0.88 goals away; both attacks are depleted; the venue calculation is exactly at break-even."
+    },
+    {
+     "n": "4",
+     "kickoff": "21:00",
+     "home": "Sheffield Utd",
+     "away": "West Ham",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.91,
+     "est": 53.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Sheffield Utd: xG 1.39 / xGA 1.45 overall; at home 1.54 / 1.35. West Ham: 2.02 / 1.17 overall (best in the league on both); away 1.88 / 1.25. League average 1.64 home, 1.37 away.",
+      "Expected goals 1.18–1.85 (venue) and 1.18–1.78 (overall): O2.5 58% and 57%; about 54% after scaling xG down to the league's actual goals.",
+      "Counts: West Ham away over in 6 of 9 (19-13); Sheffield Utd home 4 of 9 (14-8).",
+      "News: West Ham without Bowen (9 goals, 8 assists) until 2027, plus Walker-Peters and Areola; Sheffield Utd without Peck (suspended), Seriki, Doherty and Rothwell."
+     ],
+     "against": "West Ham's three games under Scott Parker finished 1-1, 0-1, 1-0; Bowen's absence removes much of the attack behind their xG; Sheffield Utd's home games go over less than half the time. Estimate cut to 53%."
+    }
+   ],
+   "rejected": [
+    "Oss v Almere City O2.5 (1.44): model 72% against 69.4%, but Oss score 2.25 a game at home on 1.24 xG. Next in line.",
+    "Energie Cottbus v Osnabrück O2.5 (1.62): xG says 66%, but Osnabrück scored in one of their last five and are 2 of 6 over away.",
+    "RKC Waalwijk v Jong AZ BTTS & O2.5 (1.67): at break-even, and RKC have an interim coach for the first time.",
+    "Bologna v Roma BTTS (1.75): model 59% against 57.1%, but Roma keep a clean sheet in half their games and FootyStats xG runs above actual goals in Serie A.",
+    "Annecy W1 v Laval (2.10) and Alavés W1 v Espanyol (1.95): both land on break-even once the overall figures are used.",
+    "Dumbarton v Stranraer W2 (1.83): Stranraer are 5-1-1 away with 20-7 goals, but xG gives only 53% and there is no league xG average or team news.",
+    "Al Shahaniya v Al-Gharafa W2 (1.67): 68% on venue xG, 57% on overall; Gharafa's away figures rest on three games, two of them defeats.",
+    "West Ham W2 (2.25): xG gives 52%, but one win in seven and no Bowen.",
+    "Roma W2 (1.70), PSG W2 (1.45), Slavia W2 (1.55), Salzburg W2 (1.75), Duisburg W1 (1.70), Dijon W1 (1.75), Pisa W1 (1.85), NEOM W1 (1.62), Al-Ittihad W2 (1.70): xG puts every one below its break-even.",
+    "Galatasaray v Rizespor BTTS (1.53): fair at best; Osimhen out and Rizespor concede 0.71 a game away.",
+    "Shakhtar v Kryvbas goals: Shakhtar's last five home games were 0-0, 2-0, 0-0, 1-1, 0-0.",
+    "Israel Liga Leumit (Ra'anana W2 1.73, Kiryat Yam v Afula O2.5 1.57): no xG exists for the league and no venue goal splits were available.",
+    "Serie C, Villarreal B v Alcorcón, Belgian Cup ties: no current data, or kick-off date unconfirmed."
+   ]
+  }
+ ],
+ "record": null
+}
