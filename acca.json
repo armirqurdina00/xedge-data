@@ -1,6 +1,219 @@
 {
- "generatedAt": "2026-12-05T22:24:11+00:00",
+ "generatedAt": "2026-12-05T22:52:41+00:00",
  "slips": [
+  {
+   "id": "2026-12-06-acca",
+   "date": "2026-12-06",
+   "mode": "open",
+   "target": null,
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 3.8,
+   "hitProb": 28.6,
+   "impliedProb": 26.3,
+   "confidence": 58,
+   "confidenceParts": [],
+   "whyTotal": "of 57 matches modelled, only these two legs were still above break-even after team news. The third candidate (Castellón) shortened to 1.69 and dropped below fair, and every other leg ranked at 1.00 or under, so a third leg would only lower the hit probability. Value leg: Lazio (55% against a 51.3% break-even). Plzen v Teplice BTTS is less than a point above break-even.",
+   "pricesNote": "Prices: Bet365 rows on betexplorer, read about 22:30 CET on Saturday. They will move overnight; check before placing.",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "15:00",
+     "home": "Lazio",
+     "away": "Atalanta",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 55.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Lazio are top and unbeaten (11-2-0, 30-10), with no midweek game before the derby on 13 December.",
+      "Atalanta's away xGA of 2.31 is the second worst in Serie A and their first-choice goalkeeper is out until 2027; their last five include 4-4 v Inter and 0-3 v Parma.",
+      "Atalanta travel to Riga in the Conference League on Thursday."
+     ],
+     "against": "Lazio's 30 goals come from about 20 xG, so their results run ahead of the numbers; both regular full-backs and a centre-back are out; Atalanta won the last meeting 2-0 and Lazio have one win in their last seven home league games against them; sources disagree on Atalanta's away record (2-1-3 or 3-1-3).",
+     "stats": {
+      "homeXg": 1.61,
+      "homeXga": 1.22,
+      "awayXg": 1.16,
+      "awayXga": 2.31,
+      "leagueHome": 1.67,
+      "leagueAway": 1.52,
+      "model": 67.0,
+      "modelOverall": 55.0,
+      "expHome": 2.23,
+      "expAway": 0.93
+     },
+     "record": [
+      {
+       "team": "Lazio",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 13,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Atalanta",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 8,
+       "goalsAgainst": 10
+      }
+     ],
+     "news": [
+      {
+       "team": "Lazio",
+       "player": "Nuno Tavares",
+       "role": "left-back",
+       "status": "out"
+      },
+      {
+       "team": "Lazio",
+       "player": "Marusic",
+       "role": "full-back",
+       "status": "out"
+      },
+      {
+       "team": "Lazio",
+       "player": "Sutalo",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Lazio",
+       "player": "Taylor",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Carnesecchi",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Hien",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Raspadori",
+       "role": "forward",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Kossounou",
+       "role": "centre-back",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Lazio's 30 goals come from about 20 xG, so their results run ahead of the numbers",
+      "Both regular full-backs and a centre-back are out",
+      "Atalanta won the last meeting 2-0 and Lazio have one win in their last seven home league games against them",
+      "Sources disagree on Atalanta's away record (2-1-3 or 3-1-3)"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "15:00",
+     "home": "Plzen",
+     "away": "Teplice",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.95,
+     "est": 52.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Plzen have conceded in 7 of 8 home league games (13 against) and are only 2-3-3 at home; Teplice have won 5 of 7 away and scored in 5 of them.",
+      "Teplice's away xGA of 2.18 is among the worst in the league, so Plzen should score; the August meeting finished 5-5.",
+      "Bet365's 1.95 is the highest BTTS price on betexplorer; most books are 1.81 to 1.88."
+     ],
+     "against": "Plzen have not scored in their last two (0-0 at Brno, 0-3 at Zlín in the cup); they go to Bournemouth in the Europa League on Thursday and may rotate; Teplice have two suspended and kept the other side out in 3 of 7 away games; Plzen's team news was not found; Czech xG on FootyStats is inflated.",
+     "stats": {
+      "homeXg": 1.79,
+      "homeXga": 1.4,
+      "awayXg": 1.43,
+      "awayXga": 2.18,
+      "leagueHome": 1.73,
+      "leagueAway": 1.42,
+      "model": 68.0,
+      "modelOverall": 68.0,
+      "expHome": 2.26,
+      "expAway": 1.41
+     },
+     "record": [
+      {
+       "team": "Plzen",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 13,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Teplice",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 12,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "Plzen",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Teplice",
+       "player": "Bilek",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Teplice",
+       "player": "Riznic",
+       "role": "",
+       "status": "suspended"
+      }
+     ],
+     "risks": [
+      "Plzen have not scored in their last two (0-0 at Brno, 0-3 at Zlín in the cup)",
+      "They go to Bournemouth in the Europa League on Thursday and may rotate",
+      "Teplice have two suspended and kept the other side out in 3 of 7 away games",
+      "Plzen's team news was not found",
+      "Czech xG on FootyStats is inflated"
+     ]
+    }
+   ],
+   "rejected": [
+    "Castellón W1 v Almería (now 1.69): the model says 61% and the market 55%, but the price shortened from 1.73, Almería are top, unbeaten in 13 and rested their whole first XI in the cup. About 0.96 of the price.",
+    "Getafe v Valencia BTTS (2.20): ranks first on paper only because the halfway pull lifts it to the league rate; both sides are low scoring (Getafe 8 in 7 at home, Valencia 6 in 6 away) and Valencia won the last three meetings 7-0.",
+    "Pogon v Gornik O2.5 (1.95), Radomiak v Raków O2.5 (1.57), Piast v Jagiellonia O2.5 (1.53): FootyStats' Polish xG is about 16% above actual goals; scaled down, none beats its price, and no team news was found.",
+    "Famalicão W1 (2.00): 1.02 on xG, but 4 goals in 5 home games and a 0-4 defeat on Monday.",
+    "HamKam v Sandefjord O2.5 (1.67): fair on 14-game splits, but both are just above the play-off place with one round left and a draw suits both.",
+    "Dortmund W2 (1.62), Twente W2 (1.60), Real Madrid W2 (1.55), Atlético W1 (1.57), Juventus W1 (1.42), Stuttgart W2 (1.83), Arsenal W2 (1.95): all at or below fair on xG, and each has a European game in midweek or key absentees.",
+    "Gençlerbirliği W1 (1.44), Tromsø W1 (1.55), Vojvodina W1 (1.48), Celje W1 (1.45), Ferencváros W2 (1.42): xG puts each well below its price.",
+    "Marseille v Nice O2.5 (1.53), Rennes v Brest O2.5 (1.62), Ajax v Utrecht BTTS (1.53), ADO v Excelsior O2.5 (1.67): good match counts, but after the halfway pull each lands 1 to 3 points under break-even."
+   ]
+  },
   {
    "id": "2026-12-05-acca",
    "date": "2026-12-05",
