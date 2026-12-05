@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:57:47+00:00",
+ "generatedAt": "2026-12-05T23:07:05+00:00",
  "slips": [
   {
    "id": "2026-12-06-acca",
@@ -217,6 +217,488 @@
    ]
   },
   {
+   "id": "2026-12-06-acca-2",
+   "date": "2026-12-06",
+   "mode": "target",
+   "target": 20.0,
+   "variant": "20x",
+   "label": "20x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 21.03,
+   "hitProb": 4.7,
+   "impliedProb": 4.8,
+   "confidence": 58,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "Prices: Bet365 rows on betexplorer, read between 22:30 and 00:30 CET on Saturday night. They will move; check before placing.",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "15:00",
+     "home": "Lazio",
+     "away": "Atalanta",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 55.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Lazio are top and unbeaten (11-2-0, 30-10), with no midweek game before the derby on 13 December.",
+      "Atalanta's away xGA of 2.31 is the second worst in Serie A and their first-choice goalkeeper is out; they go to Riga in the Conference League on Thursday."
+     ],
+     "against": "Lazio's 30 goals come from about 20 xG; both regular full-backs and a centre-back are out; Atalanta won the last meeting 2-0 and Lazio have one win in their last seven home league games against them.",
+     "stats": {
+      "homeXg": 1.61,
+      "homeXga": 1.22,
+      "awayXg": 1.16,
+      "awayXga": 2.31,
+      "leagueHome": 1.67,
+      "leagueAway": 1.52,
+      "model": 67.0,
+      "modelOverall": 55.0,
+      "expHome": 2.23,
+      "expAway": 0.93
+     },
+     "record": [
+      {
+       "team": "Lazio",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 13,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Atalanta",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 8,
+       "goalsAgainst": 10
+      }
+     ],
+     "news": [
+      {
+       "team": "Lazio",
+       "player": "Nuno Tavares",
+       "role": "left-back",
+       "status": "out"
+      },
+      {
+       "team": "Lazio",
+       "player": "Marusic",
+       "role": "full-back",
+       "status": "out"
+      },
+      {
+       "team": "Lazio",
+       "player": "Sutalo",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Lazio",
+       "player": "Taylor",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Carnesecchi",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Hien",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Raspadori",
+       "role": "forward",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Kossounou",
+       "role": "centre-back",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Lazio's 30 goals come from about 20 xG",
+      "Both regular full-backs and a centre-back are out",
+      "Atalanta won the last meeting 2-0 and Lazio have one win in their last seven home league games against them"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "15:00",
+     "home": "Plzen",
+     "away": "Teplice",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.95,
+     "est": 52.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Plzen have conceded in 7 of 8 home league games and are 2-3-3 there; Teplice have won 5 of 7 away; the August meeting finished 5-5.",
+      "Bet365's 1.95 is the highest BTTS price on betexplorer (most books 1.81 to 1.88)."
+     ],
+     "against": "Plzen have not scored in their last two; Bournemouth away in the Europa League on Thursday, so rotation is likely; Teplice have two suspended and three away games without both scoring; Plzen's team news was not found.",
+     "stats": {
+      "homeXg": 1.79,
+      "homeXga": 1.4,
+      "awayXg": 1.43,
+      "awayXga": 2.18,
+      "leagueHome": 1.73,
+      "leagueAway": 1.42,
+      "model": 68.0,
+      "modelOverall": 68.0,
+      "expHome": 2.26,
+      "expAway": 1.41
+     },
+     "record": [
+      {
+       "team": "Plzen",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 13,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Teplice",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 12,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "Plzen",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Teplice",
+       "player": "Bilek",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Teplice",
+       "player": "Riznic",
+       "role": "",
+       "status": "suspended"
+      }
+     ],
+     "risks": [
+      "Plzen have not scored in their last two",
+      "Bournemouth away in the Europa League on Thursday, so rotation is likely",
+      "Teplice have two suspended and three away games without both scoring",
+      "Plzen's team news was not found"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "16:15",
+     "home": "Castellón",
+     "away": "Almeria",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.69,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Castellón have conceded once in six home games and five goals in 15 overall; their only league defeat was 0-1 at Andorra.",
+      "Almeria's points run ahead of their numbers: top of the table on an overall xG of 1.34 against xGA of 1.58, and an away xGA of 1.92."
+     ],
+     "against": "priced about 2 points under fair after shortening from 1.73; Almeria are unbeaten in 13 with five away wins and rested all eleven starters in the cup; Castellón have drawn 2 of 6 at home and 2 of their last 4.",
+     "stats": {
+      "homeXg": 1.52,
+      "homeXga": 1.03,
+      "awayXg": 1.08,
+      "awayXga": 1.92,
+      "leagueHome": 1.61,
+      "leagueAway": 1.29,
+      "model": 60.0,
+      "modelOverall": 63.0,
+      "expHome": 1.81,
+      "expAway": 0.86
+     },
+     "record": [
+      {
+       "team": "Castellón",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 6,
+       "goalsFor": 14,
+       "goalsAgainst": 1
+      },
+      {
+       "team": "Almeria",
+       "games": "away",
+       "market": "W2",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 12,
+       "goalsAgainst": 7
+      }
+     ],
+     "news": [
+      {
+       "team": "Castellón",
+       "player": "Fran Castillo",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Castellón",
+       "player": "Brignani",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Castellón",
+       "player": "Rodrigo Rêgo",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Castellón",
+       "player": "Pablo Santiago",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Almeria",
+       "player": "Pulido",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Almeria",
+       "player": "Ely",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Almeria",
+       "player": "Miguel de la Fuente",
+       "role": "striker",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Priced about 2 points under fair after shortening from 1.73",
+      "Almeria are unbeaten in 13 with five away wins and rested all eleven starters in the cup",
+      "Castellón have drawn 2 of 6 at home and 2 of their last 4"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "19:15",
+     "home": "Ham-Kam",
+     "away": "Sandefjord",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.67,
+     "est": 58.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "The only leg with a full-season sample: 9 of 14 for each side, and both defences are in the league's bottom half on xGA.",
+      "Sandefjord's last four games had 4, 4, 10 and 7 goals; the reverse fixture finished 2-2."
+     ],
+     "against": "priced about 2 points under fair; Ham-Kam's last two were 0-0 and 0-2 and they have blanked in 3 of their last 4 at home; a draw keeps both clear of the play-off place unless Kristiansund beat Lillestrøm earlier in the evening; about 0°C on artificial turf; team news unverified.",
+     "stats": {
+      "homeXg": 1.36,
+      "homeXga": 1.76,
+      "awayXg": 1.5,
+      "awayXga": 1.87,
+      "leagueHome": 1.81,
+      "leagueAway": 1.47,
+      "model": 62.0,
+      "modelOverall": 60.0,
+      "expHome": 1.41,
+      "expAway": 1.8
+     },
+     "record": [
+      {
+       "team": "Ham-Kam",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 14,
+       "goalsFor": 20,
+       "goalsAgainst": 24
+      },
+      {
+       "team": "Sandefjord",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 14,
+       "goalsFor": 18,
+       "goalsAgainst": 24
+      }
+     ],
+     "news": [
+      {
+       "team": "Ham-Kam",
+       "player": "Ofkir",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Ham-Kam",
+       "player": "Johnsgaard",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Ham-Kam",
+       "player": "Sjølstad",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Ham-Kam",
+       "player": "Metcalfe",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "Sandefjord",
+       "player": "Koswal",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sandefjord",
+       "player": "Melchior",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sandefjord",
+       "player": "Loftesnes-Bjune",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Priced about 2 points under fair",
+      "Ham-Kam's last two were 0-0 and 0-2 and they have blanked in 3 of their last 4 at home",
+      "A draw keeps both clear of the play-off place unless Kristiansund beat Lillestrøm earlier in the evening",
+      "About 0°C on artificial turf",
+      "Team news unverified"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "21:30",
+     "home": "Famalicao",
+     "away": "Academico Viseu",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.96,
+     "est": 50.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Academico's away xGA of 2.35 is the worst in the league and their centre-back Correia is suspended; they have lost their last two.",
+      "Academico have lost 8 of the 12 meetings between the sides."
+     ],
+     "against": "priced about 1 point under fair; Famalicao have won 1 of 5 at home with 4 goals and lost 0-4 at Benfica on Monday; Academico are 3-2-1 away, including a win at Sporting and a draw at Benfica; both coaches expect a cautious game; striker Koutsias has not scored in five.",
+     "stats": {
+      "homeXg": 1.22,
+      "homeXga": 1.23,
+      "awayXg": 1.04,
+      "awayXga": 2.35,
+      "leagueHome": 1.53,
+      "leagueAway": 1.22,
+      "model": 57.0,
+      "modelOverall": 52.0,
+      "expHome": 1.87,
+      "expAway": 1.05
+     },
+     "record": [
+      {
+       "team": "Famalicao",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 5,
+       "goalsFor": 4,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Academico Viseu",
+       "games": "away",
+       "market": "W2",
+       "hits": 3,
+       "of": 6,
+       "goalsFor": 9,
+       "goalsAgainst": 6
+      }
+     ],
+     "news": [
+      {
+       "team": "Famalicao",
+       "player": "Mattara",
+       "role": "centre-back",
+       "status": "doubtful"
+      },
+      {
+       "team": "Academico Viseu",
+       "player": "Correia",
+       "role": "centre-back",
+       "status": "suspended"
+      }
+     ],
+     "risks": [
+      "Priced about 1 point under fair",
+      "Famalicao have won 1 of 5 at home with 4 goals and lost 0-4 at Benfica on Monday",
+      "Academico are 3-2-1 away, including a win at Sporting and a draw at Benfica",
+      "Both coaches expect a cautious game",
+      "Striker Koutsias has not scored in five"
+     ]
+    }
+   ],
+   "rejected": [
+    "Getafe v Valencia BTTS (2.20): ranks high only because the halfway pull lifts it to the league rate; both sides are low scoring and Valencia won the last three meetings 7-0.",
+    "Pogon v Gornik O2.5 (1.95), Radomiak v Raków O2.5 (1.57), Piast v Jagiellonia O2.5 (1.53): FootyStats' Polish xG is about 16% above actual goals; scaled down, none beats its price, and no team news was found.",
+    "Osasuna v Elche O2.5 (2.10): none of Osasuna's seven home games has gone over.",
+    "Varazdin v Gorica O2.5 (1.85), Avellino v Sudtirol BTTS (1.80): about fair, but no team news.",
+    "Dortmund W2 (1.62), Twente W2 (1.60), Real Madrid W2 (1.55), Atlético W1 (1.57), Juventus W1 (1.42), Stuttgart W2 (1.83), Arsenal W2 (1.95): all at or below fair on xG, each with a European game in midweek or key absentees.",
+    "Gençlerbirliği W1 (1.44), Tromsø W1 (1.55), Vojvodina W1 (1.48), Celje W1 (1.45), Ferencváros W2 (1.42): xG puts each well below its price.",
+    "Marseille v Nice O2.5 (1.53), Rennes v Brest O2.5 (1.62), Ajax v Utrecht BTTS (1.53), ADO v Excelsior O2.5 (1.67): good match counts, but after the halfway pull each lands 1 to 3 points under break-even.",
+    "A four-leg version with one bigger combo leg: no combo above 2.5 had sound data, so five single legs gave the better hit probability."
+   ]
+  },
+  {
    "id": "2026-12-05-acca",
    "date": "2026-12-05",
    "mode": "open",
@@ -225,7 +707,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 7.53,
    "hitProb": 15.3,
    "impliedProb": 13.3,
@@ -244,8 +726,8 @@
      "odds": 1.75,
      "est": 59.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-2",
      "points": [
       "Lincoln are 21st with one point from their last five, 2 goals in 6, and an interim manager (Shaun Pearson) after Cohen and Shaw left.",
       "Lincoln's away xG of 1.03 is the second lowest in the Championship; Cardiff's home xG of 2.19 is the highest."
@@ -332,8 +814,8 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "Real Sociedad have lost four in a row in all competitions and conceded 8 in their last two home games (2-4 Sevilla, 0-4 Real Madrid on Wednesday); their away xGA of 1.98 is among the worst in La Liga.",
       "Villarreal won their last two away (Celta 2-1, Sestao in the cup 2-1); venue and overall calculations agree (59% and 57%)."
@@ -450,8 +932,8 @@
      "odds": 2.1,
      "est": 49.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "3-3",
      "points": [
       "Hertha are top with 12 wins and a draw from 13, 6-1-0 away with 18-5, last five league games won 14-1 on aggregate.",
       "Hannover's home xG is negative (1.51 for, 1.77 against) despite 3-2-1 at home."
@@ -950,14 +1432,14 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-04",
+  "to": "2026-12-05",
   "all": {
    "name": "All legs",
-   "count": 4,
-   "landed": 25.0,
-   "estimated": 62.2,
-   "implied": 61.0,
-   "returnPct": -64.0
+   "count": 7,
+   "landed": 42.9,
+   "estimated": 58.6,
+   "implied": 56.8,
+   "returnPct": -25.1
   },
   "markets": [
    {
@@ -968,6 +1450,24 @@
     "implied": 62.8,
     "returnPct": -52.0,
     "code": "O2.5"
+   },
+   {
+    "name": "Home win",
+    "count": 2,
+    "landed": 100.0,
+    "estimated": 56.0,
+    "implied": 53.0,
+    "returnPct": 90.0,
+    "code": "W1"
+   },
+   {
+    "name": "Away win",
+    "count": 1,
+    "landed": 0.0,
+    "estimated": 49.0,
+    "implied": 47.6,
+    "returnPct": -100.0,
+    "code": "W2"
    },
    {
     "name": "Both teams score",
@@ -981,12 +1481,20 @@
   ],
   "bands": [
    {
-    "name": "50–60%",
-    "count": 2,
+    "name": "Under 50%",
+    "count": 1,
     "landed": 0.0,
-    "estimated": 55.0,
-    "implied": 54.0,
+    "estimated": 49.0,
+    "implied": 47.6,
     "returnPct": -100.0
+   },
+   {
+    "name": "50–60%",
+    "count": 4,
+    "landed": 50.0,
+    "estimated": 55.5,
+    "implied": 53.5,
+    "returnPct": -5.0
    },
    {
     "name": "60–70%",
@@ -1006,9 +1514,9 @@
    }
   ],
   "slips": {
-   "count": 1,
+   "count": 2,
    "landed": 0,
-   "expected": 0.1
+   "expected": 0.3
   }
  }
 }
