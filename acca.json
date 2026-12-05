@@ -1,11 +1,13 @@
 {
- "generatedAt": "2026-12-05T22:52:41+00:00",
+ "generatedAt": "2026-12-05T22:57:47+00:00",
  "slips": [
   {
    "id": "2026-12-06-acca",
    "date": "2026-12-06",
    "mode": "open",
    "target": null,
+   "variant": "open",
+   "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "pending",
@@ -219,6 +221,8 @@
    "date": "2026-12-05",
    "mode": "open",
    "target": null,
+   "variant": "open",
+   "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "pending",
@@ -529,6 +533,8 @@
    "date": "2026-12-04",
    "mode": "open",
    "target": null,
+   "variant": "open",
+   "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
