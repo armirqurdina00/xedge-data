@@ -1,6 +1,433 @@
 {
- "generatedAt": "2026-12-05T23:07:05+00:00",
+ "generatedAt": "2026-12-06T20:49:10+00:00",
  "slips": [
+  {
+   "id": "2026-12-07-acca",
+   "date": "2026-12-07",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 8.99,
+   "hitProb": 12.3,
+   "impliedProb": 11.1,
+   "confidence": 60,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "45 matches with usable stats and a Bet365 price."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 18,
+     "max": 30,
+     "why": "xG and xGA for every leg from FootyStats, checked on the league pages; no second xG source (7). Venue splits on 6–7 games (5). Over 2.5 counts on 6–7 venue games, 13–15 overall (6)."
+    },
+    {
+     "name": "Team news",
+     "score": 6,
+     "max": 20,
+     "why": "Injuries and suspensions for Kasımpaşa v Göztepe, Venezia v Sassuolo and Fiorentina v Cagliari, from press a day or more before kick-off; nothing verified for Rijeka v Lokomotiva; no line-ups."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly FootyStats; team news from local press and fantasy sites."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand (betexplorer and the API feed), read about 20 hours before kick-off."
+    }
+   ],
+   "whyTotal": "45 matches were researched and run through the xG model. Almost every favourite came out below its price; the legs that beat their price after the pull-back are over 2.5 goals in four games where both sides' xG and xGA point to about three goals or more. The next candidates (Córdoba to win, Jong AZ to win) were at or just under fair, so the slip stops at four.",
+   "pricesNote": "Prices: re-read on betexplorer on 6 December at about 22:30 CET. All four match the feed: Rijeka 1.65 (row from 4 Dec), Kasımpaşa 1.75 (6 Dec 17:00), Venezia 1.80 (5 Dec), Fiorentina 1.73 (25 Nov). These are a day ahead of kick-off and will move; check all four before placing.",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "18:00",
+     "home": "Rijeka",
+     "away": "Lokomotiva Zagreb",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.65,
+     "est": 62.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Midpoint 67%, pulled back to 64% (league over 2.5 rate 61%); Bet365's price implies 57%.",
+      "Rijeka score 2.29 a game at home and have won 5 of 7 there; Lokomotiva have one away win and concede 2.0 a game away."
+     ],
+     "against": "Lokomotiva average one goal a game away and blank in 3 of 7, so Rijeka may need to supply three themselves; Rijeka have lost three of their last five overall; no team news for either side.",
+     "stats": {
+      "homeXg": 2.01,
+      "homeXga": 1.18,
+      "awayXg": 1.19,
+      "awayXga": 2.26,
+      "leagueHome": 1.7,
+      "leagueAway": 1.44,
+      "model": 71.0,
+      "modelOverall": 64.0,
+      "expHome": 2.67,
+      "expAway": 0.98
+     },
+     "record": [
+      {
+       "team": "Rijeka",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 16,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Lokomotiva Zagreb",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 14
+      }
+     ],
+     "news": [
+      {
+       "team": "Rijeka",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Lokomotiva Zagreb",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Lokomotiva average one goal a game away and blank in 3 of 7, so Rijeka may need to supply three themselves",
+      "Rijeka have lost three of their last five overall",
+      "No team news for either side"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "18:00",
+     "home": "Kasımpaşa",
+     "away": "Göztepe",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.75,
+     "est": 58.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Midpoint 61%, pulled back to 60% (league rate 60%); the price implies 54%.",
+      "Göztepe have the best away record in the league (4-2-1) and their away games average 3.7 goals; Kasımpaşa are unbeaten at home."
+     ],
+     "against": "Göztepe are missing five players including Miroshi and Matos; Kasımpaşa have drawn 4 of 6 at home, one of them 0-0; Kasımpaşa concede only 1.15 a game overall.",
+     "stats": {
+      "homeXg": 1.57,
+      "homeXga": 1.25,
+      "awayXg": 1.48,
+      "awayXga": 1.81,
+      "leagueHome": 1.69,
+      "leagueAway": 1.31,
+      "model": 60.0,
+      "modelOverall": 62.0,
+      "expHome": 1.68,
+      "expAway": 1.41
+     },
+     "record": [
+      {
+       "team": "Kasımpaşa",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 6,
+       "goalsFor": 11,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Göztepe",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": 16,
+       "goalsAgainst": 10
+      }
+     ],
+     "news": [
+      {
+       "team": "Kasımpaşa",
+       "player": "Mouanga",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Kasımpaşa",
+       "player": "Çörekçi",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Kasımpaşa",
+       "player": "Ali Yavuz Kol",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Göztepe",
+       "player": "Alex Matos",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Göztepe",
+       "player": "Furkan Bayır",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Göztepe",
+       "player": "Bekiroğlu",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Göztepe",
+       "player": "Gugeshashvili",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Göztepe",
+       "player": "Miroshi",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Göztepe are missing five players including Miroshi and Matos",
+      "Kasımpaşa have drawn 4 of 6 at home, one of them 0-0",
+      "Kasımpaşa concede only 1.15 a game overall"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "18:30",
+     "home": "Venezia",
+     "away": "Sassuolo",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.8,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Midpoint 68%, pulled back to 64% (league rate 60%); the price implies 53%, so the estimate is held to 57%.",
+      "Sassuolo concede 2.5 a game away and have lost 5 of 6 there; both defences allow about 1.8 to 2.1 xG at this venue."
+     ],
+     "against": "Venezia have scored 8 goals in 13 games on 1.45 xG a game, and only 2 of their 7 home games went over; Berardi is doubtful for Sassuolo; bottom against third-bottom can be cagey.",
+     "stats": {
+      "homeXg": 1.52,
+      "homeXga": 1.82,
+      "awayXg": 1.52,
+      "awayXga": 2.08,
+      "leagueHome": 1.68,
+      "leagueAway": 1.52,
+      "model": 71.0,
+      "modelOverall": 65.0,
+      "expHome": 1.88,
+      "expAway": 1.82
+     },
+     "record": [
+      {
+       "team": "Venezia",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 7,
+       "goalsFor": 5,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Sassuolo",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 6,
+       "goalsAgainst": 15
+      }
+     ],
+     "news": [
+      {
+       "team": "Venezia",
+       "player": "Franjic",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Venezia",
+       "player": "Sverko",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sassuolo",
+       "player": "Turati",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Sassuolo",
+       "player": "Koné",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sassuolo",
+       "player": "Berardi",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Venezia have scored 8 goals in 13 games on 1.45 xG a game, and only 2 of their 7 home games went over",
+      "Berardi is doubtful for Sassuolo",
+      "Bottom against third-bottom can be cagey"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "20:45",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.73,
+     "est": 60.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Midpoint 65%, pulled back to 62% (league rate 60%); the price implies 55%.",
+      "Fiorentina have no clean sheet all season and concede 2.2 a game; Cagliari lost their last four away games 0-4, 2-4, 1-2, 0-2."
+     ],
+     "against": "Cagliari's own games are low-scoring (4 of 13 over) and their away xG is only 1.16; Fiorentina score 1.17 a game at home on 2.04 xG; De Gea is doubtful.",
+     "stats": {
+      "homeXg": 2.04,
+      "homeXga": 1.56,
+      "awayXg": 1.16,
+      "awayXga": 1.79,
+      "leagueHome": 1.68,
+      "leagueAway": 1.52,
+      "model": 65.0,
+      "modelOverall": 64.0,
+      "expHome": 2.17,
+      "expAway": 1.19
+     },
+     "record": [
+      {
+       "team": "Fiorentina",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 7,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Fiorentina",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 13,
+       "goalsFor": 17,
+       "goalsAgainst": 29
+      },
+      {
+       "team": "Cagliari",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Cagliari",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 13,
+       "goalsFor": 10,
+       "goalsAgainst": 18
+      }
+     ],
+     "news": [
+      {
+       "team": "Fiorentina",
+       "player": "De Gea",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "Fiorentina",
+       "player": "Oulai",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "Fiorentina",
+       "player": "Goncalves",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "Cagliari",
+       "player": "Mina",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Cagliari's own games are low-scoring (4 of 13 over) and their away xG is only 1.16",
+      "Fiorentina score 1.17 a game at home on 2.04 xG",
+      "De Gea is doubtful"
+     ]
+    }
+   ],
+   "rejected": [
+    "Córdoba W1 v Las Palmas (1.71 on betexplorer, 1.75 in the feed): model 58% against 58.5% needed at 1.71. Next in line.",
+    "Jong AZ W1 v Oss (1.62–1.67): model 63%, but AZ lost four of their last five including 0-4 on Friday, Oss have won three straight, and the youth line-up is unknown.",
+    "Rodez W1 v Reims (2.75): xG gives 47% against 36.4%, the biggest gap of the day, but Rodez have two home wins in six and two midfielders suspended; too speculative for a four-leg slip.",
+    "Dordrecht v Vitesse W2 (2.45): venue figures say 52%, overall 40%; Vitesse have lost four straight.",
+    "Radnički Niš v IMT W2 (2.10): model 50% against 47.6%, but IMT score well under their xG and draw often away.",
+    "Sevilla W1 (1.42), Dinamo Bucureşti W1 (1.48), Zorya W1 (1.40), Viborg W1 (1.45): xG puts each 8 or more points under its break-even. Dinamo have lost three straight.",
+    "Rangers W2 (1.62): xG gives 55% against 61.7%, and the same two clubs meet in the League Cup final days later.",
+    "Fiorentina W1 (1.67): model 61%, but no home win in six.",
+    "Netanya v Petah Tikva BTTS (1.57) and O2.5 (1.48): 59% and 61% after the pull-back, both under their price.",
+    "Polonia Bytom v Nieciecza BTTS (1.50) and O2.5 (1.62), Wisła Płock v Śląsk BTTS (1.57): the counts are strong (Nieciecza and Śląsk 8/8 away) but the pulled-back model sits just under break-even in each.",
+    "Hibernian v Rangers BTTS (1.67): 58% against 59.9%; Hibs are missing several attackers.",
+    "Aris W2 (1.70), AEK Larnaca W2 (1.80), Erokspor W1 (1.57), Mardin W1 (1.75), Almere City W2 (1.73), De Graafschap W2 (1.91): xG puts every one well below its break-even.",
+    "Córdoba v Las Palmas goals (1.44), Jong AZ v Oss goals (1.40–1.44): prices too short for what the model gives.",
+    "AFC Champions League ties, FA Cup Guiseley v Notts County, Chelmsford v Hemel Hempstead, Denmark: no xG, no league averages, or unknown line-ups."
+   ]
+  },
   {
    "id": "2026-12-06-acca",
    "date": "2026-12-06",
@@ -1461,15 +1888,6 @@
     "code": "W1"
    },
    {
-    "name": "Away win",
-    "count": 1,
-    "landed": 0.0,
-    "estimated": 49.0,
-    "implied": 47.6,
-    "returnPct": -100.0,
-    "code": "W2"
-   },
-   {
     "name": "Both teams score",
     "count": 1,
     "landed": 0.0,
@@ -1477,6 +1895,15 @@
     "implied": 55.6,
     "returnPct": -100.0,
     "code": "BTTS"
+   },
+   {
+    "name": "Away win",
+    "count": 1,
+    "landed": 0.0,
+    "estimated": 49.0,
+    "implied": 47.6,
+    "returnPct": -100.0,
+    "code": "W2"
    }
   ],
   "bands": [
