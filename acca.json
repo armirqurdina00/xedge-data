@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T20:49:10+00:00",
+ "generatedAt": "2026-12-07T08:42:34+00:00",
  "slips": [
   {
    "id": "2026-12-07-acca",
@@ -437,7 +437,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 3.8,
    "hitProb": 28.6,
    "impliedProb": 26.3,
@@ -456,8 +456,8 @@
      "odds": 1.95,
      "est": 55.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-2",
      "points": [
       "Lazio are top and unbeaten (11-2-0, 30-10), with no midweek game before the derby on 13 December.",
       "Atalanta's away xGA of 2.31 is the second worst in Serie A and their first-choice goalkeeper is out until 2027; their last five include 4-4 v Inter and 0-3 v Parma.",
@@ -563,8 +563,8 @@
      "odds": 1.95,
      "est": 52.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-2",
      "points": [
       "Plzen have conceded in 7 of 8 home league games (13 against) and are only 2-3-3 at home; Teplice have won 5 of 7 away and scored in 5 of them.",
       "Teplice's away xGA of 2.18 is among the worst in the league, so Plzen should score; the August meeting finished 5-5.",
@@ -652,7 +652,7 @@
    "label": "20x",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 21.03,
    "hitProb": 4.7,
    "impliedProb": 4.8,
@@ -671,8 +671,8 @@
      "odds": 1.95,
      "est": 55.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-2",
      "points": [
       "Lazio are top and unbeaten (11-2-0, 30-10), with no midweek game before the derby on 13 December.",
       "Atalanta's away xGA of 2.31 is the second worst in Serie A and their first-choice goalkeeper is out; they go to Riga in the Conference League on Thursday."
@@ -776,8 +776,8 @@
      "odds": 1.95,
      "est": 52.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-2",
      "points": [
       "Plzen have conceded in 7 of 8 home league games and are 2-3-3 there; Teplice have won 5 of 7 away; the August meeting finished 5-5.",
       "Bet365's 1.95 is the highest BTTS price on betexplorer (most books 1.81 to 1.88)."
@@ -852,8 +852,8 @@
      "odds": 1.69,
      "est": 57.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-0",
      "points": [
       "Castellón have conceded once in six home games and five goals in 15 overall; their only league defeat was 0-1 at Andorra.",
       "Almeria's points run ahead of their numbers: top of the table on an overall xG of 1.34 against xGA of 1.58, and an away xGA of 1.92."
@@ -951,8 +951,8 @@
      "odds": 1.67,
      "est": 58.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-3",
      "points": [
       "The only leg with a full-season sample: 9 of 14 for each side, and both defences are in the league's bottom half on xGA.",
       "Sandefjord's last four games had 4, 4, 10 and 7 goals; the reverse fixture finished 2-2."
@@ -1052,8 +1052,8 @@
      "odds": 1.96,
      "est": 50.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "Academico's away xGA of 2.35 is the worst in the league and their centre-back Correia is suspended; they have lost their last two.",
       "Academico have lost 8 of the 12 meetings between the sides."
@@ -1859,41 +1859,41 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-05",
+  "to": "2026-12-06",
   "all": {
    "name": "All legs",
-   "count": 7,
-   "landed": 42.9,
-   "estimated": 58.6,
-   "implied": 56.8,
-   "returnPct": -25.1
+   "count": 12,
+   "landed": 58.3,
+   "estimated": 56.8,
+   "implied": 55.9,
+   "returnPct": 4.2
   },
   "markets": [
    {
-    "name": "Over 2.5 goals",
-    "count": 3,
-    "landed": 33.3,
-    "estimated": 64.0,
-    "implied": 62.8,
-    "returnPct": -52.0,
-    "code": "O2.5"
-   },
-   {
     "name": "Home win",
-    "count": 2,
-    "landed": 100.0,
-    "estimated": 56.0,
-    "implied": 53.0,
-    "returnPct": 90.0,
+    "count": 5,
+    "landed": 80.0,
+    "estimated": 54.8,
+    "implied": 53.5,
+    "returnPct": 49.0,
     "code": "W1"
    },
    {
+    "name": "Over 2.5 goals",
+    "count": 4,
+    "landed": 50.0,
+    "estimated": 62.5,
+    "implied": 62.1,
+    "returnPct": -22.3,
+    "code": "O2.5"
+   },
+   {
     "name": "Both teams score",
-    "count": 1,
-    "landed": 0.0,
-    "estimated": 57.0,
-    "implied": 55.6,
-    "returnPct": -100.0,
+    "count": 2,
+    "landed": 50.0,
+    "estimated": 54.5,
+    "implied": 53.4,
+    "returnPct": -2.5,
     "code": "BTTS"
    },
    {
@@ -1917,11 +1917,11 @@
    },
    {
     "name": "50–60%",
-    "count": 4,
-    "landed": 50.0,
-    "estimated": 55.5,
-    "implied": 53.5,
-    "returnPct": -5.0
+    "count": 9,
+    "landed": 66.7,
+    "estimated": 54.9,
+    "implied": 54.1,
+    "returnPct": 23.0
    },
    {
     "name": "60–70%",
@@ -1941,9 +1941,9 @@
    }
   ],
   "slips": {
-   "count": 2,
+   "count": 4,
    "landed": 0,
-   "expected": 0.3
+   "expected": 0.6
   }
  }
 }
