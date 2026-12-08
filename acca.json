@@ -1,6 +1,324 @@
 {
- "generatedAt": "2026-12-08T07:48:09+00:00",
+ "generatedAt": "2026-12-08T08:46:08+00:00",
  "slips": [
+  {
+   "id": "2026-12-08-acca",
+   "date": "2026-12-08",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 5.08,
+   "hitProb": 24.0,
+   "impliedProb": 19.7,
+   "confidence": 52,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "About 40 matches researched with stats and a Bet365 price (Champions League, Championship, National League, Serie B, Eredivisie 2, Egypt, Cyprus, Austria 2, Northern Ireland, Peru)."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 20,
+     "max": 30,
+     "why": "xG for legs 1 and 2 from one reliable source each, none for leg 3 (scored on the weakest leg, 5). Venue splits on 7–10 games (7). Win base rates over 15–19 games (8)."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "Injury lists for West Brom v Cardiff only. FotMob shows no absentees for Vicenza or Mantova (unconfirmed), and nothing was verified for Harrogate v Woking. No line-ups."
+    },
+    {
+     "name": "Sources",
+     "score": 4,
+     "max": 15,
+     "why": "Mostly a single source per leg, gathered by research agents. I re-checked West Brom's xG from the raw match data; the other figures are unchecked."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand (API feed and betexplorer)."
+    }
+   ],
+   "whyTotal": "these three legs sit 4–5 points above their break-even with consistent data. The next best, Benevento W1, has shortened to 1.46 and is only at fair (edge 0.98). Adding it would cut the hit chance from 24% to 16% for no gain in value, so the slip stops at three.",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "15:00",
+     "home": "Vicenza Virtus",
+     "away": "Mantova",
+     "competition": "",
+     "market": "W2",
+     "odds": 2.05,
+     "est": 53.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "Midpoint of the venue and overall runs is 58%; capped at the market (about 46% de-vigged) + 8, giving 53%.",
+      "Overall xG: Vicenza 1.04 for / 1.71 against (2nd-worst xGA in Serie B); Mantova 1.63 / 1.43. Mantova's xG in their last four: 1.56, 1.33, 2.44, 1.90.",
+      "Vicenza are 19th with 2 wins in 15 and none in 6. Mantova are 3rd."
+     ],
+     "against": "the venue and overall runs are 12 points apart; Mantova lost 4-1 at Avellino and drew 2-2 with Ascoli last time; Vicenza have drawn 3 of their last 4 in a relegation fight; no confirmed team news.",
+     "stats": {
+      "homeXg": 0.91,
+      "homeXga": 1.65,
+      "awayXg": 1.47,
+      "awayXga": 1.46,
+      "leagueHome": 1.5,
+      "leagueAway": 1.2,
+      "model": 64.0,
+      "modelOverall": 52.0,
+      "expHome": 0.89,
+      "expAway": 2.02
+     },
+     "record": [
+      {
+       "team": "Mantova",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 11,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Vicenza Virtus",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 14
+      }
+     ],
+     "news": [
+      {
+       "team": "Vicenza Virtus",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Mantova",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The venue and overall runs are 12 points apart",
+      "Mantova lost 4-1 at Avellino and drew 2-2 with Ascoli last time",
+      "Vicenza have drawn 3 of their last 4 in a relegation fight",
+      "No confirmed team news"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "20:45",
+     "home": "West Brom",
+     "away": "Cardiff",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.62,
+     "est": 66.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "Midpoint 67%, capped at 66.8%; estimate 66% because the runs are 11 points apart.",
+      "West Brom are 2nd, unbeaten in six (DWDWWW), with xG 2.66 / xGA 0.94 over that run. Cardiff are 18th and have lost 7 of 9 away.",
+      "Cardiff are without four players, including the suspended A. Robertson, and the keeper Lawlor is doubtful."
+     ],
+     "against": "Cardiff's overall xG (1.80) is far better than their away figure (1.17), and only the venue split makes the gap big; West Brom drew 3 of 9 at home; betexplorer showed 1.57 last night.",
+     "stats": {
+      "homeXg": 1.97,
+      "homeXga": 1.01,
+      "awayXg": 1.17,
+      "awayXga": 2.06,
+      "leagueHome": 1.61,
+      "leagueAway": 1.33,
+      "model": 73.0,
+      "modelOverall": 61.0,
+      "expHome": 2.52,
+      "expAway": 0.89
+     },
+     "record": [
+      {
+       "team": "West Brom",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 14,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Cardiff",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 9,
+       "goalsFor": 7,
+       "goalsAgainst": 19
+      }
+     ],
+     "news": [
+      {
+       "team": "West Brom",
+       "player": "Diakite",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Brom",
+       "player": "Galves",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Brom",
+       "player": "I. Price",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Chambers",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "I. Davies",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "P. Ng",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "A. Robertson",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Lawlor",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Osho",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Cardiff's overall xG (1.80) is far better than their away figure (1.17), and only the venue split makes the gap big",
+      "West Brom drew 3 of 9 at home",
+      "Betexplorer showed 1.57 last night"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:45",
+     "home": "Harrogate Town",
+     "away": "Woking",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.53,
+     "est": 69.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "Goals model midpoint 72%, capped at 70% (market about 62% de-vigged + 8); estimate 69% because there is no xG and no team news.",
+      "Harrogate at home: 8-1-1, 30-11, over 2.5 in 10 of 10. Woking are 19th and have lost 5 of 10 away."
+     ],
+     "against": "no xG exists for the National League; Harrogate have won 2 of their last 6 (LDWLWD); no team news for Harrogate.",
+     "stats": {
+      "homeXg": null,
+      "homeXga": null,
+      "awayXg": null,
+      "awayXga": null,
+      "leagueHome": null,
+      "leagueAway": null,
+      "model": 75.0,
+      "modelOverall": 69.0,
+      "expHome": 2.94,
+      "expAway": 1.08
+     },
+     "record": [
+      {
+       "team": "Harrogate Town",
+       "games": "home",
+       "market": "W1",
+       "hits": 8,
+       "of": 10,
+       "goalsFor": 30,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Woking",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 10,
+       "goalsFor": 14,
+       "goalsAgainst": 17
+      }
+     ],
+     "news": [
+      {
+       "team": "Harrogate Town",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Woking",
+       "player": "Diarra",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "No xG exists for the National League",
+      "Harrogate have won 2 of their last 6 (LDWLWD)",
+      "No team news for Harrogate"
+     ]
+    }
+   ],
+   "rejected": [
+    "Benevento W1 (1.46 on betexplorer at 09:39 CET, down from 1.53): model 70%, estimate 67% after Benevento's 1 win in 6 and Scognamillo's suspension, against 68.5% needed. Next in line.",
+    "Barcelona W1 (1.91): domestic xG gives 66–74%, but the Champions League xG run gives 41%; Yamal, Pedri and F. de Jong are out.",
+    "AEK Athens W1 (2.60): domestic model 57%, Champions League xG model 43%; Galatasaray are unbeaten in 10. The model mixes leagues of very different strength.",
+    "Middlesbrough W2 (2.80): 41% against 35.7%, a real edge, but a 41% leg would cut the slip's hit chance to about 10%. Millwall W1 (2.50): 46%, but Millwall have lost 5 of their last 6.",
+    "Club Brugge W2 (3.90), RB Leipzig W2 (3.25): the domestic and Champions League models disagree by 15–45 points.",
+    "PSG W2 (1.85): about fair (53% against 54%). VVV W1 (2.55): no xG, and RKC won their last two 4-0.",
+    "Swansea v Bolton BTTS & O2.5 (1.95): 54% against 51%, but BTTS landed in only 3 of Swansea's 9 home games.",
+    "Roma W1 (1.48), Napoli W1 (1.75), Birmingham W1 (1.45), Southend W1 (1.42), Larne W1 (1.50), National Bank W1 (1.60): all several points under break-even.",
+    "Nea Salamis v Karmiotissa O2.5 (1.73), Floridsdorfer v Voitsberg O2.5 (1.57): about fair; no xG.",
+    "Universitario v Alianza Lima: first leg of a title final; every market is under its price."
+   ]
+  },
   {
    "id": "2026-12-07-acca",
    "date": "2026-12-07",
