@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08T09:03:29+00:00",
+ "generatedAt": "2026-12-08T09:09:39+00:00",
  "slips": [
   {
-   "id": "2026-12-08-acca",
+   "id": "2026-12-08-acca-2",
    "date": "2026-12-08",
    "mode": "open",
    "target": null,
@@ -44,11 +44,11 @@
      "name": "Prices",
      "score": 3,
      "max": 10,
-     "why": "Second-hand (API feed and betexplorer)."
+     "why": "Second-hand (API feed refreshed at 10:05 CET; betexplorer not reachable on this run)."
     }
    ],
    "whyTotal": "only these three legs are clearly above break-even. The next best, Swansea v Bolton O2.5 (1.62, about 62% against 61.7%) and Benevento W1 (1.46 on betexplorer, 67% against 68.5%), are only at fair. Either would cut the hit chance from 23% to about 15% without adding value, so the slip stops at three.",
-   "pricesNote": "Prices: the API feed is Bet365, updated 07:01 CET (Harrogate 09:25 CET). On betexplorer's Bet365 row, Mantova was 2.00 (05:04 CET) and West Brom 1.57 (7 Dec 20:58 CET); Harrogate has no Bet365 row there. The feed is the fresher source for all three, so its prices are quoted. Check all three before placing; at 2.00 and 1.57 the total would be 4.80.",
+   "pricesNote": "Prices: the refreshed API feed (Bet365) still shows Mantova 2.05 (updated 07:01 CET), West Brom 1.62 (09:14 CET) and Harrogate 1.53 (09:25 CET). No betexplorer page could be found for a fresh Bet365 re-read on this run. This morning's betexplorer Bet365 prices were Mantova 2.00 and West Brom 1.57, which would make the total 4.80. Check all three before placing.",
    "legs": [
     {
      "n": "1",
