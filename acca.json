@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08T09:18:04+00:00",
+ "generatedAt": "2026-12-08T09:38:15+00:00",
  "slips": [
   {
-   "id": "2026-12-08-acca",
+   "id": "2026-12-08-acca-2",
    "date": "2026-12-08",
    "mode": "open",
    "target": null,
@@ -44,11 +44,11 @@
      "name": "Prices",
      "score": 3,
      "max": 10,
-     "why": "Second-hand (API feed refreshed at 10:05 CET; betexplorer not reachable on this run)."
+     "why": "Second-hand (API feed refreshed at 10:33 CET, betexplorer bet365.us re-read at 10:35 CET)."
     }
    ],
-   "whyTotal": "only these two legs are clearly above break-even with xG behind them (about 4 points each). Harrogate Town W1 was in the slip at first and was taken out by hand at about 10:30 CET (see Rejected): 1.6 points above break-even, with no xG, is inside the error of the estimate. The next best, Swansea v Bolton O2.5 and Benevento W1, are only at fair, so the slip stops at two.",
-   "pricesNote": "Prices: the refreshed API feed (Bet365) still shows Mantova 2.05 (updated 07:01 CET) and West Brom 1.62 (09:14 CET). No betexplorer page could be found for a fresh Bet365 re-read on this run. This morning's betexplorer Bet365 prices were Mantova 2.00 and West Brom 1.57, which would make the total 3.14. Check both before placing.",
+   "whyTotal": "only these two legs are clearly above break-even with xG behind them (about 4 points each). Harrogate Town W1 was in the slip at first and was taken out by hand at about 10:30 CET (see Rejected): 1.6 points above break-even, with no xG, is inside the error of the estimate. The only other value leg, Middlesbrough W2 at 3.00, is a 37% shot that the market is moving against (see Rejected), and the next best after that, Swansea v Bolton O2.5 and Benevento W1, are only at fair, so the slip stops at two.",
+   "pricesNote": "Prices: re-read on betexplorer at 10:35 CET (only a bet365.us row is shown there). Mantova 2.00 (set 05:04 CET) against 2.05 in the API feed (07:01 CET); West Brom 1.57 (set last night) against 1.62 in the feed (09:14 CET). The feed is fresher for both, so it is quoted. At the betexplorer prices the total would be 3.14. Check both before placing.",
    "legs": [
     {
      "n": "1",
@@ -260,11 +260,929 @@
     "Swansea v Bolton O2.5 (1.62): the xG model gives 71%, 64% after pulling halfway to the league rate. I cut that to 62% because Swansea's home games went over only 5 times in 9 (16-5 on goals). That is fair at best against 61.7% needed. BTTS (1.62) and BTTS & O2.5 (1.95) have the same problem: BTTS landed in only 3 of Swansea's 9 home games.",
     "Benevento W1 (1.46 on betexplorer this morning, 1.53 in the feed): the model midpoint is 70%, estimate 67% after Benevento's 1 win in 6 and Scognamillo's suspension, against 68.5% needed at 1.46.",
     "Birmingham W1 (1.45): 67% midpoint against 69% needed. Birmingham O2.5 (1.67): 60% pulled back, exactly at break-even.",
-    "West Ham v Middlesbrough W2 (2.80): 41.5% against 35.7%, a real edge. But a 41% leg would cut the slip's hit chance to about 10%.",
+    "West Ham v Middlesbrough W2 (3.00 on betexplorer at 09:34 CET, 2.75 in the feed): the model gives 41.5%, but the market has moved towards West Ham this morning (West Ham 2.40 → 2.15) for no reason I could find. I estimate 37% against 33.3% needed. That is a value leg, but a 37% leg would cut this slip's hit chance from 35% to 13%, and the market is moving against it. It goes in the 10x and 20x slips instead.",
     "Nea Salamis v Karmiotissa O2.5 (1.73): 59% pulled back against 57.8%. That is about fair, and xG exists for only 49 of 90 league games.",
     "Ascoli W1 (1.73): 54% against 58%. Blackburn v Norwich W2 (2.05): 45% against 49%. Wrexham W1 (1.80): 48% against 56%. National Bank W1 (1.60): 51% against 63%. Millwall W1 (2.50): 46% against 40%, but Millwall have lost 5 of their last 6, and a sub-50% leg cuts the hit chance too far.",
     "Champions League favourites (Barcelona, Roma, Napoli, Man United): the domestic and Champions League models disagree by 15–45 points. Barcelona are without Yamal, Pedri and F. de Jong.",
     "Southend W1 (1.42), Larne W1 (1.50), Boreham Wood W1 (1.30): under break-even or below 1.40, and no xG."
+   ]
+  },
+  {
+   "id": "2026-12-08-acca-3",
+   "date": "2026-12-08",
+   "mode": "target",
+   "target": 10.0,
+   "variant": "10x",
+   "label": "10x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 9.96,
+   "hitProb": 12.9,
+   "impliedProb": 10.0,
+   "confidence": 59,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "154 matches not yet started have a Bet365 price; 32 shortlisted matches were run through xg.py (24 with xG)."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 23,
+     "max": 30,
+     "why": "xG 10: API-Football xG for every leg (Middlesbrough over 19 games), plus FotMob/Opta for leg 1. Venue splits 5: halved for the weakest leg (Vicenza and Mantova, 7 games each). Base rates 8: 15–20 games a team."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py injury lists for the Championship legs; nothing verified for Vicenza or Mantova, and no line-ups yet."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one xG source (API-Football), checked against the xg.py output myself; a second source only for leg 1."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand (API feed and betexplorer's bet365.us row)."
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "15:00",
+     "home": "Vicenza Virtus",
+     "away": "Mantova",
+     "competition": "",
+     "market": "W2",
+     "odds": 2.05,
+     "est": 53.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg; the same leg as in the open slip.",
+      "The model gives 69% on venue figures and 55% overall, a midpoint of 62%. That is capped at the market (45.3% de-vigged) + 8, giving 53%.",
+      "Vicenza's xGA is 1.75 a game overall and 2.12 over the last six. Mantova's xG is 1.80 over their last six. FotMob (Opta) figures this morning were close: Vicenza 0.91 for and 1.65 against at home, Mantova 1.47 for away.",
+      "Vicenza are 19th with 2 wins in 15 and none in 6. Mantova are 3rd."
+     ],
+     "against": "the venue and overall runs are 14 points apart; Mantova lost 4-1 at Avellino and drew 2-2 with Ascoli in their last two; Vicenza have drawn 3 of their last 4 in a relegation fight; no team news; betexplorer's bet365.us price is 2.00.",
+     "stats": {
+      "homeXg": 0.85,
+      "homeXga": 1.68,
+      "awayXg": 1.47,
+      "awayXga": 1.26,
+      "leagueHome": 1.48,
+      "leagueAway": 1.18,
+      "model": 69.0,
+      "modelOverall": 55.0,
+      "expHome": 0.72,
+      "expAway": 2.09
+     },
+     "record": [
+      {
+       "team": "Mantova",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 11,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Vicenza Virtus",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Mantova",
+       "games": "all",
+       "market": "W2",
+       "hits": 7,
+       "of": 15,
+       "goalsFor": 23,
+       "goalsAgainst": 17
+      }
+     ],
+     "news": [
+      {
+       "team": "Vicenza Virtus",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Mantova",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The venue and overall runs are 14 points apart",
+      "Mantova lost 4-1 at Avellino and drew 2-2 with Ascoli in their last two",
+      "Vicenza have drawn 3 of their last 4 in a relegation fight",
+      "No team news",
+      "Betexplorer's bet365.us price is 2.00"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "20:45",
+     "home": "West Brom",
+     "away": "Cardiff",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.62,
+     "est": 66.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg; the same leg as in the open slip.",
+      "The model gives 74% on venue figures and 63% overall, a midpoint of 68%. That is capped at the market (58.2%) + 8, giving 66%.",
+      "West Brom's xG over their last six is 2.60 and their xGA 0.92. Cardiff have no away wins in 9 (7-19 on goals) and an xGA of 2.43 over their last six.",
+      "Cardiff are without four players, including the suspended A. Robertson, and their keeper Lawlor is doubtful."
+     ],
+     "against": "Cardiff's overall xG (1.79) is far better than their away figure (1.17), and only the venue split makes the gap big; West Brom drew 3 of 9 at home; betexplorer's bet365.us price is 1.57.",
+     "stats": {
+      "homeXg": 1.94,
+      "homeXga": 1.0,
+      "awayXg": 1.17,
+      "awayXga": 2.13,
+      "leagueHome": 1.61,
+      "leagueAway": 1.32,
+      "model": 74.0,
+      "modelOverall": 63.0,
+      "expHome": 2.57,
+      "expAway": 0.89
+     },
+     "record": [
+      {
+       "team": "West Brom",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 14,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Cardiff",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 9,
+       "goalsFor": 7,
+       "goalsAgainst": 19
+      },
+      {
+       "team": "West Brom",
+       "games": "all",
+       "market": "W1",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 31,
+       "goalsAgainst": 18
+      }
+     ],
+     "news": [
+      {
+       "team": "West Brom",
+       "player": "Diakite",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Brom",
+       "player": "Galves",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Brom",
+       "player": "I. Price",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Chambers",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "I. Davies",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "P. Ng",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "A. Robertson",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Lawlor",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Osho",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Cardiff's overall xG (1.79) is far better than their away figure (1.17), and only the venue split makes the gap big",
+      "West Brom drew 3 of 9 at home",
+      "Betexplorer's bet365.us price is 1.57"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "21:00",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "competition": "",
+     "market": "W2",
+     "odds": 3.0,
+     "est": 37.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 44% on venue figures and 39% overall, a midpoint of 41.5%. The two runs agree within 5 points.",
+      "Middlesbrough have the better underlying numbers: xG 2.00 for and 0.94 against a game overall (West Ham 1.98 and 1.20), 2.03 for and 0.93 against away. They have 10 wins in 19 to West Ham's 7.",
+      "West Ham are without J. Bowen, and their keeper Areola is doubtful.",
+      "Price: betexplorer's bet365.us row moved to 3.00 at 09:34 CET (West Ham 2.15), from 2.75 in the API feed at 09:14 CET (West Ham 2.40). The fresher 3.00 is quoted. Re-anchored on the new market (30.8% de-vigged), the cap would allow 38.8%. I estimate 37%, trimmed because the move is against this leg and I found no reason for it."
+     ],
+     "against": "an unexplained move towards West Ham this morning may be team news I have not seen; Middlesbrough won only 3 of 9 away (13-12 on goals), so the away results lag their away xG; West Ham score 2.2 a game at home; a draw is a real outcome in an evenly priced match.",
+     "stats": {
+      "homeXg": 2.26,
+      "homeXga": 1.02,
+      "awayXg": 2.03,
+      "awayXga": 0.93,
+      "leagueHome": 1.61,
+      "leagueAway": 1.32,
+      "model": 44.0,
+      "modelOverall": 39.0,
+      "expHome": 1.31,
+      "expAway": 1.57
+     },
+     "record": [
+      {
+       "team": "Middlesbrough",
+       "games": "away",
+       "market": "W2",
+       "hits": 3,
+       "of": 9,
+       "goalsFor": 13,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Middlesbrough",
+       "games": "all",
+       "market": "W2",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 35,
+       "goalsAgainst": 23
+      },
+      {
+       "team": "West Ham",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 9,
+       "goalsFor": 20,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "West Ham",
+       "games": "all",
+       "market": "W1",
+       "hits": 7,
+       "of": 19,
+       "goalsFor": 40,
+       "goalsAgainst": 26
+      }
+     ],
+     "news": [
+      {
+       "team": "West Ham",
+       "player": "J. Bowen",
+       "role": "forward",
+       "status": "out"
+      },
+      {
+       "team": "West Ham",
+       "player": "K. Lamadrid",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Ham",
+       "player": "A. Areola",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "West Ham",
+       "player": "K. Walker-Peters",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Middlesbrough",
+       "player": "A. Jones",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Middlesbrough",
+       "player": "C. Barron",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Middlesbrough",
+       "player": "R. Pukstas",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "An unexplained move towards West Ham this morning may be team news I have not seen",
+      "Middlesbrough won only 3 of 9 away (13-12 on goals), so the away results lag their away xG",
+      "West Ham score 2.2 a game at home",
+      "A draw is a real outcome in an evenly priced match"
+     ]
+    }
+   ],
+   "rejected": [
+    "Harrogate Town v Woking W1 (1.53): the goals-only model gives 72%, but the estimate is capped at the market (59.9%) + 8, giving 67% against 65.4% needed. No xG exists for the National League.",
+    "Millwall W1 (2.50 in the feed, 2.45 on betexplorer): the model midpoint is 46%, capped at 45.6%, but Millwall have lost 5 of their last 6 and are without five players (Luongo, Leonard, Crama and two more). I estimate 42%. Adding it would take both slips about 25% over their target.",
+    "Benevento W1 (1.46 on betexplorer at 09:39 CET, 1.53 in the feed): 67% after Scognamillo's suspension, against 68.5% needed at 1.46.",
+    "QPR W1 (3.20): the model midpoint is 37.5%, but the venue and overall runs are 11 points apart (43% and 32%).",
+    "West Brom W1 & BTTS (2.88): 37% against 34.7% needed, but it takes the hit chance below that of the straight win at these totals.",
+    "Mantova W2 & O2.5 (3.25): with W2 capped at 53%, the joint is about 32% against 30.8% needed, a worse shot than the straight win.",
+    "Nea Salamis v Karmiotissa BTTS & O2.5 (2.20): the model gives 50% against 45.5% needed, but there is xG for only 49 of 90 league games, so Swansea's leg (full xG) was preferred.",
+    "Swansea O2.5 (1.62) and BTTS (1.67): about 62% each, roughly fair, but neither reaches the target as a fourth leg.",
+    "Birmingham W1 (1.45): 67% midpoint against 69% needed. Birmingham O2.5 (1.67): 60% pulled back, exactly at break-even.",
+    "Ascoli W1 (1.73): 54% against 58%. Blackburn v Norwich W2 (2.05): 45% against 49%. Wrexham W1 (1.75): 48% against 57%. National Bank W1 (1.60): 51% against 63%. Sampdoria W1 (3.70): 30% against 27%, but the venue and overall runs are 12 points apart.",
+    "Champions League matches (Barcelona v Man City, Roma, Napoli, Man United, Aston Villa v PSG, AEK, Bayern, Villarreal, Viking): all markets checked; the venue and overall runs disagree by 15–45 points on 2–4 games at each venue, so no estimate was moved off the market. Barcelona are without Yamal, Pedri and F. de Jong.",
+    "Southend W1 (1.42), Larne W1 (1.50), Boreham Wood W1 (1.30): under break-even, and no xG."
+   ]
+  },
+  {
+   "id": "2026-12-08-acca-4",
+   "date": "2026-12-08",
+   "mode": "target",
+   "target": 20.0,
+   "variant": "20x",
+   "label": "20x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 19.93,
+   "hitProb": 6.5,
+   "impliedProb": 5.0,
+   "confidence": 59,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "154 matches not yet started have a Bet365 price; 32 shortlisted matches were run through xg.py (24 with xG)."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 23,
+     "max": 30,
+     "why": "xG 10: API-Football xG for every leg (Middlesbrough and Swansea v Bolton over 19 games), plus FotMob/Opta for leg 1. Venue splits 5: halved for the weakest leg (Vicenza and Mantova, 7 games each). Base rates 8: 15–20 games a team."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py injury lists for the Championship legs; nothing verified for Vicenza or Mantova, and no line-ups yet."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one xG source (API-Football), checked against the xg.py output myself; a second source only for leg 1."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand (API feed and betexplorer's bet365.us row)."
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "15:00",
+     "home": "Vicenza Virtus",
+     "away": "Mantova",
+     "competition": "",
+     "market": "W2",
+     "odds": 2.05,
+     "est": 53.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg; the same leg as in the open slip.",
+      "The model gives 69% on venue figures and 55% overall, a midpoint of 62%. That is capped at the market (45.3% de-vigged) + 8, giving 53%.",
+      "Vicenza's xGA is 1.75 a game overall and 2.12 over the last six. Mantova's xG is 1.80 over their last six. FotMob (Opta) figures this morning were close: Vicenza 0.91 for and 1.65 against at home, Mantova 1.47 for away.",
+      "Vicenza are 19th with 2 wins in 15 and none in 6. Mantova are 3rd."
+     ],
+     "against": "the venue and overall runs are 14 points apart; Mantova lost 4-1 at Avellino and drew 2-2 with Ascoli in their last two; Vicenza have drawn 3 of their last 4 in a relegation fight; no team news; betexplorer's bet365.us price is 2.00.",
+     "stats": {
+      "homeXg": 0.85,
+      "homeXga": 1.68,
+      "awayXg": 1.47,
+      "awayXga": 1.26,
+      "leagueHome": 1.48,
+      "leagueAway": 1.18,
+      "model": 69.0,
+      "modelOverall": 55.0,
+      "expHome": 0.72,
+      "expAway": 2.09
+     },
+     "record": [
+      {
+       "team": "Mantova",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 11,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Vicenza Virtus",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Mantova",
+       "games": "all",
+       "market": "W2",
+       "hits": 7,
+       "of": 15,
+       "goalsFor": 23,
+       "goalsAgainst": 17
+      }
+     ],
+     "news": [
+      {
+       "team": "Vicenza Virtus",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Mantova",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The venue and overall runs are 14 points apart",
+      "Mantova lost 4-1 at Avellino and drew 2-2 with Ascoli in their last two",
+      "Vicenza have drawn 3 of their last 4 in a relegation fight",
+      "No team news",
+      "Betexplorer's bet365.us price is 2.00"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "20:45",
+     "home": "West Brom",
+     "away": "Cardiff",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.62,
+     "est": 66.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg; the same leg as in the open slip.",
+      "The model gives 74% on venue figures and 63% overall, a midpoint of 68%. That is capped at the market (58.2%) + 8, giving 66%.",
+      "West Brom's xG over their last six is 2.60 and their xGA 0.92. Cardiff have no away wins in 9 (7-19 on goals) and an xGA of 2.43 over their last six.",
+      "Cardiff are without four players, including the suspended A. Robertson, and their keeper Lawlor is doubtful."
+     ],
+     "against": "Cardiff's overall xG (1.79) is far better than their away figure (1.17), and only the venue split makes the gap big; West Brom drew 3 of 9 at home; betexplorer's bet365.us price is 1.57.",
+     "stats": {
+      "homeXg": 1.94,
+      "homeXga": 1.0,
+      "awayXg": 1.17,
+      "awayXga": 2.13,
+      "leagueHome": 1.61,
+      "leagueAway": 1.32,
+      "model": 74.0,
+      "modelOverall": 63.0,
+      "expHome": 2.57,
+      "expAway": 0.89
+     },
+     "record": [
+      {
+       "team": "West Brom",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 14,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Cardiff",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 9,
+       "goalsFor": 7,
+       "goalsAgainst": 19
+      },
+      {
+       "team": "West Brom",
+       "games": "all",
+       "market": "W1",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 31,
+       "goalsAgainst": 18
+      }
+     ],
+     "news": [
+      {
+       "team": "West Brom",
+       "player": "Diakite",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Brom",
+       "player": "Galves",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Brom",
+       "player": "I. Price",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Chambers",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "I. Davies",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "P. Ng",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Cardiff",
+       "player": "A. Robertson",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Lawlor",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "Cardiff",
+       "player": "Osho",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Cardiff's overall xG (1.79) is far better than their away figure (1.17), and only the venue split makes the gap big",
+      "West Brom drew 3 of 9 at home",
+      "Betexplorer's bet365.us price is 1.57"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "21:00",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "competition": "",
+     "market": "W2",
+     "odds": 3.0,
+     "est": 37.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 44% on venue figures and 39% overall, a midpoint of 41.5%. The two runs agree within 5 points.",
+      "Middlesbrough have the better underlying numbers: xG 2.00 for and 0.94 against a game overall (West Ham 1.98 and 1.20), 2.03 for and 0.93 against away. They have 10 wins in 19 to West Ham's 7.",
+      "West Ham are without J. Bowen, and their keeper Areola is doubtful.",
+      "Price: betexplorer's bet365.us row moved to 3.00 at 09:34 CET (West Ham 2.15), from 2.75 in the API feed at 09:14 CET (West Ham 2.40). The fresher 3.00 is quoted. Re-anchored on the new market (30.8% de-vigged), the cap would allow 38.8%. I estimate 37%, trimmed because the move is against this leg and I found no reason for it."
+     ],
+     "against": "an unexplained move towards West Ham this morning may be team news I have not seen; Middlesbrough won only 3 of 9 away (13-12 on goals), so the away results lag their away xG; West Ham score 2.2 a game at home; a draw is a real outcome in an evenly priced match.",
+     "stats": {
+      "homeXg": 2.26,
+      "homeXga": 1.02,
+      "awayXg": 2.03,
+      "awayXga": 0.93,
+      "leagueHome": 1.61,
+      "leagueAway": 1.32,
+      "model": 44.0,
+      "modelOverall": 39.0,
+      "expHome": 1.31,
+      "expAway": 1.57
+     },
+     "record": [
+      {
+       "team": "Middlesbrough",
+       "games": "away",
+       "market": "W2",
+       "hits": 3,
+       "of": 9,
+       "goalsFor": 13,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Middlesbrough",
+       "games": "all",
+       "market": "W2",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 35,
+       "goalsAgainst": 23
+      },
+      {
+       "team": "West Ham",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 9,
+       "goalsFor": 20,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "West Ham",
+       "games": "all",
+       "market": "W1",
+       "hits": 7,
+       "of": 19,
+       "goalsFor": 40,
+       "goalsAgainst": 26
+      }
+     ],
+     "news": [
+      {
+       "team": "West Ham",
+       "player": "J. Bowen",
+       "role": "forward",
+       "status": "out"
+      },
+      {
+       "team": "West Ham",
+       "player": "K. Lamadrid",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "West Ham",
+       "player": "A. Areola",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "West Ham",
+       "player": "K. Walker-Peters",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Middlesbrough",
+       "player": "A. Jones",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Middlesbrough",
+       "player": "C. Barron",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Middlesbrough",
+       "player": "R. Pukstas",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "An unexplained move towards West Ham this morning may be team news I have not seen",
+      "Middlesbrough won only 3 of 9 away (13-12 on goals), so the away results lag their away xG",
+      "West Ham score 2.2 a game at home",
+      "A draw is a real outcome in an evenly priced match"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "20:45",
+     "home": "Swansea",
+     "away": "Bolton",
+     "competition": "",
+     "market": "BTTS&O2.5",
+     "odds": 2.0,
+     "est": 50.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Fair, not a value leg; it is here only to bring the total up to 20x.",
+      "The model gives 61% on both venue and overall figures. Pulled halfway to the league-average Poisson for BTTS & O2.5 (47.3%, at the league's 1.61 and 1.32 xG): 54%.",
+      "Each side's expected goals: Swansea 2.21, Bolton 1.48. Bolton's xGA is 1.87 away; Swansea's xGA is 1.36 at home and 2.16 over their last six.",
+      "I cut 54% to 50%: Swansea's striker A. Idah is out, Bolton's McAtee is doubtful, and Swansea's home games had both teams score only 3 times in 9."
+     ],
+     "against": "Swansea conceded only 5 goals in 9 home games; Idah's absence; Bolton's midfielder Sheehan is suspended; combo price only from the API feed (09:14 CET), and betexplorer has no combo market to check it against.",
+     "stats": {
+      "homeXg": 1.9,
+      "homeXga": 1.36,
+      "awayXg": 1.44,
+      "awayXga": 1.87,
+      "leagueHome": 1.61,
+      "leagueAway": 1.32,
+      "model": 61.0,
+      "modelOverall": 60.0,
+      "expHome": 2.21,
+      "expAway": 1.48
+     },
+     "record": [
+      {
+       "team": "Swansea",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 16,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Swansea",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 9,
+       "goalsFor": 16,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Bolton",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 15,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Bolton",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 15,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Swansea",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 32,
+       "goalsAgainst": 24
+      },
+      {
+       "team": "Bolton",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 13,
+       "of": 19,
+       "goalsFor": 29,
+       "goalsAgainst": 36
+      }
+     ],
+     "news": [
+      {
+       "team": "Swansea",
+       "player": "A. Idah",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Swansea",
+       "player": "C. Burgess",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Swansea",
+       "player": "G. Franco",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Bolton",
+       "player": "J. Sheehan",
+       "role": "midfielder",
+       "status": "suspended"
+      },
+      {
+       "team": "Bolton",
+       "player": "J. McAtee",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Bolton",
+       "player": "J. Nelson",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Bolton",
+       "player": "R. Hardie",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Swansea conceded only 5 goals in 9 home games",
+      "Idah's absence",
+      "Bolton's midfielder Sheehan is suspended",
+      "Combo price only from the API feed (09:14 CET), and betexplorer has no combo market to check it against"
+     ]
+    }
+   ],
+   "rejected": [
+    "Harrogate Town v Woking W1 (1.53): the goals-only model gives 72%, but the estimate is capped at the market (59.9%) + 8, giving 67% against 65.4% needed. No xG exists for the National League.",
+    "Millwall W1 (2.50 in the feed, 2.45 on betexplorer): the model midpoint is 46%, capped at 45.6%, but Millwall have lost 5 of their last 6 and are without five players (Luongo, Leonard, Crama and two more). I estimate 42%. Adding it would take both slips about 25% over their target.",
+    "Benevento W1 (1.46 on betexplorer at 09:39 CET, 1.53 in the feed): 67% after Scognamillo's suspension, against 68.5% needed at 1.46.",
+    "QPR W1 (3.20): the model midpoint is 37.5%, but the venue and overall runs are 11 points apart (43% and 32%).",
+    "West Brom W1 & BTTS (2.88): 37% against 34.7% needed, but it takes the hit chance below that of the straight win at these totals.",
+    "Mantova W2 & O2.5 (3.25): with W2 capped at 53%, the joint is about 32% against 30.8% needed, a worse shot than the straight win.",
+    "Nea Salamis v Karmiotissa BTTS & O2.5 (2.20): the model gives 50% against 45.5% needed, but there is xG for only 49 of 90 league games, so Swansea's leg (full xG) was preferred.",
+    "Swansea O2.5 (1.62) and BTTS (1.67): about 62% each, roughly fair, but neither reaches the target as a fourth leg.",
+    "Birmingham W1 (1.45): 67% midpoint against 69% needed. Birmingham O2.5 (1.67): 60% pulled back, exactly at break-even.",
+    "Ascoli W1 (1.73): 54% against 58%. Blackburn v Norwich W2 (2.05): 45% against 49%. Wrexham W1 (1.75): 48% against 57%. National Bank W1 (1.60): 51% against 63%. Sampdoria W1 (3.70): 30% against 27%, but the venue and overall runs are 12 points apart.",
+    "Champions League matches (Barcelona v Man City, Roma, Napoli, Man United, Aston Villa v PSG, AEK, Bayern, Villarreal, Viking): all markets checked; the venue and overall runs disagree by 15–45 points on 2–4 games at each venue, so no estimate was moved off the market. Barcelona are without Yamal, Pedri and F. de Jong.",
+    "Southend W1 (1.42), Larne W1 (1.50), Boreham Wood W1 (1.30): under break-even, and no xG."
    ]
   },
   {
