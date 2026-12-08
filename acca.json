@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:21:24+00:00",
+ "generatedAt": "2026-12-08T07:48:09+00:00",
  "slips": [
   {
    "id": "2026-12-07-acca",
@@ -10,7 +10,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 8.99,
    "hitProb": 12.3,
    "impliedProb": 11.1,
@@ -60,8 +60,8 @@
      "odds": 1.65,
      "est": 62.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-2",
      "points": [
       "Midpoint 67%, pulled back to 64% (league over 2.5 rate 61%); Bet365's price implies 57%.",
       "Rijeka score 2.29 a game at home and have won 5 of 7 there; Lokomotiva have one away win and concede 2.0 a game away."
@@ -129,8 +129,8 @@
      "odds": 1.75,
      "est": 58.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Midpoint 61%, pulled back to 60% (league rate 60%); the price implies 54%.",
       "Göztepe have the best away record in the league (4-2-1) and their away games average 3.7 goals; Kasımpaşa are unbeaten at home."
@@ -234,8 +234,8 @@
      "odds": 1.8,
      "est": 57.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-1",
      "points": [
       "Midpoint 68%, pulled back to 64% (league rate 60%); the price implies 53%, so the estimate is held to 57%.",
       "Sassuolo concede 2.5 a game away and have lost 5 of 6 there; both defences allow about 1.8 to 2.1 xG at this venue."
@@ -321,8 +321,8 @@
      "odds": 1.73,
      "est": 60.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "Midpoint 65%, pulled back to 62% (league rate 60%); the price implies 55%.",
       "Fiorentina have no clean sheet all season and concede 2.2 a game; Cagliari lost their last four away games 0-4, 2-4, 1-2, 0-2."
@@ -1859,16 +1859,25 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-06",
+  "to": "2026-12-07",
   "all": {
    "name": "All legs",
-   "count": 12,
-   "landed": 58.3,
-   "estimated": 56.8,
-   "implied": 55.9,
-   "returnPct": 4.2
+   "count": 16,
+   "landed": 62.5,
+   "estimated": 57.4,
+   "implied": 56.3,
+   "returnPct": 10.6
   },
   "markets": [
+   {
+    "name": "Over 2.5 goals",
+    "count": 8,
+    "landed": 62.5,
+    "estimated": 60.9,
+    "implied": 59.9,
+    "returnPct": 3.6,
+    "code": "O2.5"
+   },
    {
     "name": "Home win",
     "count": 5,
@@ -1877,15 +1886,6 @@
     "implied": 53.5,
     "returnPct": 49.0,
     "code": "W1"
-   },
-   {
-    "name": "Over 2.5 goals",
-    "count": 4,
-    "landed": 50.0,
-    "estimated": 62.5,
-    "implied": 62.1,
-    "returnPct": -22.3,
-    "code": "O2.5"
    },
    {
     "name": "Both teams score",
@@ -1917,19 +1917,19 @@
    },
    {
     "name": "50–60%",
-    "count": 9,
-    "landed": 66.7,
-    "estimated": 54.9,
-    "implied": 54.1,
-    "returnPct": 23.0
+    "count": 11,
+    "landed": 63.6,
+    "estimated": 55.4,
+    "implied": 54.5,
+    "returnPct": 17.0
    },
    {
     "name": "60–70%",
-    "count": 1,
-    "landed": 0.0,
-    "estimated": 68.0,
-    "implied": 66.7,
-    "returnPct": -100.0
+    "count": 3,
+    "landed": 66.7,
+    "estimated": 63.3,
+    "implied": 61.7,
+    "returnPct": 12.7
    },
    {
     "name": "70–100%",
@@ -1941,9 +1941,9 @@
    }
   ],
   "slips": {
-   "count": 4,
+   "count": 5,
    "landed": 0,
-   "expected": 0.6
+   "expected": 0.8
   }
  }
 }
