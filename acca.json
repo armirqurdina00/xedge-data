@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:10:31+00:00",
+ "generatedAt": "2026-12-08T09:18:04+00:00",
  "slips": [
   {
    "id": "2026-12-08-acca",
@@ -11,10 +11,10 @@
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "pending",
-   "totalOdds": 5.08,
-   "hitProb": 23.0,
-   "impliedProb": 19.7,
-   "confidence": 54,
+   "totalOdds": 3.32,
+   "hitProb": 35.0,
+   "impliedProb": 30.1,
+   "confidence": 59,
    "confidenceParts": [
     {
      "name": "Choice of games",
@@ -24,21 +24,21 @@
     },
     {
      "name": "Stats behind the legs",
-     "score": 18,
+     "score": 23,
      "max": 30,
-     "why": "xG 5: API-Football xG for legs 1 and 2, none in the API for the National League (leg 3). Venue splits 5: 7–10 games each (Vicenza and Mantova only 7), so halved. Win base rates 8: over 15–20 games."
+     "why": "xG 10: API-Football xG for both legs, and a second source (FotMob/Opta) for leg 1. Venue splits 5: 7–10 games each (Vicenza and Mantova only 7), so halved. Win base rates 8: over 15–20 games."
     },
     {
      "name": "Team news",
      "score": 0,
      "max": 20,
-     "why": "Injury list for West Brom v Cardiff only (from this morning). Nothing verified for Vicenza, Mantova, Harrogate or Woking, and no line-ups."
+     "why": "Injury list for West Brom v Cardiff only (from this morning). Nothing verified for Vicenza or Mantova, and no line-ups."
     },
     {
      "name": "Sources",
      "score": 8,
      "max": 15,
-     "why": "Leg 1 has two independent xG sources that broadly agree (FotMob/Opta this morning, API-Football now). Legs 2 and 3 rest on one source each (API-Football xG, and goals counts for Harrogate). I checked all figures myself against the xg.py output."
+     "why": "Leg 1 has two independent xG sources that broadly agree (FotMob/Opta this morning, API-Football now). Leg 2 rests on one source (API-Football xG). I checked all figures myself against the xg.py output."
     },
     {
      "name": "Prices",
@@ -47,8 +47,8 @@
      "why": "Second-hand (API feed refreshed at 10:05 CET; betexplorer not reachable on this run)."
     }
    ],
-   "whyTotal": "only these three legs are clearly above break-even. The next best, Swansea v Bolton O2.5 (1.62, about 62% against 61.7%) and Benevento W1 (1.46 on betexplorer, 67% against 68.5%), are only at fair. Either would cut the hit chance from 23% to about 15% without adding value, so the slip stops at three.",
-   "pricesNote": "Prices: the refreshed API feed (Bet365) still shows Mantova 2.05 (updated 07:01 CET), West Brom 1.62 (09:14 CET) and Harrogate 1.53 (09:25 CET). No betexplorer page could be found for a fresh Bet365 re-read on this run. This morning's betexplorer Bet365 prices were Mantova 2.00 and West Brom 1.57, which would make the total 4.80. Check all three before placing.",
+   "whyTotal": "only these two legs are clearly above break-even with xG behind them (about 4 points each). Harrogate Town W1 was in the slip at first and was taken out by hand at about 10:30 CET (see Rejected): 1.6 points above break-even, with no xG, is inside the error of the estimate. The next best, Swansea v Bolton O2.5 and Benevento W1, are only at fair, so the slip stops at two.",
+   "pricesNote": "Prices: the refreshed API feed (Bet365) still shows Mantova 2.05 (updated 07:01 CET) and West Brom 1.62 (09:14 CET). No betexplorer page could be found for a fresh Bet365 re-read on this run. This morning's betexplorer Bet365 prices were Mantova 2.00 and West Brom 1.57, which would make the total 3.14. Check both before placing.",
    "legs": [
     {
      "n": "1",
@@ -253,88 +253,10 @@
       "West Brom drew 3 of 9 at home",
       "Bet365 was 1.57 on betexplorer last night"
      ]
-    },
-    {
-     "n": "3",
-     "kickoff": "20:45",
-     "home": "Harrogate Town",
-     "away": "Woking",
-     "competition": "",
-     "market": "W1",
-     "odds": 1.53,
-     "est": 67.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "The goals model gives a midpoint of 72%, capped at the market (59.9%) + 8, which is about 68%. The estimate is 67% because there is no xG and no team news.",
-      "Harrogate are 8-1-1 at home with 30-11 on goals and over 2.5 in all 10. Woking are 19th and have lost 5 of 10 away."
-     ],
-     "against": "no xG exists for the National League in the API or elsewhere. Harrogate have won 2 of their last 6 (LDWLWD). No team news for Harrogate. Not a value leg (1.6 points above break-even).",
-     "stats": {
-      "homeXg": null,
-      "homeXga": null,
-      "awayXg": null,
-      "awayXga": null,
-      "leagueHome": 1.73,
-      "leagueAway": 1.42,
-      "model": 75.0,
-      "modelOverall": 69.0,
-      "expHome": 2.95,
-      "expAway": 1.08
-     },
-     "record": [
-      {
-       "team": "Harrogate Town",
-       "games": "home",
-       "market": "W1",
-       "hits": 8,
-       "of": 10,
-       "goalsFor": 30,
-       "goalsAgainst": 11
-      },
-      {
-       "team": "Woking",
-       "games": "away",
-       "market": "W2",
-       "hits": 4,
-       "of": 10,
-       "goalsFor": 14,
-       "goalsAgainst": 17
-      },
-      {
-       "team": "Harrogate Town",
-       "games": "all",
-       "market": "W1",
-       "hits": 12,
-       "of": 20,
-       "goalsFor": 43,
-       "goalsAgainst": 27
-      }
-     ],
-     "news": [
-      {
-       "team": "Harrogate Town",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Woking",
-       "player": "Diarra",
-       "role": "",
-       "status": "doubtful"
-      }
-     ],
-     "risks": [
-      "No xG exists for the National League in the API or elsewhere",
-      "Harrogate have won 2 of their last 6 (LDWLWD)",
-      "No team news for Harrogate",
-      "Not a value leg (1.6 points above break-even)"
-     ]
     }
    ],
    "rejected": [
+    "Harrogate Town v Woking W1 (1.53): in the slip at first, taken out by hand. The goals-only model gives 72%, but the estimate is capped at the market (59.9%) + 8, so it is really the market plus the maximum allowed move: 67% against 65.4% needed, 1.6 points. No xG exists for the National League, no team news for Harrogate, and they have won 2 of their last 6.",
     "Swansea v Bolton O2.5 (1.62): the xG model gives 71%, 64% after pulling halfway to the league rate. I cut that to 62% because Swansea's home games went over only 5 times in 9 (16-5 on goals). That is fair at best against 61.7% needed. BTTS (1.62) and BTTS & O2.5 (1.95) have the same problem: BTTS landed in only 3 of Swansea's 9 home games.",
     "Benevento W1 (1.46 on betexplorer this morning, 1.53 in the feed): the model midpoint is 70%, estimate 67% after Benevento's 1 win in 6 and Scognamillo's suspension, against 68.5% needed at 1.46.",
     "Birmingham W1 (1.45): 67% midpoint against 69% needed. Birmingham O2.5 (1.67): 60% pulled back, exactly at break-even.",
