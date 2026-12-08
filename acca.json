@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:38:15+00:00",
+ "generatedAt": "2026-12-08T09:39:06+00:00",
  "slips": [
   {
    "id": "2026-12-08-acca-2",
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "id": "2026-12-08-acca-3",
+   "id": "2026-12-08-acca-2",
    "date": "2026-12-08",
    "mode": "target",
    "target": 10.0,
@@ -658,7 +658,7 @@
    ]
   },
   {
-   "id": "2026-12-08-acca-4",
+   "id": "2026-12-08-acca-3",
    "date": "2026-12-08",
    "mode": "target",
    "target": 20.0,
@@ -3046,29 +3046,29 @@
   "to": "2026-12-07",
   "all": {
    "name": "All legs",
-   "count": 16,
-   "landed": 62.5,
-   "estimated": 57.4,
-   "implied": 56.3,
-   "returnPct": 10.6
+   "count": 13,
+   "landed": 53.8,
+   "estimated": 58.0,
+   "implied": 56.2,
+   "returnPct": -4.8
   },
   "markets": [
    {
     "name": "Over 2.5 goals",
-    "count": 8,
-    "landed": 62.5,
-    "estimated": 60.9,
+    "count": 7,
+    "landed": 57.1,
+    "estimated": 61.3,
     "implied": 59.9,
-    "returnPct": 3.6,
+    "returnPct": -5.4,
     "code": "O2.5"
    },
    {
     "name": "Home win",
-    "count": 5,
-    "landed": 80.0,
-    "estimated": 54.8,
-    "implied": 53.5,
-    "returnPct": 49.0,
+    "count": 3,
+    "landed": 66.7,
+    "estimated": 55.7,
+    "implied": 52.4,
+    "returnPct": 26.7,
     "code": "W1"
    },
    {
@@ -3101,11 +3101,11 @@
    },
    {
     "name": "50–60%",
-    "count": 11,
-    "landed": 63.6,
-    "estimated": 55.4,
-    "implied": 54.5,
-    "returnPct": 17.0
+    "count": 8,
+    "landed": 50.0,
+    "estimated": 55.5,
+    "implied": 53.6,
+    "returnPct": -5.6
    },
    {
     "name": "60–70%",
@@ -3125,9 +3125,9 @@
    }
   ],
   "slips": {
-   "count": 5,
+   "count": 4,
    "landed": 0,
-   "expected": 0.8
+   "expected": 0.7
   }
  }
 }
