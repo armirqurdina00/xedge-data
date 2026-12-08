@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T08:46:08+00:00",
+ "generatedAt": "2026-12-08T08:46:16+00:00",
  "slips": [
   {
    "id": "2026-12-08-acca",
@@ -9,7 +9,7 @@
    "variant": "open",
    "label": "Open",
    "bookmaker": "Bet365",
-   "timezone": "",
+   "timezone": "CET",
    "status": "pending",
    "totalOdds": 5.08,
    "hitProb": 24.0,
