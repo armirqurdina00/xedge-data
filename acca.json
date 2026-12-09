@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:52:01+00:00",
+ "generatedAt": "2026-12-09T23:52:07+00:00",
  "slips": [
   {
    "id": "2026-12-10-acca",
@@ -747,7 +747,7 @@
       "xG: UEFA only (no domestic cross-check, request cap). KuPS concede 2.60 xG a game at home (3 games) and 2.31 overall; CSKA 1.65 xG / 1.92 xGA away. Venue 85% and overall 56% raw: a 29-point spread, so this is an uncertain figure; midpoint pulled halfway to 55.5% gives 63.0%.",
       "Estimate 60% (market 54.6%): what the stats see is two leaky defences (both concede 1.8–2.6 xG a game in Europe) and CSKA over in all 4 of their European games."
      ],
-     "against": "venue and overall runs far apart; KuPS have scored 4 in 6 and only 1 of 3 home games went over; December in Finland (cold, heavy pitch, played on artificial turf at Kuopio is likely); no team news; no domestic check.",
+     "against": "venue and overall runs far apart; KuPS have scored 4 in 6 and only 1 of 3 home games went over; December in Finland (cold, possibly a heavy pitch); no team news; no domestic check.",
      "stats": {
       "homeXg": 1.33,
       "homeXga": 2.6,
@@ -815,7 +815,7 @@
      "risks": [
       "Venue and overall runs far apart",
       "KuPS have scored 4 in 6 and only 1 of 3 home games went over",
-      "December in Finland (cold, heavy pitch, played on artificial turf at Kuopio is likely)",
+      "December in Finland (cold, possibly a heavy pitch)",
       "No team news",
       "No domestic check"
      ]
@@ -880,7 +880,7 @@
      "why": "Second-hand: the API-Football Bet365 feed re-read on betexplorer at about 00:50 CET; check every price before placing."
     }
    ],
-   "whyTotal": "the 0x legs plus Thun W1 (the only promising long price) and Aarhus v Twente O2.5; 10.6% over 20x because AZ drifted to 1.42 (19.9% at the feed price). Swapping Twente O2.5 for KuPS v CSKA O2.5 would give 23.6 (18% over), and without a fourth leg the slip stops at 13.7.",
+   "whyTotal": "the 0x legs plus Thun W1 (the only promising long price) and Aarhus v Twente O2.5; 10.6% over 20x because AZ drifted to 1.42 (21.5 at the feed price of 1.38). Swapping Twente O2.5 for KuPS v CSKA O2.5 would give 23.6 (18% over), and without a fourth leg the slip stops at 13.7.",
    "pricesNote": "",
    "legs": [
     {
@@ -5599,15 +5599,6 @@
     "code": "W1"
    },
    {
-    "name": "Both teams score",
-    "count": 2,
-    "landed": 50.0,
-    "estimated": 54.5,
-    "implied": 53.4,
-    "returnPct": -2.5,
-    "code": "BTTS"
-   },
-   {
     "name": "Away win",
     "count": 2,
     "landed": 50.0,
@@ -5615,6 +5606,15 @@
     "implied": 48.2,
     "returnPct": 2.5,
     "code": "W2"
+   },
+   {
+    "name": "Both teams score",
+    "count": 2,
+    "landed": 50.0,
+    "estimated": 54.5,
+    "implied": 53.4,
+    "returnPct": -2.5,
+    "code": "BTTS"
    }
   ],
   "bands": [
