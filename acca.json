@@ -1,6 +1,1344 @@
 {
- "generatedAt": "2026-12-09T07:00:02+00:00",
+ "generatedAt": "2026-12-09T23:52:01+00:00",
  "slips": [
+  {
+   "id": "2026-12-10-acca",
+   "date": "2026-12-10",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 3.69,
+   "hitProb": 29.8,
+   "impliedProb": 27.1,
+   "confidence": 57,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "99 matches not yet started have a Bet365 price; 28 shortlisted matches have an xG model from xg.py."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 15,
+     "max": 30,
+     "why": "xG 5: API-Football xG for both sides, with the domestic cross-check for both legs, halved because every venue sample is under 8 games (UEFA 2–5, domestic 6–7). Venue splits 5: halved, same reason. Base rates 5: halved, European counts are 2–11 games."
+    },
+    {
+     "name": "Team news",
+     "score": 6,
+     "max": 20,
+     "why": "Injuries and suspensions from news.py for both matches (Hoffenheim without three defenders, AZ without Kees Smit and four others); no line-ups yet and no second source found."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one source (API-Football). I checked every figure against the xg.py output myself. FootyStats is blocked from this server."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand: the API-Football Bet365 feed (20:10 CET) re-read on betexplorer at about 00:50 CET; check both before placing."
+    }
+   ],
+   "whyTotal": "AZ W1 and Anderlecht W1 are the only legs where the domestic cross-check ran, agreed with the UEFA figures (within 5–9 points, no flag) and put the stats at or above the price; together they clear 3.00 with the highest hit chance of any set. Every other candidate is either flagged (estimate kept on the market) or rests on 2–4 European games with no domestic check, so it is left for the 10x and 20x.",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "18:45",
+     "home": "AZ Alkmaar",
+     "away": "Sturm Graz",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.42,
+     "est": 71.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG used: the xg.py used row (UEFA 1/3, domestic 2/3) gives 72.0%. UEFA venue 2.45 xG / 0.82 xGA for AZ at home against Sturm's 0.98 xG / 2.75 xGA away (only 2 games each, venue 91% vs overall 65%: too thin on its own). Domestic cross-check: AZ 2.54 xG / 1.24 xGA at home in the Eredivisie (7 games), Sturm 1.50 / 1.55 away in Austria (7 games); domestic venue 70%, overall 68%, so the two domestic runs agree within 3 points and no UEFA/domestic flag (9 points).",
+      "Estimate 71%: one point under the used row because Bet365 drifted from 1.38 (API feed) to 1.42 (betexplorer, 23:00 CET 9 Dec): de-vigged 66% now. What the stats see that the price doesn't: Sturm concede 2.75 xG a game away in Europe and 1.55 in their own league; AZ create 2.5 xG at home domestically."
+     ],
+     "against": "the price drifting towards Sturm may know something (line-up, rotation); AZ miss Kees Smit and four others; UEFA samples are two games; a 66–71% favourite still fails one time in three.",
+     "stats": {
+      "homeXg": 2.45,
+      "homeXga": 0.82,
+      "awayXg": 0.98,
+      "awayXga": 2.75,
+      "leagueHome": 1.79,
+      "leagueAway": 1.42,
+      "model": 91.0,
+      "modelOverall": 65.0,
+      "expHome": 3.76,
+      "expAway": 0.57
+     },
+     "record": [
+      {
+       "team": "AZ Alkmaar",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 2,
+       "goalsFor": 3,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Sturm Graz",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "AZ Alkmaar",
+       "games": "all",
+       "market": "W1",
+       "hits": 3,
+       "of": 5,
+       "goalsFor": 11,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Sturm Graz",
+       "games": "all",
+       "market": "W2",
+       "hits": 1,
+       "of": 5,
+       "goalsFor": 4,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "AZ Alkmaar",
+       "player": "K. Smit",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "S. Resink",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "L. Schouten",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "J. Hornkamp",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "Weslley Patati",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "A. Oufkir",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "L. Grgic",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "D. Khudyakov",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "",
+       "role": "",
+       "status": "3 others out or inactive"
+      }
+     ],
+     "risks": [
+      "The price drifting towards Sturm may know something (line-up, rotation)",
+      "AZ miss Kees Smit and four others",
+      "UEFA samples are two games",
+      "A 66–71% favourite still fails one time in three"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "18:45",
+     "home": "Anderlecht",
+     "away": "1899 Hoffenheim",
+     "competition": "",
+     "market": "W1",
+     "odds": 2.6,
+     "est": 42.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA venue run 50% (Anderlecht 2.21 xG / 0.92 xGA at home over 5 games, Hoffenheim 1.50 / 1.23 away over 2), overall 58%; domestic cross-check 49% (Anderlecht 2.31 xG / 0.71 xGA at home in Belgium, Hoffenheim 1.67 / 1.46 away in the Bundesliga, 6 games each). Used row 50.5%, UEFA and domestic within 5 points, no flag.",
+      "Market de-vigged 36.7%; the model is 14 points above it, near the 15-point data-problem line, so the estimate is held at 42% (cap would allow 44.7%). What the stats see: Hoffenheim concede 1.46–1.62 xG a game domestically and are missing three defenders (Hranac, Hajdari, Gendrey) with two more doubtful; Anderlecht have won 4 of 5 at home in Europe."
+     ],
+     "against": "the league-strength scaling (Belgium 0.78 vs Bundesliga 0.93) is rough and the price may simply rate the Bundesliga side higher; Hoffenheim's two European away games are too few to judge; a draw (3.80) is live.",
+     "stats": {
+      "homeXg": 2.21,
+      "homeXga": 0.92,
+      "awayXg": 1.5,
+      "awayXga": 1.23,
+      "leagueHome": 1.79,
+      "leagueAway": 1.42,
+      "model": 50.0,
+      "modelOverall": 58.0,
+      "expHome": 1.52,
+      "expAway": 0.97
+     },
+     "record": [
+      {
+       "team": "Anderlecht",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 5,
+       "goalsFor": 12,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Anderlecht",
+       "games": "all",
+       "market": "W1",
+       "hits": 8,
+       "of": 11,
+       "goalsFor": 23,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "games": "all",
+       "market": "W2",
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 9,
+       "goalsAgainst": 7
+      }
+     ],
+     "news": [
+      {
+       "team": "1899 Hoffenheim",
+       "player": "R. Hranac",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "A. Hajdari",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "V. Gendrey",
+       "role": "right-back",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "N. De Cat",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "Bernardo",
+       "role": "left-back",
+       "status": "doubtful"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "W. Burger",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "",
+       "role": "",
+       "status": "2 others off the roster"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "L. Hey",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "I. Camara",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "I. Koutsoupias",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "The league-strength scaling (Belgium 0.78 vs Bundesliga 0.93) is rough and the price may simply rate the Bundesliga side higher",
+      "Hoffenheim's two European away games are too few to judge",
+      "A draw (3.80) is live"
+     ]
+    }
+   ],
+   "rejected": [
+    "Brighton v Monaco, W1 1.48 (checked W1, O2.5, BTTS, W1&O2.5): UEFA-only figures (domestic check cut by the request cap). Brighton's 0.08 xGA over 3 home games against weak sides gives a 73.5% W1 but also a 29% O2.5 against a 60% market, a sign the sample is unrepresentative; Monaco have won all 3 European away games. Held near the market at 65%: 65% × 1.48 = 0.96, under the bar.",
+    "Bournemouth v Plzen, W1 1.27: used row 67.7% against 74.4% market. Bayer Leverkusen v Beşiktaş (W1, O2.5, BTTS checked): W1 54% vs 64%, O2.5 60% vs 68%; stats below the price.",
+    "Red Bull Salzburg v Sparta Praha, O2.5 1.53: used 64.6% vs 62.0% market, but the match is flagged (UEFA and domestic 11.9 points apart on W1), so the estimate stays on the market (0.95). Salzburg also miss eight, including striker Tabakovic.",
+    "AC Milan v Sunderland, O2.5 1.91 / BTTS&O2.5 2.30: model above the price, but the UEFA and domestic runs are 50.8 points apart on the result, so the estimate stays on the market; both squads are depleted (Milan 7 out incl. Rabiot, Loftus-Cheek; Sunderland 8 incl. Xhaka, Brobbey).",
+    "Rennes v Dinamo Zagreb, Marseille v Celta Vigo, Brann v Braga, Lyon v Union SG, Omonia v Celtic, Levski v Lillestrom (O2.5 and result markets): all flagged (12–36 points UEFA/domestic gap); UEFA and domestic goals runs point opposite ways. Estimates stay on the market.",
+    "FC Copenhagen v Lugano, W1 1.83: used 57.7% vs 51.2%, but flagged (29.8 points); market kept.",
+    "Hajduk Split W1, Freiburg v Panathinaikos W2, Jagiellonia W1, St. Truiden W1, Riga W1, Twente W2, Lech v Ferencvaros: model 15+ points from the market on the result (or an absurd sample, Lech conceding 4.07 xG at home), a data problem; market kept, no leg.",
+    "Hearts v Borac W1 1.42, Trabzonspor v Jablonec W1 1.42: stats below the price (59% and 57% vs 66%). AZ v Sturm O2.5 1.50: 64.9% vs break-even 66.7%; the W1 is the stronger leg on that match.",
+    "Leicester v Sheffield Wednesday, Saudi Pro League (Al Diriyah, Abha, Al-Faisaly): no xG in the API (League One run cut by the request cap); not used.",
+    "Celje v Olympiakos, Ararat-Armenia v NEC, Hapoel Beer Sheva v Juventus: no domestic xG for Slovenia/Armenia or flagged (Beer Sheva 15.8); stats at or below the price."
+   ]
+  },
+  {
+   "id": "2026-12-10-acca-2",
+   "date": "2026-12-10",
+   "mode": "target",
+   "target": 10.0,
+   "variant": "10x",
+   "label": "10x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 10.35,
+   "hitProb": 11.5,
+   "impliedProb": 9.7,
+   "confidence": 48,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "99 matches not yet started have a Bet365 price; 28 shortlisted matches have an xG model from xg.py."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 12,
+     "max": 30,
+     "why": "xG 5: API-Football xG for both sides of every leg, halved because samples are under 8 games; the Conference League legs have no domestic cross-check (request cap). Venue splits 4 and base rates 3: 2–5 European games a side for the weakest legs."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py covers the Europa League legs (AZ, Anderlecht), but nothing was found for the Conference League legs in the API or on the web. Scored on the weakest leg."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one source (API-Football). I checked every figure against the xg.py output myself. FootyStats is blocked from this server."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand: the API-Football Bet365 feed re-read on betexplorer at about 00:50 CET; check every price before placing."
+    }
+   ],
+   "whyTotal": "the 0x legs (AZ W1, Anderlecht W1) plus the two promising goals legs with the clearest stats (Twente's 4 of 4 away overs, KuPS's 2.60 xGA at home), which land 3.5% over the target. Thun W1 at 3.70 would take it to 13.7, too far over; no other unflagged leg is promising.",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "18:45",
+     "home": "AZ Alkmaar",
+     "away": "Sturm Graz",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.42,
+     "est": 71.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG used: the xg.py used row (UEFA 1/3, domestic 2/3) gives 72.0%. UEFA venue 2.45 xG / 0.82 xGA for AZ at home against Sturm's 0.98 xG / 2.75 xGA away (only 2 games each, venue 91% vs overall 65%: too thin on its own). Domestic cross-check: AZ 2.54 xG / 1.24 xGA at home in the Eredivisie (7 games), Sturm 1.50 / 1.55 away in Austria (7 games); domestic venue 70%, overall 68%, so the two domestic runs agree within 3 points and no UEFA/domestic flag (9 points).",
+      "Estimate 71%: one point under the used row because Bet365 drifted from 1.38 (API feed) to 1.42 (betexplorer, 23:00 CET 9 Dec): de-vigged 66% now. What the stats see that the price doesn't: Sturm concede 2.75 xG a game away in Europe and 1.55 in their own league; AZ create 2.5 xG at home domestically."
+     ],
+     "against": "the price drifting towards Sturm may know something (line-up, rotation); AZ miss Kees Smit and four others; UEFA samples are two games; a 66–71% favourite still fails one time in three.",
+     "stats": {
+      "homeXg": 2.45,
+      "homeXga": 0.82,
+      "awayXg": 0.98,
+      "awayXga": 2.75,
+      "leagueHome": 1.79,
+      "leagueAway": 1.42,
+      "model": 91.0,
+      "modelOverall": 65.0,
+      "expHome": 3.76,
+      "expAway": 0.57
+     },
+     "record": [
+      {
+       "team": "AZ Alkmaar",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 2,
+       "goalsFor": 3,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Sturm Graz",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "AZ Alkmaar",
+       "games": "all",
+       "market": "W1",
+       "hits": 3,
+       "of": 5,
+       "goalsFor": 11,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Sturm Graz",
+       "games": "all",
+       "market": "W2",
+       "hits": 1,
+       "of": 5,
+       "goalsFor": 4,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "AZ Alkmaar",
+       "player": "K. Smit",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "S. Resink",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "L. Schouten",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "J. Hornkamp",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "Weslley Patati",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "A. Oufkir",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "L. Grgic",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "D. Khudyakov",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "",
+       "role": "",
+       "status": "3 others out or inactive"
+      }
+     ],
+     "risks": [
+      "The price drifting towards Sturm may know something (line-up, rotation)",
+      "AZ miss Kees Smit and four others",
+      "UEFA samples are two games",
+      "A 66–71% favourite still fails one time in three"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "18:45",
+     "home": "Anderlecht",
+     "away": "1899 Hoffenheim",
+     "competition": "",
+     "market": "W1",
+     "odds": 2.6,
+     "est": 42.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA venue run 50% (Anderlecht 2.21 xG / 0.92 xGA at home over 5 games, Hoffenheim 1.50 / 1.23 away over 2), overall 58%; domestic cross-check 49% (Anderlecht 2.31 xG / 0.71 xGA at home in Belgium, Hoffenheim 1.67 / 1.46 away in the Bundesliga, 6 games each). Used row 50.5%, UEFA and domestic within 5 points, no flag.",
+      "Market de-vigged 36.7%; the model is 14 points above it, near the 15-point data-problem line, so the estimate is held at 42% (cap would allow 44.7%). What the stats see: Hoffenheim concede 1.46–1.62 xG a game domestically and are missing three defenders (Hranac, Hajdari, Gendrey) with two more doubtful; Anderlecht have won 4 of 5 at home in Europe."
+     ],
+     "against": "the league-strength scaling (Belgium 0.78 vs Bundesliga 0.93) is rough and the price may simply rate the Bundesliga side higher; Hoffenheim's two European away games are too few to judge; a draw (3.80) is live.",
+     "stats": {
+      "homeXg": 2.21,
+      "homeXga": 0.92,
+      "awayXg": 1.5,
+      "awayXga": 1.23,
+      "leagueHome": 1.79,
+      "leagueAway": 1.42,
+      "model": 50.0,
+      "modelOverall": 58.0,
+      "expHome": 1.52,
+      "expAway": 0.97
+     },
+     "record": [
+      {
+       "team": "Anderlecht",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 5,
+       "goalsFor": 12,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Anderlecht",
+       "games": "all",
+       "market": "W1",
+       "hits": 8,
+       "of": 11,
+       "goalsFor": 23,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "games": "all",
+       "market": "W2",
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 9,
+       "goalsAgainst": 7
+      }
+     ],
+     "news": [
+      {
+       "team": "1899 Hoffenheim",
+       "player": "R. Hranac",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "A. Hajdari",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "V. Gendrey",
+       "role": "right-back",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "N. De Cat",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "Bernardo",
+       "role": "left-back",
+       "status": "doubtful"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "W. Burger",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "",
+       "role": "",
+       "status": "2 others off the roster"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "L. Hey",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "I. Camara",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "I. Koutsoupias",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "The league-strength scaling (Belgium 0.78 vs Bundesliga 0.93) is rough and the price may simply rate the Bundesliga side higher",
+      "Hoffenheim's two European away games are too few to judge",
+      "A draw (3.80) is live"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "21:00",
+     "home": "Aarhus",
+     "away": "Twente",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.62,
+     "est": 64.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA only (the domestic cross-check did not run: xg.py hit its 120-request cap on the Freiburg match). Twente 2.98 xG / 1.61 xGA away (4 games), Aarhus 1.38 / 1.67 at home (2 games). Venue and overall runs agree (87% / 80% raw); pulled halfway to the competition's 55.5% gives 69.7%.",
+      "Estimate 64% (market 58.2%): cut well below the pulled figure because the same sample gives Twente a 79% W2 against a 46% market, a data-problem sign (Twente's numbers include qualifiers against weak sides). What the stats see: Twente have gone over in all 4 European away games and 6 of 8 overall, and Aarhus concede 1.67–1.81 xG a game."
+     ],
+     "against": "no domestic check; Aarhus have had 1 goal in 2 home games (0 of 2 over); tiny samples; no team news found.",
+     "stats": {
+      "homeXg": 1.38,
+      "homeXga": 1.67,
+      "awayXg": 2.98,
+      "awayXga": 1.61,
+      "leagueHome": 1.79,
+      "leagueAway": 1.32,
+      "model": 87.0,
+      "modelOverall": 80.0,
+      "expHome": 1.24,
+      "expAway": 3.77
+     },
+     "record": [
+      {
+       "team": "Aarhus",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 1
+      },
+      {
+       "team": "Twente",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 4,
+       "goalsFor": 12,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Aarhus",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 1,
+       "of": 4,
+       "goalsFor": 5,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Twente",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 22,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "Aarhus",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Twente",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "No domestic check",
+      "Aarhus have had 1 goal in 2 home games (0 of 2 over)",
+      "Tiny samples",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:45",
+     "home": "KuPS",
+     "away": "CSKA Sofia",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.73,
+     "est": 60.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA only (no domestic cross-check, request cap). KuPS concede 2.60 xG a game at home (3 games) and 2.31 overall; CSKA 1.65 xG / 1.92 xGA away. Venue 85% and overall 56% raw: a 29-point spread, so this is an uncertain figure; midpoint pulled halfway to 55.5% gives 63.0%.",
+      "Estimate 60% (market 54.6%): what the stats see is two leaky defences (both concede 1.8–2.6 xG a game in Europe) and CSKA over in all 4 of their European games."
+     ],
+     "against": "venue and overall runs far apart; KuPS have scored 4 in 6 and only 1 of 3 home games went over; December in Finland (cold, heavy pitch, played on artificial turf at Kuopio is likely); no team news; no domestic check.",
+     "stats": {
+      "homeXg": 1.33,
+      "homeXga": 2.6,
+      "awayXg": 1.65,
+      "awayXga": 1.92,
+      "leagueHome": 1.79,
+      "leagueAway": 1.32,
+      "model": 85.0,
+      "modelOverall": 56.0,
+      "expHome": 1.43,
+      "expAway": 3.25
+     },
+     "record": [
+      {
+       "team": "KuPS",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 1,
+       "of": 3,
+       "goalsFor": 3,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "CSKA Sofia",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 2,
+       "goalsFor": 3,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "KuPS",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 4,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "CSKA Sofia",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 4,
+       "goalsFor": 5,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "KuPS",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "CSKA Sofia",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Venue and overall runs far apart",
+      "KuPS have scored 4 in 6 and only 1 of 3 home games went over",
+      "December in Finland (cold, heavy pitch, played on artificial turf at Kuopio is likely)",
+      "No team news",
+      "No domestic check"
+     ]
+    }
+   ],
+   "rejected": [
+    "Brighton v Monaco, W1 1.48 (checked W1, O2.5, BTTS, W1&O2.5): UEFA-only figures (domestic check cut by the request cap). Brighton's 0.08 xGA over 3 home games against weak sides gives a 73.5% W1 but also a 29% O2.5 against a 60% market, a sign the sample is unrepresentative; Monaco have won all 3 European away games. Held near the market at 65%: 65% × 1.48 = 0.96, under the bar.",
+    "Bournemouth v Plzen, W1 1.27: used row 67.7% against 74.4% market. Bayer Leverkusen v Beşiktaş (W1, O2.5, BTTS checked): W1 54% vs 64%, O2.5 60% vs 68%; stats below the price.",
+    "Red Bull Salzburg v Sparta Praha, O2.5 1.53: used 64.6% vs 62.0% market, but the match is flagged (UEFA and domestic 11.9 points apart on W1), so the estimate stays on the market (0.95). Salzburg also miss eight, including striker Tabakovic.",
+    "AC Milan v Sunderland, O2.5 1.91 / BTTS&O2.5 2.30: model above the price, but the UEFA and domestic runs are 50.8 points apart on the result, so the estimate stays on the market; both squads are depleted (Milan 7 out incl. Rabiot, Loftus-Cheek; Sunderland 8 incl. Xhaka, Brobbey).",
+    "Rennes v Dinamo Zagreb, Marseille v Celta Vigo, Brann v Braga, Lyon v Union SG, Omonia v Celtic, Levski v Lillestrom (O2.5 and result markets): all flagged (12–36 points UEFA/domestic gap); UEFA and domestic goals runs point opposite ways. Estimates stay on the market.",
+    "FC Copenhagen v Lugano, W1 1.83: used 57.7% vs 51.2%, but flagged (29.8 points); market kept.",
+    "Hajduk Split W1, Freiburg v Panathinaikos W2, Jagiellonia W1, St. Truiden W1, Riga W1, Twente W2, Lech v Ferencvaros: model 15+ points from the market on the result (or an absurd sample, Lech conceding 4.07 xG at home), a data problem; market kept, no leg.",
+    "Hearts v Borac W1 1.42, Trabzonspor v Jablonec W1 1.42: stats below the price (59% and 57% vs 66%). AZ v Sturm O2.5 1.50: 64.9% vs break-even 66.7%; the W1 is the stronger leg on that match.",
+    "Leicester v Sheffield Wednesday, Saudi Pro League (Al Diriyah, Abha, Al-Faisaly): no xG in the API (League One run cut by the request cap); not used.",
+    "Celje v Olympiakos, Ararat-Armenia v NEC, Hapoel Beer Sheva v Juventus: no domestic xG for Slovenia/Armenia or flagged (Beer Sheva 15.8); stats at or below the price."
+   ]
+  },
+  {
+   "id": "2026-12-10-acca-3",
+   "date": "2026-12-10",
+   "mode": "target",
+   "target": 20.0,
+   "variant": "20x",
+   "label": "20x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 22.13,
+   "hitProb": 5.7,
+   "impliedProb": 4.5,
+   "confidence": 48,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "99 matches not yet started have a Bet365 price; 28 shortlisted matches have an xG model from xg.py."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 12,
+     "max": 30,
+     "why": "xG 5: API-Football xG for both sides of every leg, halved because samples are under 8 games; the Conference League legs have no domestic cross-check (request cap). Venue splits 4 and base rates 3: 2–5 European games a side for the weakest legs."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py covers the Europa League legs (AZ, Anderlecht), but nothing was found for the Conference League legs in the API or on the web. Scored on the weakest leg."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one source (API-Football). I checked every figure against the xg.py output myself. FootyStats is blocked from this server."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand: the API-Football Bet365 feed re-read on betexplorer at about 00:50 CET; check every price before placing."
+    }
+   ],
+   "whyTotal": "the 0x legs plus Thun W1 (the only promising long price) and Aarhus v Twente O2.5; 10.6% over 20x because AZ drifted to 1.42 (19.9% at the feed price). Swapping Twente O2.5 for KuPS v CSKA O2.5 would give 23.6 (18% over), and without a fourth leg the slip stops at 13.7.",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "18:45",
+     "home": "AZ Alkmaar",
+     "away": "Sturm Graz",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.42,
+     "est": 71.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG used: the xg.py used row (UEFA 1/3, domestic 2/3) gives 72.0%. UEFA venue 2.45 xG / 0.82 xGA for AZ at home against Sturm's 0.98 xG / 2.75 xGA away (only 2 games each, venue 91% vs overall 65%: too thin on its own). Domestic cross-check: AZ 2.54 xG / 1.24 xGA at home in the Eredivisie (7 games), Sturm 1.50 / 1.55 away in Austria (7 games); domestic venue 70%, overall 68%, so the two domestic runs agree within 3 points and no UEFA/domestic flag (9 points).",
+      "Estimate 71%: one point under the used row because Bet365 drifted from 1.38 (API feed) to 1.42 (betexplorer, 23:00 CET 9 Dec): de-vigged 66% now. What the stats see that the price doesn't: Sturm concede 2.75 xG a game away in Europe and 1.55 in their own league; AZ create 2.5 xG at home domestically."
+     ],
+     "against": "the price drifting towards Sturm may know something (line-up, rotation); AZ miss Kees Smit and four others; UEFA samples are two games; a 66–71% favourite still fails one time in three.",
+     "stats": {
+      "homeXg": 2.45,
+      "homeXga": 0.82,
+      "awayXg": 0.98,
+      "awayXga": 2.75,
+      "leagueHome": 1.79,
+      "leagueAway": 1.42,
+      "model": 91.0,
+      "modelOverall": 65.0,
+      "expHome": 3.76,
+      "expAway": 0.57
+     },
+     "record": [
+      {
+       "team": "AZ Alkmaar",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 2,
+       "goalsFor": 3,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Sturm Graz",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "AZ Alkmaar",
+       "games": "all",
+       "market": "W1",
+       "hits": 3,
+       "of": 5,
+       "goalsFor": 11,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Sturm Graz",
+       "games": "all",
+       "market": "W2",
+       "hits": 1,
+       "of": 5,
+       "goalsFor": 4,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "AZ Alkmaar",
+       "player": "K. Smit",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "S. Resink",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "L. Schouten",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "J. Hornkamp",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "Weslley Patati",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AZ Alkmaar",
+       "player": "A. Oufkir",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "L. Grgic",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "D. Khudyakov",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Sturm Graz",
+       "player": "",
+       "role": "",
+       "status": "3 others out or inactive"
+      }
+     ],
+     "risks": [
+      "The price drifting towards Sturm may know something (line-up, rotation)",
+      "AZ miss Kees Smit and four others",
+      "UEFA samples are two games",
+      "A 66–71% favourite still fails one time in three"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "18:45",
+     "home": "Anderlecht",
+     "away": "1899 Hoffenheim",
+     "competition": "",
+     "market": "W1",
+     "odds": 2.6,
+     "est": 42.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA venue run 50% (Anderlecht 2.21 xG / 0.92 xGA at home over 5 games, Hoffenheim 1.50 / 1.23 away over 2), overall 58%; domestic cross-check 49% (Anderlecht 2.31 xG / 0.71 xGA at home in Belgium, Hoffenheim 1.67 / 1.46 away in the Bundesliga, 6 games each). Used row 50.5%, UEFA and domestic within 5 points, no flag.",
+      "Market de-vigged 36.7%; the model is 14 points above it, near the 15-point data-problem line, so the estimate is held at 42% (cap would allow 44.7%). What the stats see: Hoffenheim concede 1.46–1.62 xG a game domestically and are missing three defenders (Hranac, Hajdari, Gendrey) with two more doubtful; Anderlecht have won 4 of 5 at home in Europe."
+     ],
+     "against": "the league-strength scaling (Belgium 0.78 vs Bundesliga 0.93) is rough and the price may simply rate the Bundesliga side higher; Hoffenheim's two European away games are too few to judge; a draw (3.80) is live.",
+     "stats": {
+      "homeXg": 2.21,
+      "homeXga": 0.92,
+      "awayXg": 1.5,
+      "awayXga": 1.23,
+      "leagueHome": 1.79,
+      "leagueAway": 1.42,
+      "model": 50.0,
+      "modelOverall": 58.0,
+      "expHome": 1.52,
+      "expAway": 0.97
+     },
+     "record": [
+      {
+       "team": "Anderlecht",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 5,
+       "goalsFor": 12,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Anderlecht",
+       "games": "all",
+       "market": "W1",
+       "hits": 8,
+       "of": 11,
+       "goalsFor": 23,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "games": "all",
+       "market": "W2",
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 9,
+       "goalsAgainst": 7
+      }
+     ],
+     "news": [
+      {
+       "team": "1899 Hoffenheim",
+       "player": "R. Hranac",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "A. Hajdari",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "V. Gendrey",
+       "role": "right-back",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "N. De Cat",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "Bernardo",
+       "role": "left-back",
+       "status": "doubtful"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "W. Burger",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "1899 Hoffenheim",
+       "player": "",
+       "role": "",
+       "status": "2 others off the roster"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "L. Hey",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "I. Camara",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Anderlecht",
+       "player": "I. Koutsoupias",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "The league-strength scaling (Belgium 0.78 vs Bundesliga 0.93) is rough and the price may simply rate the Bundesliga side higher",
+      "Hoffenheim's two European away games are too few to judge",
+      "A draw (3.80) is live"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "21:00",
+     "home": "FC Thun",
+     "away": "Gent",
+     "competition": "",
+     "market": "W1",
+     "odds": 3.7,
+     "est": 30.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA only (no domestic cross-check, request cap). Thun 1.73 xG / 1.24 xGA at home (2 games), Gent 0.98 xG / 1.44 xGA away (5 games). Venue 48%, overall 28%, midpoint 38%: the 20-point spread makes this the least certain leg.",
+      "Estimate 30% (market 25.5%, cap 33.5%): what the stats see is a Gent side that creates under 1 xG a game away in Europe and has scored 7 in 10 European games; Thun at home are level with them on chances."
+     ],
+     "against": "two home games is no sample; the market makes Gent clear favourites (1.91) and may know their domestic strength; draw at 3.75; no team news; kick-off time differs between sources (betexplorer: 21:00 CET).",
+     "stats": {
+      "homeXg": 1.73,
+      "homeXga": 1.24,
+      "awayXg": 0.98,
+      "awayXga": 1.44,
+      "leagueHome": 1.79,
+      "leagueAway": 1.32,
+      "model": 48.0,
+      "modelOverall": 28.0,
+      "expHome": 1.39,
+      "expAway": 0.92
+     },
+     "record": [
+      {
+       "team": "FC Thun",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 2,
+       "goalsFor": 3,
+       "goalsAgainst": 2
+      },
+      {
+       "team": "Gent",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 4,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "FC Thun",
+       "games": "all",
+       "market": "W1",
+       "hits": 1,
+       "of": 4,
+       "goalsFor": 3,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Gent",
+       "games": "all",
+       "market": "W2",
+       "hits": 3,
+       "of": 10,
+       "goalsFor": 7,
+       "goalsAgainst": 6
+      }
+     ],
+     "news": [
+      {
+       "team": "FC Thun",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Gent",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Two home games is no sample",
+      "The market makes Gent clear favourites (1.91) and may know their domestic strength",
+      "Draw at 3.75",
+      "No team news",
+      "Kick-off time differs between sources (betexplorer: 21:00 CET)"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "21:00",
+     "home": "Aarhus",
+     "away": "Twente",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.62,
+     "est": 64.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "xG: UEFA only (the domestic cross-check did not run: xg.py hit its 120-request cap on the Freiburg match). Twente 2.98 xG / 1.61 xGA away (4 games), Aarhus 1.38 / 1.67 at home (2 games). Venue and overall runs agree (87% / 80% raw); pulled halfway to the competition's 55.5% gives 69.7%.",
+      "Estimate 64% (market 58.2%): cut well below the pulled figure because the same sample gives Twente a 79% W2 against a 46% market, a data-problem sign (Twente's numbers include qualifiers against weak sides). What the stats see: Twente have gone over in all 4 European away games and 6 of 8 overall, and Aarhus concede 1.67–1.81 xG a game."
+     ],
+     "against": "no domestic check; Aarhus have had 1 goal in 2 home games (0 of 2 over); tiny samples; no team news found.",
+     "stats": {
+      "homeXg": 1.38,
+      "homeXga": 1.67,
+      "awayXg": 2.98,
+      "awayXga": 1.61,
+      "leagueHome": 1.79,
+      "leagueAway": 1.32,
+      "model": 87.0,
+      "modelOverall": 80.0,
+      "expHome": 1.24,
+      "expAway": 3.77
+     },
+     "record": [
+      {
+       "team": "Aarhus",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 0,
+       "of": 2,
+       "goalsFor": 1,
+       "goalsAgainst": 1
+      },
+      {
+       "team": "Twente",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 4,
+       "goalsFor": 12,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Aarhus",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 1,
+       "of": 4,
+       "goalsFor": 5,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Twente",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 22,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "Aarhus",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Twente",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "No domestic check",
+      "Aarhus have had 1 goal in 2 home games (0 of 2 over)",
+      "Tiny samples",
+      "No team news found"
+     ]
+    }
+   ],
+   "rejected": [
+    "Brighton v Monaco, W1 1.48 (checked W1, O2.5, BTTS, W1&O2.5): UEFA-only figures (domestic check cut by the request cap). Brighton's 0.08 xGA over 3 home games against weak sides gives a 73.5% W1 but also a 29% O2.5 against a 60% market, a sign the sample is unrepresentative; Monaco have won all 3 European away games. Held near the market at 65%: 65% × 1.48 = 0.96, under the bar.",
+    "Bournemouth v Plzen, W1 1.27: used row 67.7% against 74.4% market. Bayer Leverkusen v Beşiktaş (W1, O2.5, BTTS checked): W1 54% vs 64%, O2.5 60% vs 68%; stats below the price.",
+    "Red Bull Salzburg v Sparta Praha, O2.5 1.53: used 64.6% vs 62.0% market, but the match is flagged (UEFA and domestic 11.9 points apart on W1), so the estimate stays on the market (0.95). Salzburg also miss eight, including striker Tabakovic.",
+    "AC Milan v Sunderland, O2.5 1.91 / BTTS&O2.5 2.30: model above the price, but the UEFA and domestic runs are 50.8 points apart on the result, so the estimate stays on the market; both squads are depleted (Milan 7 out incl. Rabiot, Loftus-Cheek; Sunderland 8 incl. Xhaka, Brobbey).",
+    "Rennes v Dinamo Zagreb, Marseille v Celta Vigo, Brann v Braga, Lyon v Union SG, Omonia v Celtic, Levski v Lillestrom (O2.5 and result markets): all flagged (12–36 points UEFA/domestic gap); UEFA and domestic goals runs point opposite ways. Estimates stay on the market.",
+    "FC Copenhagen v Lugano, W1 1.83: used 57.7% vs 51.2%, but flagged (29.8 points); market kept.",
+    "Hajduk Split W1, Freiburg v Panathinaikos W2, Jagiellonia W1, St. Truiden W1, Riga W1, Twente W2, Lech v Ferencvaros: model 15+ points from the market on the result (or an absurd sample, Lech conceding 4.07 xG at home), a data problem; market kept, no leg.",
+    "Hearts v Borac W1 1.42, Trabzonspor v Jablonec W1 1.42: stats below the price (59% and 57% vs 66%). AZ v Sturm O2.5 1.50: 64.9% vs break-even 66.7%; the W1 is the stronger leg on that match.",
+    "Leicester v Sheffield Wednesday, Saudi Pro League (Al Diriyah, Abha, Al-Faisaly): no xG in the API (League One run cut by the request cap); not used.",
+    "Celje v Olympiakos, Ararat-Armenia v NEC, Hapoel Beer Sheva v Juventus: no domestic xG for Slovenia/Armenia or flagged (Beer Sheva 15.8); stats at or below the price."
+   ]
+  },
   {
    "id": "2026-12-09-acca",
    "date": "2026-12-09",
@@ -10,7 +1348,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 3.26,
    "hitProb": 36.8,
    "impliedProb": 30.7,
@@ -60,8 +1398,8 @@
      "odds": 1.67,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Value leg.",
       "The model gives 64.6% on venue figures and 67.1% overall, a midpoint of 65.8%. The market (de-vigged) has 56.9%, so the cap allows up to 64.9%, which is used.",
@@ -192,8 +1530,8 @@
      "odds": 1.95,
      "est": 57.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-2",
      "points": [
       "Value leg.",
       "The model gives 61.9% on venue figures and 62.2% overall, a midpoint of 62.0%. That is capped at the market (48.7%) + 8, giving 56.7%.",
@@ -297,7 +1635,7 @@
    "label": "10x",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 9.42,
    "hitProb": 13.7,
    "impliedProb": 10.6,
@@ -347,8 +1685,8 @@
      "odds": 2.3,
      "est": 47.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Value leg.",
       "Joint model: 55.2% on venue figures and 51.6% overall, a midpoint of 53.4%. With the over 2.5 part pulled halfway to the Championship rate (74.3% → 65.8%) it comes to 47.3%. The market has about 41%.",
@@ -486,8 +1824,8 @@
      "odds": 1.95,
      "est": 57.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-2",
      "points": [
       "Value leg.",
       "The model gives 61.9% on venue figures and 62.2% overall, a midpoint of 62.0%. That is capped at the market (48.7%) + 8, giving 56.7%.",
@@ -575,8 +1913,8 @@
      "odds": 2.1,
      "est": 51.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-0",
      "points": [
       "Value leg.",
       "The model gives 49.9% on venue figures and 42.3% overall, a midpoint of 46.1%. Pulled halfway to the Championship rate (57.2%), that becomes 51.7%. I use 51%.",
@@ -689,7 +2027,7 @@
    "label": "20x",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 18.84,
    "hitProb": 7.2,
    "impliedProb": 5.3,
@@ -739,8 +2077,8 @@
      "odds": 2.3,
      "est": 47.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Value leg.",
       "Joint model: 55.2% on venue figures and 51.6% overall, a midpoint of 53.4%. With the over 2.5 part pulled halfway to the Championship rate (74.3% → 65.8%) it comes to 47.3%. The market has about 41%.",
@@ -878,8 +2216,8 @@
      "odds": 1.95,
      "est": 57.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-2",
      "points": [
       "Value leg.",
       "The model gives 61.9% on venue figures and 62.2% overall, a midpoint of 62.0%. That is capped at the market (48.7%) + 8, giving 56.7%.",
@@ -967,8 +2305,8 @@
      "odds": 2.0,
      "est": 53.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-0",
      "points": [
       "Value leg.",
       "The model gives 58.6% on venue figures and 52.3% overall, a midpoint of 55.5%, and 56.4% pulled halfway to the Championship rate (57.2%). The market has 47.4%. I cut it to 53% for the recent form below.",
@@ -1085,8 +2423,8 @@
      "odds": 2.1,
      "est": 51.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-0",
      "points": [
       "Value leg.",
       "The model gives 49.9% on venue figures and 42.3% overall, a midpoint of 46.1%. Pulled halfway to the Championship rate (57.2%), that becomes 51.7%. I use 51%.",
@@ -4232,14 +5570,14 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-08",
+  "to": "2026-12-09",
   "all": {
    "name": "All legs",
-   "count": 15,
-   "landed": 53.3,
-   "estimated": 58.2,
+   "count": 17,
+   "landed": 47.1,
+   "estimated": 58.5,
    "implied": 56.1,
-   "returnPct": -3.9
+   "returnPct": -15.2
   },
   "markets": [
    {
@@ -4253,21 +5591,12 @@
    },
    {
     "name": "Home win",
-    "count": 4,
-    "landed": 50.0,
-    "estimated": 58.2,
-    "implied": 54.7,
-    "returnPct": -5.0,
+    "count": 6,
+    "landed": 33.3,
+    "estimated": 59.2,
+    "implied": 55.0,
+    "returnPct": -36.7,
     "code": "W1"
-   },
-   {
-    "name": "Away win",
-    "count": 2,
-    "landed": 50.0,
-    "estimated": 51.0,
-    "implied": 48.2,
-    "returnPct": 2.5,
-    "code": "W2"
    },
    {
     "name": "Both teams score",
@@ -4277,6 +5606,15 @@
     "implied": 53.4,
     "returnPct": -2.5,
     "code": "BTTS"
+   },
+   {
+    "name": "Away win",
+    "count": 2,
+    "landed": 50.0,
+    "estimated": 51.0,
+    "implied": 48.2,
+    "returnPct": 2.5,
+    "code": "W2"
    }
   ],
   "bands": [
@@ -4290,19 +5628,19 @@
    },
    {
     "name": "50–60%",
-    "count": 9,
-    "landed": 55.6,
-    "estimated": 55.2,
-    "implied": 53.1,
-    "returnPct": 6.7
+    "count": 10,
+    "landed": 50.0,
+    "estimated": 55.4,
+    "implied": 52.9,
+    "returnPct": -4.0
    },
    {
     "name": "60–70%",
-    "count": 4,
-    "landed": 50.0,
-    "estimated": 64.0,
-    "implied": 61.7,
-    "returnPct": -15.5
+    "count": 5,
+    "landed": 40.0,
+    "estimated": 64.2,
+    "implied": 61.3,
+    "returnPct": -32.4
    },
    {
     "name": "70–100%",
@@ -4314,9 +5652,9 @@
    }
   ],
   "slips": {
-   "count": 5,
+   "count": 6,
    "landed": 0,
-   "expected": 1.1
+   "expected": 1.4
   }
  }
 }
