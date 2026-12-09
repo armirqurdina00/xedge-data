@@ -1,6 +1,1195 @@
 {
- "generatedAt": "2026-12-08T09:39:06+00:00",
+ "generatedAt": "2026-12-09T07:00:02+00:00",
  "slips": [
+  {
+   "id": "2026-12-09-acca",
+   "date": "2026-12-09",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 3.26,
+   "hitProb": 36.8,
+   "impliedProb": 30.7,
+   "confidence": 59,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "140 matches not yet started have a Bet365 price; 38 shortlisted matches were run through xg.py (31 with an xG model)."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 23,
+     "max": 30,
+     "why": "xG 10: API-Football xG for both sides of every leg, season and last six. Venue splits 5: halved for the weakest leg (Granada and Tenerife, 7 games each at the venue). Base rates 8: 16–19 games a team."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py has the injury list for Southampton v Burnley (Burnley without 10, including Broja and Barnes), but nothing was found for Granada v Tenerife in the API or on the web, and there are no line-ups yet. Scored on the weakest leg."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one source (API-Football xG). I checked every figure myself against the xg.py output. FootyStats and betexplorer could not be reached from the scheduled run (betexplorer returned 429)."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand: the API-Football Bet365 feed, last updated 07:00 CET. Re-reading them on betexplorer failed (HTTP 429), so check both prices before placing."
+    }
+   ],
+   "whyTotal": "these are the two strongest value legs with xG behind them, and their venue and overall runs agree to within 3 points. Together they already clear 3.00. Every other value leg (Derby v Bristol O2.5, Lincoln v Stoke O2.5) is a coin flip at about 2.00 and would cut the hit chance from 37% to under 20%, so the slip stops at two.",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "21:00",
+     "home": "Southampton",
+     "away": "Burnley",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.67,
+     "est": 65.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 64.6% on venue figures and 67.1% overall, a midpoint of 65.8%. The market (de-vigged) has 56.9%, so the cap allows up to 64.9%, which is used.",
+      "Southampton have won 8 of 9 at home (24-5). Burnley have 2 wins in 19, and their away xGA is 2.09 (2.25 over the last six).",
+      "Burnley are without 10 players (news.py), including the striker Broja, Barnes and Mejbri."
+     ],
+     "against": "Burnley's away xG (1.56) is decent, so the model still gives them 1.5 expected goals. Southampton's home xGA is 1.24. The model sits right at the 8-point cap, so it is a market-plus-maximum figure. Manning is suspended.",
+     "stats": {
+      "homeXg": 2.12,
+      "homeXga": 1.24,
+      "awayXg": 1.56,
+      "awayXga": 2.09,
+      "leagueHome": 1.6,
+      "leagueAway": 1.31,
+      "model": 65.0,
+      "modelOverall": 67.0,
+      "expHome": 2.77,
+      "expAway": 1.48
+     },
+     "record": [
+      {
+       "team": "Southampton",
+       "games": "home",
+       "market": "W1",
+       "hits": 8,
+       "of": 9,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Burnley",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 9,
+       "goalsFor": 15,
+       "goalsAgainst": 21
+      },
+      {
+       "team": "Southampton",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 35,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Burnley",
+       "games": "all",
+       "market": "W2",
+       "hits": 2,
+       "of": 19,
+       "goalsFor": 26,
+       "goalsAgainst": 36
+      }
+     ],
+     "news": [
+      {
+       "team": "Southampton",
+       "player": "R. Manning",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Burnley",
+       "player": "A. Broja",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "A. Barnes",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "H. Mejbri",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "J. Bruun Larsen",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "D. Satpaev",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "M. Obafemi",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "J. Beyer",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "",
+       "role": "",
+       "status": "3 others out"
+      }
+     ],
+     "risks": [
+      "Burnley's away xG (1.56) is decent, so the model still gives them 1.5 expected goals",
+      "Southampton's home xGA is 1.24",
+      "The model sits right at the 8-point cap, so it is a market-plus-maximum figure",
+      "Manning is suspended"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "21:00",
+     "home": "Granada CF",
+     "away": "Tenerife",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 61.9% on venue figures and 62.2% overall, a midpoint of 62.0%. That is capped at the market (48.7%) + 8, giving 56.7%.",
+      "Tenerife's away xG is 0.70 a game (1 win in 7, 8-16 on goals). Granada's xGA over the last six is 1.04."
+     ],
+     "against": "only 7 venue games a side; nothing verified on team news; Granada's home xG (1.49) is below the league's home average (1.65), so the win depends on Tenerife's weak attack; the estimate sits on the cap; 1.95 is longer than the model's \"fair\" 1.61, so the market may know something I don't.",
+     "stats": {
+      "homeXg": 1.49,
+      "homeXga": 0.97,
+      "awayXg": 0.7,
+      "awayXga": 1.64,
+      "leagueHome": 1.65,
+      "leagueAway": 1.39,
+      "model": 62.0,
+      "modelOverall": 62.0,
+      "expHome": 1.48,
+      "expAway": 0.49
+     },
+     "record": [
+      {
+       "team": "Granada CF",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 13,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Tenerife",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 8,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Granada CF",
+       "games": "all",
+       "market": "W1",
+       "hits": 9,
+       "of": 16,
+       "goalsFor": 25,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Tenerife",
+       "games": "all",
+       "market": "W2",
+       "hits": 4,
+       "of": 16,
+       "goalsFor": 18,
+       "goalsAgainst": 22
+      }
+     ],
+     "news": [
+      {
+       "team": "Granada CF",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Tenerife",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Only 7 venue games a side",
+      "Nothing verified on team news",
+      "Granada's home xG (1.49) is below the league's home average (1.65), so the win depends on Tenerife's weak attack",
+      "The estimate sits on the cap",
+      "1.95 is longer than the model's \"fair\" 1.61, so the market may know something I don't"
+     ]
+    }
+   ],
+   "rejected": [
+    "Champions League (all nine matches; W1, W2, O2.5, BTTS and combos checked): xg.py has only 2–5 games a team in the league phase (Stuttgart v Lille gives 62% W1 on venue figures from 2 home and 2 away games). The domestic cross-check could not be run, because xg.py only takes fixtures in a cached prices file and no earlier day's fixture list is kept. Under ACCA.md, no estimate moves off the market without it, so none of them is a value leg. The tool flagged PSV v Atlético W1, LASK W1, Dortmund W1, Lens v Bodø W2, Betis v Como W2 and Stuttgart W1, all because of that thin sample.",
+    "Derby v Bristol City O2.5 (2.00, 53% against 50%) and Lincoln v Stoke O2.5 (2.10, 51% against 47.6%): value legs, used in the 10x and 20x slips. They are kept out of this one because each would cut the hit chance by about half.",
+    "Zamalek v Al Masry W2 (3.00), Future FC v Olympic El Qanah W1 (2.10), Catanzaro v Virtus Entella W2 (3.50): the model is 17–32 points above the market (Zamalek W2 63% against 31%). That points to a data problem more than an edge, and Future FC have played only 4 home games. Catanzaro's venue and overall runs are 15 points apart.",
+    "Odisha v Goa W2 (2.00), ATK Mohun Bagan v Bengaluru W2, BTTS and O2.5: the ISL has played only 2–3 games a side at the venue.",
+    "FC Andorra v Mallorca W1 (2.60) and O2.5 (2.10): the venue and overall runs are 18 points apart on W1. Mallorca's away games went over 0 times in 8 (4-4 on goals).",
+    "Castellón v Eibar W2 (5.20): the model says 27% against 18%, but Castellón are 16-1 on goals at home with 5 wins in 7. I don't trust it.",
+    "Lincoln v Stoke W1 (3.20): the venue run gives 55% and the overall run 41%. Lincoln have won 1 home game in 9, and Stoke have 12 wins in 19.",
+    "Derby v Bristol City W2 (2.62): 41% against 38.2% needed, but Bristol's xG over the last six is only 0.78.",
+    "Southampton O2.5 (1.57): 65.8% pulled back against 63.7%, so barely value. Southampton W1 & BTTS (3.00): Burnley's absences make BTTS less likely, so about fair. W1 alone has the better hit chance.",
+    "Hellas Verona W1 (1.75): 52% against 57%. Palermo W1 (1.80): 55% against 55.6%. Kolos v Polessya W2 (1.40): 72% against 71.4%, not value.",
+    "Barrow W1 (1.62), Yeovil W1 (1.67), Gateshead v Halifax W2 (1.53): there is no xG for the National League, and the home sides have won only 4 of 8 and 5 of 11 at home. None clears break-even by 3 points.",
+    "Japanese Emperor Cup, Asian and Gulf cup ties, youth leagues, Montenegro, the K League play-off, Chile Primera B and Spain's women's league: cup or youth matches, or no xG in the API, and nothing cleared the 3-point no-xG margin."
+   ]
+  },
+  {
+   "id": "2026-12-09-acca-2",
+   "date": "2026-12-09",
+   "mode": "target",
+   "target": 10.0,
+   "variant": "10x",
+   "label": "10x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 9.42,
+   "hitProb": 13.7,
+   "impliedProb": 10.6,
+   "confidence": 59,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "140 matches not yet started have a Bet365 price; 38 shortlisted matches were run through xg.py (31 with an xG model)."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 23,
+     "max": 30,
+     "why": "xG 10: API-Football xG for both sides of every leg, season and last six. Venue splits 5: halved for the weakest leg (Granada and Tenerife, 7 games each at the venue). Base rates 8: 16–19 games a team."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py has injury lists for the three Championship legs (Burnley without 10, including Broja and Barnes), but nothing was found for Granada v Tenerife in the API or on the web, and there are no line-ups yet. Scored on the weakest leg."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one source (API-Football xG). I checked every figure myself against the xg.py output. FootyStats and betexplorer could not be reached from the scheduled run (betexplorer returned 429)."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand: the API-Football Bet365 feed, last updated 07:00 CET. Re-reading them on betexplorer failed (HTTP 429), so check every price before placing."
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "21:00",
+     "home": "Southampton",
+     "away": "Burnley",
+     "competition": "",
+     "market": "W1&O2.5",
+     "odds": 2.3,
+     "est": 47.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "Joint model: 55.2% on venue figures and 51.6% overall, a midpoint of 53.4%. With the over 2.5 part pulled halfway to the Championship rate (74.3% → 65.8%) it comes to 47.3%. The market has about 41%.",
+      "Southampton have won 8 of 9 at home (24-5); 5 of those 9 went over. Burnley's away xGA is 2.09, and they are without 10 players, including Broja."
+     ],
+     "against": "Southampton can win 1-0 or 2-0 (only 5 of 9 home games went over); without Broja, Burnley may not add the third goal; Manning is suspended.",
+     "stats": {
+      "homeXg": 2.12,
+      "homeXga": 1.24,
+      "awayXg": 1.56,
+      "awayXga": 2.09,
+      "leagueHome": 1.6,
+      "leagueAway": 1.31,
+      "model": 55.0,
+      "modelOverall": 52.0,
+      "expHome": 2.77,
+      "expAway": 1.48
+     },
+     "record": [
+      {
+       "team": "Southampton",
+       "games": "home",
+       "market": "W1",
+       "hits": 8,
+       "of": 9,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Southampton",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Burnley",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 15,
+       "goalsAgainst": 21
+      },
+      {
+       "team": "Southampton",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 35,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Burnley",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 26,
+       "goalsAgainst": 36
+      }
+     ],
+     "news": [
+      {
+       "team": "Southampton",
+       "player": "R. Manning",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Burnley",
+       "player": "A. Broja",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "A. Barnes",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "H. Mejbri",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "J. Bruun Larsen",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "D. Satpaev",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "M. Obafemi",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "J. Beyer",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "",
+       "role": "",
+       "status": "3 others out"
+      }
+     ],
+     "risks": [
+      "Southampton can win 1-0 or 2-0 (only 5 of 9 home games went over)",
+      "Without Broja, Burnley may not add the third goal",
+      "Manning is suspended"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "21:00",
+     "home": "Granada CF",
+     "away": "Tenerife",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 61.9% on venue figures and 62.2% overall, a midpoint of 62.0%. That is capped at the market (48.7%) + 8, giving 56.7%.",
+      "Tenerife's away xG is 0.70 a game (1 win in 7, 8-16 on goals)."
+     ],
+     "against": "only 7 venue games a side; nothing verified on team news; Granada's home xG (1.49) is below the league's home average; the estimate sits on the cap.",
+     "stats": {
+      "homeXg": 1.49,
+      "homeXga": 0.97,
+      "awayXg": 0.7,
+      "awayXga": 1.64,
+      "leagueHome": 1.65,
+      "leagueAway": 1.39,
+      "model": 62.0,
+      "modelOverall": 62.0,
+      "expHome": 1.48,
+      "expAway": 0.49
+     },
+     "record": [
+      {
+       "team": "Granada CF",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 13,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Tenerife",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 8,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Granada CF",
+       "games": "all",
+       "market": "W1",
+       "hits": 9,
+       "of": 16,
+       "goalsFor": 25,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Tenerife",
+       "games": "all",
+       "market": "W2",
+       "hits": 4,
+       "of": 16,
+       "goalsFor": 18,
+       "goalsAgainst": 22
+      }
+     ],
+     "news": [
+      {
+       "team": "Granada CF",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Tenerife",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Only 7 venue games a side",
+      "Nothing verified on team news",
+      "Granada's home xG (1.49) is below the league's home average",
+      "The estimate sits on the cap"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:45",
+     "home": "Lincoln",
+     "away": "Stoke City",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 2.1,
+     "est": 51.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 49.9% on venue figures and 42.3% overall, a midpoint of 46.1%. Pulled halfway to the Championship rate (57.2%), that becomes 51.7%. I use 51%.",
+      "Lincoln concede 1.45 xG a game at home (1.82 over the last six). Stoke's away games went over 6 times in 9."
+     ],
+     "against": "the raw midpoint (46.1%) is below break-even, so the leg is value only after the pull to the league rate; Stoke's away xG is 0.87; Stoke are without Ampah and Cisse.",
+     "stats": {
+      "homeXg": 1.51,
+      "homeXga": 1.45,
+      "awayXg": 0.87,
+      "awayXga": 1.81,
+      "leagueHome": 1.6,
+      "leagueAway": 1.31,
+      "model": 50.0,
+      "modelOverall": 42.0,
+      "expHome": 1.71,
+      "expAway": 0.96
+     },
+     "record": [
+      {
+       "team": "Lincoln",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 8,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Stoke City",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 12,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Lincoln",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 17,
+       "goalsAgainst": 34
+      },
+      {
+       "team": "Stoke City",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 28,
+       "goalsAgainst": 20
+      }
+     ],
+     "news": [
+      {
+       "team": "Lincoln",
+       "player": "T. Darikwa",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Stoke City",
+       "player": "A. Ampah",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Stoke City",
+       "player": "L. Cisse",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Stoke City",
+       "player": "D. Soumare",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "The raw midpoint (46.1%) is below break-even, so the leg is value only after the pull to the league rate",
+      "Stoke's away xG is 0.87",
+      "Stoke are without Ampah and Cisse"
+     ]
+    }
+   ],
+   "rejected": [
+    "Champions League (all nine matches; W1, W2, O2.5, BTTS and combos checked): xg.py has only 2–5 games a team in the league phase (Stuttgart v Lille gives 62% W1 on venue figures from 2 home and 2 away games). The domestic cross-check could not be run, because xg.py only takes fixtures in a cached prices file and no earlier day's fixture list is kept. Under ACCA.md, no estimate moves off the market without it, so none of them is a value leg. The tool flagged PSV v Atlético W1, LASK W1, Dortmund W1, Lens v Bodø W2, Betis v Como W2 and Stuttgart W1, all because of that thin sample.",
+    "Zamalek v Al Masry W2 (3.00), Future FC v Olympic El Qanah W1 (2.10), Catanzaro v Virtus Entella W2 (3.50): the model is 17–32 points above the market (Zamalek W2 63% against 31%). That points to a data problem more than an edge, and Future FC have played only 4 home games. Catanzaro's venue and overall runs are 15 points apart.",
+    "Odisha v Goa W2 (2.00), ATK Mohun Bagan v Bengaluru W2, BTTS and O2.5: the ISL has played only 2–3 games a side at the venue.",
+    "FC Andorra v Mallorca W1 (2.60) and O2.5 (2.10): the venue and overall runs are 18 points apart on W1. Mallorca's away games went over 0 times in 8 (4-4 on goals).",
+    "Castellón v Eibar W2 (5.20): the model says 27% against 18%, but Castellón are 16-1 on goals at home with 5 wins in 7. I don't trust it.",
+    "Lincoln v Stoke W1 (3.20): the venue run gives 55% and the overall run 41%. Lincoln have won 1 home game in 9, and Stoke have 12 wins in 19.",
+    "Derby v Bristol City W2 (2.62): 41% against 38.2% needed, a value leg, but Bristol's xG over the last six is 0.78. O2.5 on the same match goes in the 10x/20x pool instead, and the 0x slip doesn't need either.",
+    "Southampton O2.5 (1.57): 65.8% pulled back against 63.7%, so barely value. Southampton W1 & BTTS (3.00): Burnley's absences (Broja, Barnes and 8 others) make BTTS less likely, so about fair.",
+    "Hellas Verona W1 (1.75): 52% against 57%. Palermo W1 (1.80): 55% against 55.6%. Kolos v Polessya W2 (1.40): 72% against 71.4%, not value.",
+    "Barrow W1 (1.62), Yeovil W1 (1.67), Gateshead v Halifax W2 (1.53): there is no xG for the National League, and the home sides have won only 4 of 8 and 5 of 11 at home. None clears break-even by 3 points.",
+    "Japanese Emperor Cup, Asian and Gulf cup ties, youth leagues, Montenegro, the K League play-off, Chile Primera B and Spain's women's league: cup or youth matches, or no xG in the API, and nothing cleared the 3-point no-xG margin."
+   ]
+  },
+  {
+   "id": "2026-12-09-acca-3",
+   "date": "2026-12-09",
+   "mode": "target",
+   "target": 20.0,
+   "variant": "20x",
+   "label": "20x",
+   "bookmaker": "Bet365",
+   "timezone": "CET",
+   "status": "pending",
+   "totalOdds": 18.84,
+   "hitProb": 7.2,
+   "impliedProb": 5.3,
+   "confidence": 59,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "140 matches not yet started have a Bet365 price; 38 shortlisted matches were run through xg.py (31 with an xG model)."
+    },
+    {
+     "name": "Stats behind the legs",
+     "score": 23,
+     "max": 30,
+     "why": "xG 10: API-Football xG for both sides of every leg, season and last six. Venue splits 5: halved for the weakest leg (Granada and Tenerife, 7 games each at the venue). Base rates 8: 16–19 games a team."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "news.py has injury lists for the three Championship legs (Burnley without 10, including Broja and Barnes), but nothing was found for Granada v Tenerife in the API or on the web, and there are no line-ups yet. Scored on the weakest leg."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "Mostly one source (API-Football xG). I checked every figure myself against the xg.py output. FootyStats and betexplorer could not be reached from the scheduled run (betexplorer returned 429)."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Second-hand: the API-Football Bet365 feed, last updated 07:00 CET. Re-reading them on betexplorer failed (HTTP 429), so check every price before placing."
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "21:00",
+     "home": "Southampton",
+     "away": "Burnley",
+     "competition": "",
+     "market": "W1&O2.5",
+     "odds": 2.3,
+     "est": 47.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "Joint model: 55.2% on venue figures and 51.6% overall, a midpoint of 53.4%. With the over 2.5 part pulled halfway to the Championship rate (74.3% → 65.8%) it comes to 47.3%. The market has about 41%.",
+      "Southampton have won 8 of 9 at home (24-5); 5 of those 9 went over. Burnley's away xGA is 2.09, and they are without 10 players, including Broja."
+     ],
+     "against": "Southampton can win 1-0 or 2-0 (only 5 of 9 home games went over); without Broja, Burnley may not add the third goal; Manning is suspended.",
+     "stats": {
+      "homeXg": 2.12,
+      "homeXga": 1.24,
+      "awayXg": 1.56,
+      "awayXga": 2.09,
+      "leagueHome": 1.6,
+      "leagueAway": 1.31,
+      "model": 55.0,
+      "modelOverall": 52.0,
+      "expHome": 2.77,
+      "expAway": 1.48
+     },
+     "record": [
+      {
+       "team": "Southampton",
+       "games": "home",
+       "market": "W1",
+       "hits": 8,
+       "of": 9,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Southampton",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Burnley",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 15,
+       "goalsAgainst": 21
+      },
+      {
+       "team": "Southampton",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 35,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Burnley",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 26,
+       "goalsAgainst": 36
+      }
+     ],
+     "news": [
+      {
+       "team": "Southampton",
+       "player": "R. Manning",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Burnley",
+       "player": "A. Broja",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "A. Barnes",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "H. Mejbri",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "J. Bruun Larsen",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "D. Satpaev",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "M. Obafemi",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "J. Beyer",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "",
+       "role": "",
+       "status": "3 others out"
+      }
+     ],
+     "risks": [
+      "Southampton can win 1-0 or 2-0 (only 5 of 9 home games went over)",
+      "Without Broja, Burnley may not add the third goal",
+      "Manning is suspended"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "21:00",
+     "home": "Granada CF",
+     "away": "Tenerife",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 61.9% on venue figures and 62.2% overall, a midpoint of 62.0%. That is capped at the market (48.7%) + 8, giving 56.7%.",
+      "Tenerife's away xG is 0.70 a game (1 win in 7, 8-16 on goals)."
+     ],
+     "against": "only 7 venue games a side; nothing verified on team news; Granada's home xG (1.49) is below the league's home average; the estimate sits on the cap.",
+     "stats": {
+      "homeXg": 1.49,
+      "homeXga": 0.97,
+      "awayXg": 0.7,
+      "awayXga": 1.64,
+      "leagueHome": 1.65,
+      "leagueAway": 1.39,
+      "model": 62.0,
+      "modelOverall": 62.0,
+      "expHome": 1.48,
+      "expAway": 0.49
+     },
+     "record": [
+      {
+       "team": "Granada CF",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 13,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Tenerife",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 8,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Granada CF",
+       "games": "all",
+       "market": "W1",
+       "hits": 9,
+       "of": 16,
+       "goalsFor": 25,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Tenerife",
+       "games": "all",
+       "market": "W2",
+       "hits": 4,
+       "of": 16,
+       "goalsFor": 18,
+       "goalsAgainst": 22
+      }
+     ],
+     "news": [
+      {
+       "team": "Granada CF",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Tenerife",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Only 7 venue games a side",
+      "Nothing verified on team news",
+      "Granada's home xG (1.49) is below the league's home average",
+      "The estimate sits on the cap"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:45",
+     "home": "Derby",
+     "away": "Bristol City",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 2.0,
+     "est": 53.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 58.6% on venue figures and 52.3% overall, a midpoint of 55.5%, and 56.4% pulled halfway to the Championship rate (57.2%). The market has 47.4%. I cut it to 53% for the recent form below.",
+      "Derby concede 2.09 xG a game (2.40 over the last six). Both sides' venue games went over 5 times in 9."
+     ],
+     "against": "the last-six xG is low for both (Derby 0.95, Bristol 0.78); Derby are without seven players, including Ozoh (suspended); the market is 9 points below the model.",
+     "stats": {
+      "homeXg": 1.16,
+      "homeXga": 1.74,
+      "awayXg": 1.45,
+      "awayXga": 1.54,
+      "leagueHome": 1.6,
+      "leagueAway": 1.31,
+      "model": 59.0,
+      "modelOverall": 52.0,
+      "expHome": 1.12,
+      "expAway": 1.93
+     },
+     "record": [
+      {
+       "team": "Derby",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 7,
+       "goalsAgainst": 15
+      },
+      {
+       "team": "Bristol City",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 12,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Derby",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 15,
+       "goalsAgainst": 36
+      },
+      {
+       "team": "Bristol City",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 19,
+       "goalsFor": 19,
+       "goalsAgainst": 32
+      }
+     ],
+     "news": [
+      {
+       "team": "Derby",
+       "player": "D. Ozoh",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Derby",
+       "player": "C. Forsyth",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Derby",
+       "player": "C. Taylor",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Derby",
+       "player": "D. Murkin",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Derby",
+       "player": "",
+       "role": "",
+       "status": "3 others out"
+      },
+      {
+       "team": "Bristol City",
+       "player": "C. Pring",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Bristol City",
+       "player": "L. McNally",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "The last-six xG is low for both (Derby 0.95, Bristol 0.78)",
+      "Derby are without seven players, including Ozoh (suspended)",
+      "The market is 9 points below the model"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "20:45",
+     "home": "Lincoln",
+     "away": "Stoke City",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 2.1,
+     "est": 51.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Value leg.",
+      "The model gives 49.9% on venue figures and 42.3% overall, a midpoint of 46.1%. Pulled halfway to the Championship rate (57.2%), that becomes 51.7%. I use 51%.",
+      "Lincoln concede 1.45 xG a game at home (1.82 over the last six). Stoke's away games went over 6 times in 9."
+     ],
+     "against": "the raw midpoint (46.1%) is below break-even, so the leg is value only after the pull to the league rate; Stoke's away xG is 0.87; Stoke are without Ampah and Cisse.",
+     "stats": {
+      "homeXg": 1.51,
+      "homeXga": 1.45,
+      "awayXg": 0.87,
+      "awayXga": 1.81,
+      "leagueHome": 1.6,
+      "leagueAway": 1.31,
+      "model": 50.0,
+      "modelOverall": 42.0,
+      "expHome": 1.71,
+      "expAway": 0.96
+     },
+     "record": [
+      {
+       "team": "Lincoln",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 8,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Stoke City",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 12,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Lincoln",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 17,
+       "goalsAgainst": 34
+      },
+      {
+       "team": "Stoke City",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 28,
+       "goalsAgainst": 20
+      }
+     ],
+     "news": [
+      {
+       "team": "Lincoln",
+       "player": "T. Darikwa",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Stoke City",
+       "player": "A. Ampah",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Stoke City",
+       "player": "L. Cisse",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Stoke City",
+       "player": "D. Soumare",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "The raw midpoint (46.1%) is below break-even, so the leg is value only after the pull to the league rate",
+      "Stoke's away xG is 0.87",
+      "Stoke are without Ampah and Cisse"
+     ]
+    }
+   ],
+   "rejected": [
+    "Champions League (all nine matches; W1, W2, O2.5, BTTS and combos checked): xg.py has only 2–5 games a team in the league phase (Stuttgart v Lille gives 62% W1 on venue figures from 2 home and 2 away games). The domestic cross-check could not be run, because xg.py only takes fixtures in a cached prices file and no earlier day's fixture list is kept. Under ACCA.md, no estimate moves off the market without it, so none of them is a value leg. The tool flagged PSV v Atlético W1, LASK W1, Dortmund W1, Lens v Bodø W2, Betis v Como W2 and Stuttgart W1, all because of that thin sample.",
+    "Zamalek v Al Masry W2 (3.00), Future FC v Olympic El Qanah W1 (2.10), Catanzaro v Virtus Entella W2 (3.50): the model is 17–32 points above the market (Zamalek W2 63% against 31%). That points to a data problem more than an edge, and Future FC have played only 4 home games. Catanzaro's venue and overall runs are 15 points apart.",
+    "Odisha v Goa W2 (2.00), ATK Mohun Bagan v Bengaluru W2, BTTS and O2.5: the ISL has played only 2–3 games a side at the venue.",
+    "FC Andorra v Mallorca W1 (2.60) and O2.5 (2.10): the venue and overall runs are 18 points apart on W1. Mallorca's away games went over 0 times in 8 (4-4 on goals).",
+    "Castellón v Eibar W2 (5.20): the model says 27% against 18%, but Castellón are 16-1 on goals at home with 5 wins in 7. I don't trust it.",
+    "Lincoln v Stoke W1 (3.20): the venue run gives 55% and the overall run 41%. Lincoln have won 1 home game in 9, and Stoke have 12 wins in 19.",
+    "Derby v Bristol City W2 (2.62): 41% against 38.2% needed, a value leg, but Bristol's xG over the last six is 0.78. O2.5 on the same match goes in the 10x/20x pool instead, and the 0x slip doesn't need either.",
+    "Southampton O2.5 (1.57): 65.8% pulled back against 63.7%, so barely value. Southampton W1 & BTTS (3.00): Burnley's absences (Broja, Barnes and 8 others) make BTTS less likely, so about fair.",
+    "Hellas Verona W1 (1.75): 52% against 57%. Palermo W1 (1.80): 55% against 55.6%. Kolos v Polessya W2 (1.40): 72% against 71.4%, not value.",
+    "Barrow W1 (1.62), Yeovil W1 (1.67), Gateshead v Halifax W2 (1.53): there is no xG for the National League, and the home sides have won only 4 of 8 and 5 of 11 at home. None clears break-even by 3 points.",
+    "Japanese Emperor Cup, Asian and Gulf cup ties, youth leagues, Montenegro, the K League play-off, Chile Primera B and Spain's women's league: cup or youth matches, or no xG in the API, and nothing cleared the 3-point no-xG margin."
+   ]
+  },
   {
    "id": "2026-12-08-acca",
    "date": "2026-12-08",
@@ -10,7 +1199,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 3.32,
    "hitProb": 35.0,
    "impliedProb": 30.1,
@@ -60,8 +1249,8 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-4",
      "points": [
       "Value leg.",
       "The model gives 69% on venue figures and 55% overall, a midpoint of 62%. That is capped at the market (45.3% de-vigged) + 8, giving 53%.",
@@ -142,8 +1331,8 @@
      "odds": 1.62,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Value leg.",
       "The model gives 74% on venue figures and 63% overall, a midpoint of 68%. That is capped at the market (58.2%) + 8, giving 66%.",
@@ -276,7 +1465,7 @@
    "label": "10x",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 9.96,
    "hitProb": 12.9,
    "impliedProb": 10.0,
@@ -326,8 +1515,8 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-4",
      "points": [
       "Value leg; the same leg as in the open slip.",
       "The model gives 69% on venue figures and 55% overall, a midpoint of 62%. That is capped at the market (45.3% de-vigged) + 8, giving 53%.",
@@ -408,8 +1597,8 @@
      "odds": 1.62,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Value leg; the same leg as in the open slip.",
       "The model gives 74% on venue figures and 63% overall, a midpoint of 68%. That is capped at the market (58.2%) + 8, giving 66%.",
@@ -530,8 +1719,8 @@
      "odds": 3.0,
      "est": 37.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "0-2",
      "points": [
       "Value leg.",
       "The model gives 44% on venue figures and 39% overall, a midpoint of 41.5%. The two runs agree within 5 points.",
@@ -666,7 +1855,7 @@
    "label": "20x",
    "bookmaker": "Bet365",
    "timezone": "CET",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 19.93,
    "hitProb": 6.5,
    "impliedProb": 5.0,
@@ -716,8 +1905,8 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-4",
      "points": [
       "Value leg; the same leg as in the open slip.",
       "The model gives 69% on venue figures and 55% overall, a midpoint of 62%. That is capped at the market (45.3% de-vigged) + 8, giving 53%.",
@@ -798,8 +1987,8 @@
      "odds": 1.62,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Value leg; the same leg as in the open slip.",
       "The model gives 74% on venue figures and 63% overall, a midpoint of 68%. That is capped at the market (58.2%) + 8, giving 66%.",
@@ -920,8 +2109,8 @@
      "odds": 3.0,
      "est": 37.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "0-2",
      "points": [
       "Value leg.",
       "The model gives 44% on venue figures and 39% overall, a midpoint of 41.5%. The two runs agree within 5 points.",
@@ -1041,8 +2230,8 @@
      "odds": 2.0,
      "est": 50.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-2",
      "points": [
       "Fair, not a value leg; it is here only to bring the total up to 20x.",
       "The model gives 61% on both venue and overall figures. Pulled halfway to the league-average Poisson for BTTS & O2.5 (47.3%, at the league's 1.61 and 1.32 xG): 54%.",
@@ -3043,14 +4232,14 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-07",
+  "to": "2026-12-08",
   "all": {
    "name": "All legs",
-   "count": 13,
-   "landed": 53.8,
-   "estimated": 58.0,
-   "implied": 56.2,
-   "returnPct": -4.8
+   "count": 15,
+   "landed": 53.3,
+   "estimated": 58.2,
+   "implied": 56.1,
+   "returnPct": -3.9
   },
   "markets": [
    {
@@ -3064,12 +4253,21 @@
    },
    {
     "name": "Home win",
-    "count": 3,
-    "landed": 66.7,
-    "estimated": 55.7,
-    "implied": 52.4,
-    "returnPct": 26.7,
+    "count": 4,
+    "landed": 50.0,
+    "estimated": 58.2,
+    "implied": 54.7,
+    "returnPct": -5.0,
     "code": "W1"
+   },
+   {
+    "name": "Away win",
+    "count": 2,
+    "landed": 50.0,
+    "estimated": 51.0,
+    "implied": 48.2,
+    "returnPct": 2.5,
+    "code": "W2"
    },
    {
     "name": "Both teams score",
@@ -3079,15 +4277,6 @@
     "implied": 53.4,
     "returnPct": -2.5,
     "code": "BTTS"
-   },
-   {
-    "name": "Away win",
-    "count": 1,
-    "landed": 0.0,
-    "estimated": 49.0,
-    "implied": 47.6,
-    "returnPct": -100.0,
-    "code": "W2"
    }
   ],
   "bands": [
@@ -3101,19 +4290,19 @@
    },
    {
     "name": "50–60%",
-    "count": 8,
-    "landed": 50.0,
-    "estimated": 55.5,
-    "implied": 53.6,
-    "returnPct": -5.6
+    "count": 9,
+    "landed": 55.6,
+    "estimated": 55.2,
+    "implied": 53.1,
+    "returnPct": 6.7
    },
    {
     "name": "60–70%",
-    "count": 3,
-    "landed": 66.7,
-    "estimated": 63.3,
+    "count": 4,
+    "landed": 50.0,
+    "estimated": 64.0,
     "implied": 61.7,
-    "returnPct": 12.7
+    "returnPct": -15.5
    },
    {
     "name": "70–100%",
@@ -3125,9 +4314,9 @@
    }
   ],
   "slips": {
-   "count": 4,
+   "count": 5,
    "landed": 0,
-   "expected": 0.7
+   "expected": 1.1
   }
  }
 }
