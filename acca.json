@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:41:03+00:00",
+ "generatedAt": "2026-12-12T23:07:48+00:00",
  "slips": [
   {
    "id": "2026-12-13-acca",
@@ -544,6 +544,425 @@
    ]
   },
   {
+   "id": "2026-12-13-hot",
+   "date": "2026-12-13",
+   "mode": "target",
+   "target": null,
+   "variant": "hot",
+   "label": "Hot takes",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 77.86,
+   "hitProb": 1.0,
+   "impliedProb": 1.3,
+   "confidence": 52,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "Prices: Bet365 re-read on betexplorer the evening before.",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "16:15",
+     "home": "Deportivo La Coruna",
+     "away": "Athletic Club",
+     "competition": "",
+     "market": "W2",
+     "odds": 2.15,
+     "est": 44.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Athletic have created 2.2 xG a game over their last six; Deportivo have won 2 of 7 at home."
+     ],
+     "against": "striker Guruzeta out with a torn knee ligament; Athletic have won only 3 of 7 away.",
+     "stats": {
+      "homeXg": 1.27,
+      "homeXga": 1.3,
+      "awayXg": 1.92,
+      "awayXga": 1.68,
+      "leagueHome": 1.61,
+      "leagueAway": 1.45,
+      "model": 49.0,
+      "modelOverall": 51.0,
+      "expHome": 1.32,
+      "expAway": 1.82
+     },
+     "record": [
+      {
+       "team": "Athletic Club",
+       "games": "away",
+       "market": "W2",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 13,
+       "goalsAgainst": 9
+      },
+      {
+       "team": "Athletic Club",
+       "games": "all",
+       "market": "W2",
+       "hits": 6,
+       "of": 15,
+       "goalsFor": 25,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Deportivo La Coruna",
+       "games": "home",
+       "market": "W1",
+       "hits": 2,
+       "of": 7,
+       "goalsFor": 9,
+       "goalsAgainst": 11
+      }
+     ],
+     "news": [
+      {
+       "team": "Athletic Club",
+       "player": "G. Guruzeta",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Athletic Club",
+       "player": "U. Egiluz",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Athletic Club",
+       "player": "2 others",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Deportivo La Coruna",
+       "player": "2 players",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Striker Guruzeta out with a torn knee ligament",
+      "Athletic have won only 3 of 7 away"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "18:30",
+     "home": "Cordoba",
+     "away": "Castellón",
+     "competition": "",
+     "market": "W2",
+     "odds": 2.4,
+     "est": 38.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Castellón have won 12 of 17 and conceded 5 all season; 6 of 9 away games won."
+     ],
+     "against": "Córdoba have won 6 of 8 at home; Segunda xG is the least certain of the leagues; team news not verified.",
+     "stats": {
+      "homeXg": 2.06,
+      "homeXga": 1.08,
+      "awayXg": 2.05,
+      "awayXga": 1.1,
+      "leagueHome": 1.57,
+      "leagueAway": 1.13,
+      "model": 43.0,
+      "modelOverall": 45.0,
+      "expHome": 1.4,
+      "expAway": 1.64
+     },
+     "record": [
+      {
+       "team": "Castellón",
+       "games": "away",
+       "market": "W2",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 12,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "Castellón",
+       "games": "all",
+       "market": "W2",
+       "hits": 12,
+       "of": 17,
+       "goalsFor": 30,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Cordoba",
+       "games": "home",
+       "market": "W1",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 18,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "Cordoba",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Castellón",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Córdoba have won 6 of 8 at home",
+      "Segunda xG is the least certain of the leagues",
+      "Team news not verified"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:00",
+     "home": "Crystal Palace",
+     "away": "Manchester United",
+     "competition": "",
+     "market": "W1",
+     "odds": 3.2,
+     "est": 30.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "United have won none of 7 away games (5-14) and are without Šeško, Lisandro Martínez, Yoro, Mainoo, Baleba and Rashford."
+     ],
+     "against": "Palace have won only 1 of 6 at home and concede 2 xG a game.",
+     "stats": {
+      "homeXg": 1.5,
+      "homeXga": 2.02,
+      "awayXg": 1.19,
+      "awayXga": 2.05,
+      "leagueHome": 1.53,
+      "leagueAway": 1.22,
+      "model": 40.0,
+      "modelOverall": 36.0,
+      "expHome": 1.85,
+      "expAway": 1.79
+     },
+     "record": [
+      {
+       "team": "Crystal Palace",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 6,
+       "goalsFor": 9,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Manchester United",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 7,
+       "goalsFor": 5,
+       "goalsAgainst": 14
+      }
+     ],
+     "news": [
+      {
+       "team": "Manchester United",
+       "player": "6 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Crystal Palace",
+       "player": "B. Chilwell",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Crystal Palace",
+       "player": "C. Riad",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Crystal Palace",
+       "player": "3 others",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Palace have won only 1 of 6 at home and concede 2 xG a game"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "20:45",
+     "home": "Napoli",
+     "away": "AC Milan",
+     "competition": "",
+     "market": "W1",
+     "odds": 2.3,
+     "est": 41.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Napoli create 2.2 xG a game at home; Milan are without six players, including Rabiot, Saelemaekers and Gabbia."
+     ],
+     "against": "Napoli have won only 3 of 7 at home; goalkeeper Meret out.",
+     "stats": {
+      "homeXg": 2.19,
+      "homeXga": 1.02,
+      "awayXg": 1.44,
+      "awayXga": 1.19,
+      "leagueHome": 1.68,
+      "leagueAway": 1.39,
+      "model": 51.0,
+      "modelOverall": 44.0,
+      "expHome": 1.6,
+      "expAway": 1.01
+     },
+     "record": [
+      {
+       "team": "Napoli",
+       "games": "home",
+       "market": "W1",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "AC Milan",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 11,
+       "goalsAgainst": 6
+      }
+     ],
+     "news": [
+      {
+       "team": "AC Milan",
+       "player": "6 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "AC Milan",
+       "player": "M. Gila",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Napoli",
+       "player": "A. Meret",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Napoli",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Napoli have won only 3 of 7 at home",
+      "Goalkeeper Meret out"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "21:00",
+     "home": "Valladolid",
+     "away": "Tenerife",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 2.05,
+     "est": 46.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Valladolid's home games went over 6 of 8, with 2.4 xG for and 2.1 against over the last six."
+     ],
+     "against": "Tenerife barely score away (0.8 xG a game); a second Segunda leg; team news not verified.",
+     "stats": {
+      "homeXg": 2.07,
+      "homeXga": 1.96,
+      "awayXg": 0.79,
+      "awayXga": 1.58,
+      "leagueHome": 1.57,
+      "leagueAway": 1.13,
+      "model": 61.0,
+      "modelOverall": 50.0,
+      "expHome": 2.02,
+      "expAway": 1.15
+     },
+     "record": [
+      {
+       "team": "Valladolid",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 18,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Tenerife",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 10,
+       "goalsAgainst": 16
+      }
+     ],
+     "news": [
+      {
+       "team": "Valladolid",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Tenerife",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Tenerife barely score away (0.8 xG a game)",
+      "A second Segunda leg",
+      "Team news not verified"
+     ]
+    }
+   ],
+   "rejected": [
+    "Real Madrid v Osasuna, BTTS: priced exactly 2.00, not over.",
+    "Lyon v Marseille, W1 2.15: Lyon have nine players out, including Mata, Sulc, Morton and Openda.",
+    "Sunderland v Nottingham Forest, BTTS 2.05: both teams scored in none of Sunderland's 6 home games.",
+    "FC Porto v Estrela, BTTS 2.25: Porto have conceded 2 in 6 home games; BTTS 2 of 6.",
+    "Coventry v Aston Villa, W1 3.75: Coventry striker Wright out.",
+    "Fredrikstad v Molde, W2 2.05: Molde have seven players out.",
+    "Legs in the day's main slip were left out, so the two slips share no match."
+   ]
+  },
+  {
    "id": "2026-12-12-acca",
    "date": "2026-12-12",
    "mode": "open",
@@ -552,7 +971,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 10.84,
    "hitProb": 6.2,
    "impliedProb": 9.2,
@@ -571,8 +990,8 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "4-1",
      "points": [
       "Leipzig's games average 4.5 goals; 10 of 12 went over. Leipzig create 2.4 xG away.",
       "Both sides miss defenders (Köln four absentees at the back and in midfield, Leipzig Lukeba), which supports goals."
@@ -666,8 +1085,8 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-1",
      "points": [
       "Union concede 2.6 xG a game away and have let in 16 in 5 away games."
      ],
@@ -743,8 +1162,8 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-2",
      "points": [
       "Gladbach's games went over 10 of 12 (they concede 2.3 xG a game); Frankfurt's away games 5 of 6."
      ],
@@ -818,8 +1237,8 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "4-0",
      "points": [
       "Rapid have scored 29 in 8 home games (2.8 xG) and conceded 4."
      ],
@@ -885,8 +1304,8 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-0",
      "points": [
       "The Eredivisie's games go over 71% of the time; GO Ahead Eagles concede 1.95 xG away (23 in 8)."
      ],
@@ -973,8 +1392,8 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "Both sides create and concede more than 1.5 xG a game at these venues."
      ],
@@ -1051,8 +1470,8 @@
      "odds": 1.44,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-2",
      "points": [
       "St Mirren concede 1.9 xG away and 2.3 in their last six."
      ],
@@ -7270,23 +7689,23 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-11",
+  "to": "2026-12-12",
   "all": {
    "name": "All legs",
-   "count": 25,
-   "landed": 60.0,
-   "estimated": 60.8,
-   "implied": 60.1,
-   "returnPct": -3.8
+   "count": 32,
+   "landed": 65.6,
+   "estimated": 62.2,
+   "implied": 62.5,
+   "returnPct": 1.4
   },
   "markets": [
    {
     "name": "Over 2.5 goals",
-    "count": 12,
-    "landed": 75.0,
-    "estimated": 64.2,
-    "implied": 65.0,
-    "returnPct": 12.9,
+    "count": 18,
+    "landed": 77.8,
+    "estimated": 65.2,
+    "implied": 67.1,
+    "returnPct": 14.2,
     "code": "O2.5"
    },
    {
@@ -7300,11 +7719,11 @@
    },
    {
     "name": "Both teams score",
-    "count": 2,
-    "landed": 50.0,
-    "estimated": 54.5,
-    "implied": 53.4,
-    "returnPct": -2.5,
+    "count": 3,
+    "landed": 66.7,
+    "estimated": 58.3,
+    "implied": 59.4,
+    "returnPct": 11.7,
     "code": "BTTS"
    },
    {
@@ -7336,11 +7755,11 @@
    },
    {
     "name": "60–70%",
-    "count": 8,
-    "landed": 62.5,
-    "estimated": 65.0,
-    "implied": 64.9,
-    "returnPct": -4.8
+    "count": 15,
+    "landed": 73.3,
+    "estimated": 66.0,
+    "implied": 67.8,
+    "returnPct": 6.8
    },
    {
     "name": "70–100%",
@@ -7352,9 +7771,9 @@
    }
   ],
   "slips": {
-   "count": 8,
+   "count": 9,
    "landed": 1,
-   "expected": 1.8
+   "expected": 1.9
   }
  }
 }
