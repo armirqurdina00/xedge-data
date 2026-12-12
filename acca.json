@@ -1,6 +1,548 @@
 {
- "generatedAt": "2026-12-12T02:52:06+00:00",
+ "generatedAt": "2026-12-12T22:41:03+00:00",
  "slips": [
+  {
+   "id": "2026-12-13-acca",
+   "date": "2026-12-13",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 11.15,
+   "hitProb": 5.7,
+   "impliedProb": 9.0,
+   "confidence": 61,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "19:30",
+     "home": "Werder Bremen",
+     "away": "Bayer Leverkusen",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.4,
+     "est": 68.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Leverkusen's away games went over 6 of 6; Werder's home games 5 of 6.",
+      "Werder miss eight players, several of them defenders."
+     ],
+     "against": "Leverkusen striker Schick doubtful.",
+     "stats": {
+      "homeXg": 1.88,
+      "homeXga": 1.52,
+      "awayXg": 1.97,
+      "awayXga": 1.93,
+      "leagueHome": 2.1,
+      "leagueAway": 1.39,
+      "model": 70.0,
+      "modelOverall": 69.0,
+      "expHome": 1.85,
+      "expAway": 1.77
+     },
+     "record": [
+      {
+       "team": "Werder Bremen",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 17,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Bayer Leverkusen",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 6,
+       "goalsFor": 12,
+       "goalsAgainst": 13
+      }
+     ],
+     "news": [
+      {
+       "team": "Werder Bremen",
+       "player": "8 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Bayer Leverkusen",
+       "player": "P. Schick",
+       "role": "striker",
+       "status": "doubtful"
+      },
+      {
+       "team": "Bayer Leverkusen",
+       "player": "R. Andrich",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Bayer Leverkusen",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Leverkusen striker Schick doubtful"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "19:15",
+     "home": "Lokeren-Temse",
+     "away": "Club Brugge II",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.4,
+     "est": 67.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Club Brugge II concede 2.4 xG a game away; both sides' games went over in 4 of their last 5–6 at these venues."
+     ],
+     "against": "model nearly 5 points below the price; a reserve side whose line-up depends on the first team; the league has xG for 78 of 95 games; team news not verified.",
+     "stats": {
+      "homeXg": 1.68,
+      "homeXga": 1.02,
+      "awayXg": 1.18,
+      "awayXga": 2.44,
+      "leagueHome": 1.87,
+      "leagueAway": 1.39,
+      "model": 59.0,
+      "modelOverall": 62.0,
+      "expHome": 2.25,
+      "expAway": 0.82
+     },
+     "record": [
+      {
+       "team": "Lokeren-Temse",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 6,
+       "goalsFor": 11,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Club Brugge II",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 5,
+       "goalsFor": 6,
+       "goalsAgainst": 12
+      }
+     ],
+     "news": [
+      {
+       "team": "Lokeren-Temse",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Club Brugge II",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Model nearly 5 points below the price",
+      "A reserve side whose line-up depends on the first team",
+      "The league has xG for 78 of 95 games",
+      "Team news not verified"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "18:30",
+     "home": "KV Mechelen",
+     "away": "Union St. Gilloise",
+     "competition": "",
+     "market": "W2",
+     "odds": 1.4,
+     "est": 67.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Union have won all 6 away games (16-4) and 11 of 13 overall."
+     ],
+     "against": "Mechelen's venue and overall figures differ widely (78% against 60%); team news not verified.",
+     "stats": {
+      "homeXg": 1.17,
+      "homeXga": 1.75,
+      "awayXg": 1.87,
+      "awayXga": 0.9,
+      "leagueHome": 1.8,
+      "leagueAway": 1.34,
+      "model": 78.0,
+      "modelOverall": 60.0,
+      "expHome": 0.61,
+      "expAway": 2.42
+     },
+     "record": [
+      {
+       "team": "Union St. Gilloise",
+       "games": "away",
+       "market": "W2",
+       "hits": 6,
+       "of": 6,
+       "goalsFor": 16,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "Union St. Gilloise",
+       "games": "all",
+       "market": "W2",
+       "hits": 11,
+       "of": 13,
+       "goalsFor": 34,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "KV Mechelen",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Union St. Gilloise",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Mechelen's venue and overall figures differ widely (78% against 60%)",
+      "Team news not verified"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "14:30",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.4,
+     "est": 66.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Both scored in 7 of Groningen's 8 home games; Feyenoord miss six players, several at the back."
+     ],
+     "against": "Feyenoord's away games had BTTS only 5 of 8.",
+     "stats": {
+      "homeXg": 1.91,
+      "homeXga": 1.67,
+      "awayXg": 2.35,
+      "awayXga": 1.22,
+      "leagueHome": 1.77,
+      "leagueAway": 1.94,
+      "model": 68.0,
+      "modelOverall": 68.0,
+      "expHome": 1.35,
+      "expAway": 2.52
+     },
+     "record": [
+      {
+       "team": "Groningen",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 15,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Feyenoord",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 24,
+       "goalsAgainst": 13
+      }
+     ],
+     "news": [
+      {
+       "team": "Feyenoord",
+       "player": "6 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Feyenoord",
+       "player": "2 others",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Groningen",
+       "player": "4 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Groningen",
+       "player": "D. van der Werff",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Feyenoord's away games had BTTS only 5 of 8"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "16:30",
+     "home": "FC Lugano",
+     "away": "FC Thun",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.4,
+     "est": 66.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Both teams scored in all 8 of Thun's away games."
+     ],
+     "against": "Lugano concede only 6 in 8 at home; team news not verified.",
+     "stats": {
+      "homeXg": 1.85,
+      "homeXga": 1.19,
+      "awayXg": 1.61,
+      "awayXga": 2.23,
+      "leagueHome": 1.9,
+      "leagueAway": 1.73,
+      "model": 63.0,
+      "modelOverall": 65.0,
+      "expHome": 2.24,
+      "expAway": 1.23
+     },
+     "record": [
+      {
+       "team": "FC Lugano",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 22,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "FC Thun",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 8,
+       "of": 8,
+       "goalsFor": 22,
+       "goalsAgainst": 23
+      }
+     ],
+     "news": [
+      {
+       "team": "FC Lugano",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "FC Thun",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Lugano concede only 6 in 8 at home",
+      "Team news not verified"
+     ]
+    },
+    {
+     "n": "6",
+     "kickoff": "16:45",
+     "home": "AZ Alkmaar",
+     "away": "NEC Nijmegen",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.44,
+     "est": 65.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "AZ create 2.5 xG at home; NEC miss three defenders (Nuytinck, Sandler, Schuurs)."
+     ],
+     "against": "AZ's home games went over only 3 of 7; AZ miss forwards Hornkamp and Patati.",
+     "stats": {
+      "homeXg": 2.54,
+      "homeXga": 1.24,
+      "awayXg": 1.71,
+      "awayXga": 1.81,
+      "leagueHome": 1.77,
+      "leagueAway": 1.94,
+      "model": 77.0,
+      "modelOverall": 70.0,
+      "expHome": 2.67,
+      "expAway": 1.36
+     },
+     "record": [
+      {
+       "team": "AZ Alkmaar",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 14,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "AZ Alkmaar",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 15,
+       "goalsFor": 31,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "NEC Nijmegen",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 14,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "AZ Alkmaar",
+       "player": "6 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "NEC Nijmegen",
+       "player": "4 players",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "NEC Nijmegen",
+       "player": "T. Chery",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "AZ's home games went over only 3 of 7",
+      "AZ miss forwards Hornkamp and Patati"
+     ]
+    },
+    {
+     "n": "7",
+     "kickoff": "17:00",
+     "home": "Fenerbahçe",
+     "away": "Trabzonspor",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.44,
+     "est": 65.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Fenerbahçe's home games went over 6 of 6 (20-6)."
+     ],
+     "against": "the raw venue model is 83%, far above the price, so the figure leans on 6 games; Trabzonspor's away games went over only 3 of 7 and they concede little; Asensio out.",
+     "stats": {
+      "homeXg": 2.83,
+      "homeXga": 1.19,
+      "awayXg": 1.59,
+      "awayXga": 1.81,
+      "leagueHome": 1.65,
+      "leagueAway": 1.38,
+      "model": 83.0,
+      "modelOverall": 73.0,
+      "expHome": 3.07,
+      "expAway": 1.49
+     },
+     "record": [
+      {
+       "team": "Fenerbahçe",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 6,
+       "goalsFor": 20,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Trabzonspor",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 12,
+       "goalsAgainst": 7
+      }
+     ],
+     "news": [
+      {
+       "team": "Fenerbahçe",
+       "player": "M. Asensio",
+       "role": "attacking midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Fenerbahçe",
+       "player": "J. Oosterwolde",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Trabzonspor",
+       "player": "5 players",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "The raw venue model is 83%, far above the price, so the figure leans on 6 games",
+      "Trabzonspor's away games went over only 3 of 7 and they concede little",
+      "Asensio out"
+     ]
+    }
+   ],
+   "rejected": [
+    "AEK Athens v Volos, O2.5: Bet365 moved from 1.40 to 1.36 on betexplorer (70%), and the model (63%) is then more than 5 points below the price.",
+    "FC Sion v FC Basel, O2.5 1.44 (price 65%, model 66%) and Rizespor v Başakşehir, O2.5 1.44 (price 65%, model 64%): tied with Fenerbahçe within a point; Fenerbahçe's model sits further above its price.",
+    "Qualifying legs not needed because the slip had reached 10.00: Hansa Rostock v Verl O2.5 1.44, Lask Linz v Austria Vienna W1 1.45, FC Luzern v Servette BTTS 1.44, Dukla Banská Bystrica v Košice BTTS 1.44, Crystal Palace v Manchester United BTTS 1.44, Atromitos v Olympiakos W2 1.45, and about 190 more.",
+    "Not considered: leagues with no xG from either source (Japan, Serie C, the Spanish and English non-league tiers, women's and youth leagues without data and others); all rule failures for the remaining matches are in the model run (model more than 5 points below, more than 10 above, under 8 games)."
+   ]
+  },
   {
    "id": "2026-12-12-acca",
    "date": "2026-12-12",
@@ -6757,15 +7299,6 @@
     "code": "W1"
    },
    {
-    "name": "Away win",
-    "count": 2,
-    "landed": 50.0,
-    "estimated": 51.0,
-    "implied": 48.2,
-    "returnPct": 2.5,
-    "code": "W2"
-   },
-   {
     "name": "Both teams score",
     "count": 2,
     "landed": 50.0,
@@ -6773,6 +7306,15 @@
     "implied": 53.4,
     "returnPct": -2.5,
     "code": "BTTS"
+   },
+   {
+    "name": "Away win",
+    "count": 2,
+    "landed": 50.0,
+    "estimated": 51.0,
+    "implied": 48.2,
+    "returnPct": 2.5,
+    "code": "W2"
    }
   ],
   "bands": [
