@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T23:07:48+00:00",
+ "generatedAt": "2026-12-12T23:12:01+00:00",
  "slips": [
   {
    "id": "2026-12-13-acca",
@@ -553,413 +553,434 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 77.86,
-   "hitProb": 1.0,
+   "totalOdds": 76.9,
+   "hitProb": 0.9,
    "impliedProb": 1.3,
-   "confidence": 52,
+   "confidence": 48,
    "confidenceParts": [],
    "whyTotal": "",
-   "pricesNote": "Prices: Bet365 re-read on betexplorer the evening before.",
+   "pricesNote": "Prices: Bet365; single markets re-read on betexplorer the evening before, combos from the API feed (betexplorer has no combo prices).",
    "legs": [
     {
      "n": "1",
-     "kickoff": "16:15",
-     "home": "Deportivo La Coruna",
-     "away": "Athletic Club",
+     "kickoff": "14:30",
+     "home": "Groningen",
+     "away": "Feyenoord",
      "competition": "",
-     "market": "W2",
-     "odds": 2.15,
-     "est": 44.0,
+     "market": "W2&BTTS",
+     "odds": 3.1,
+     "est": 31.0,
      "valueLeg": false,
      "result": "pending",
      "score": "",
      "points": [
-      "Athletic have created 2.2 xG a game over their last six; Deportivo have won 2 of 7 at home."
+      "Feyenoord create 2.35 xG away; both teams scored in 7 of Groningen's 8 home games."
      ],
-     "against": "striker Guruzeta out with a torn knee ligament; Athletic have won only 3 of 7 away.",
+     "against": "the same match as leg 4 of the day's slip (Groningen BTTS), so a goalless Groningen sinks both slips; Feyenoord miss six players; combo price not verified.",
      "stats": {
-      "homeXg": 1.27,
-      "homeXga": 1.3,
-      "awayXg": 1.92,
-      "awayXga": 1.68,
-      "leagueHome": 1.61,
-      "leagueAway": 1.45,
-      "model": 49.0,
-      "modelOverall": 51.0,
-      "expHome": 1.32,
-      "expAway": 1.82
+      "homeXg": 1.91,
+      "homeXga": 1.67,
+      "awayXg": 2.35,
+      "awayXga": 1.22,
+      "leagueHome": 1.77,
+      "leagueAway": 1.94,
+      "model": 39.0,
+      "modelOverall": 42.0,
+      "expHome": 1.35,
+      "expAway": 2.52
      },
      "record": [
       {
-       "team": "Athletic Club",
+       "team": "Feyenoord",
        "games": "away",
        "market": "W2",
-       "hits": 3,
-       "of": 7,
-       "goalsFor": 13,
-       "goalsAgainst": 9
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 24,
+       "goalsAgainst": 13
       },
       {
-       "team": "Athletic Club",
-       "games": "all",
-       "market": "W2",
-       "hits": 6,
-       "of": 15,
-       "goalsFor": 25,
-       "goalsAgainst": 16
-      },
-      {
-       "team": "Deportivo La Coruna",
+       "team": "Groningen",
        "games": "home",
-       "market": "W1",
-       "hits": 2,
-       "of": 7,
-       "goalsFor": 9,
-       "goalsAgainst": 11
+       "market": "BTTS",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 15,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Feyenoord",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 24,
+       "goalsAgainst": 13
       }
      ],
      "news": [
       {
-       "team": "Athletic Club",
-       "player": "G. Guruzeta",
-       "role": "striker",
+       "team": "Feyenoord",
+       "player": "6 players",
+       "role": "",
        "status": "out"
       },
       {
-       "team": "Athletic Club",
-       "player": "U. Egiluz",
-       "role": "defender",
-       "status": "out"
-      },
-      {
-       "team": "Athletic Club",
+       "team": "Feyenoord",
        "player": "2 others",
        "role": "",
        "status": "doubtful"
       },
       {
-       "team": "Deportivo La Coruna",
-       "player": "2 players",
+       "team": "Groningen",
+       "player": "4 players",
        "role": "",
        "status": "out"
       }
      ],
      "risks": [
-      "Striker Guruzeta out with a torn knee ligament",
-      "Athletic have won only 3 of 7 away"
+      "The same match as leg 4 of the day's slip (Groningen BTTS), so a goalless Groningen sinks both slips",
+      "Feyenoord miss six players",
+      "Combo price not verified"
      ]
     },
     {
      "n": "2",
-     "kickoff": "18:30",
-     "home": "Cordoba",
-     "away": "Castellón",
+     "kickoff": "15:00",
+     "home": "Sunderland",
+     "away": "Nottingham Forest",
      "competition": "",
-     "market": "W2",
-     "odds": 2.4,
-     "est": 38.0,
+     "market": "BTTS",
+     "odds": 2.05,
+     "est": 45.0,
      "valueLeg": false,
      "result": "pending",
      "score": "",
      "points": [
-      "Castellón have won 12 of 17 and conceded 5 all season; 6 of 9 away games won."
+      "Forest create 2.0 xG away; Sunderland miss two defenders (Ballard out, Meunier suspended)."
      ],
-     "against": "Córdoba have won 6 of 8 at home; Segunda xG is the least certain of the leagues; team news not verified.",
+     "against": "both teams scored in none of Sunderland's 6 home games (2-6); Forest striker Igor Jesus doubtful.",
      "stats": {
-      "homeXg": 2.06,
-      "homeXga": 1.08,
-      "awayXg": 2.05,
-      "awayXga": 1.1,
-      "leagueHome": 1.57,
-      "leagueAway": 1.13,
-      "model": 43.0,
-      "modelOverall": 45.0,
-      "expHome": 1.4,
-      "expAway": 1.64
+      "homeXg": 1.44,
+      "homeXga": 1.16,
+      "awayXg": 2.02,
+      "awayXga": 1.54,
+      "leagueHome": 1.53,
+      "leagueAway": 1.22,
+      "model": 61.0,
+      "modelOverall": 57.0,
+      "expHome": 1.34,
+      "expAway": 1.75
      },
      "record": [
       {
-       "team": "Castellón",
-       "games": "away",
-       "market": "W2",
-       "hits": 6,
-       "of": 9,
-       "goalsFor": 12,
-       "goalsAgainst": 4
-      },
-      {
-       "team": "Castellón",
-       "games": "all",
-       "market": "W2",
-       "hits": 12,
-       "of": 17,
-       "goalsFor": 30,
-       "goalsAgainst": 5
-      },
-      {
-       "team": "Cordoba",
+       "team": "Sunderland",
        "games": "home",
-       "market": "W1",
-       "hits": 6,
-       "of": 8,
-       "goalsFor": 18,
-       "goalsAgainst": 9
+       "market": "BTTS",
+       "hits": 0,
+       "of": 6,
+       "goalsFor": 2,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Nottingham Forest",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 12
       }
      ],
      "news": [
       {
-       "team": "Cordoba",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
+       "team": "Sunderland",
+       "player": "G. Xhaka",
+       "role": "midfielder",
+       "status": "out"
       },
       {
-       "team": "Castellón",
-       "player": "",
+       "team": "Sunderland",
+       "player": "D. Ballard",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Sunderland",
+       "player": "T. Meunier",
+       "role": "defender",
+       "status": "suspended"
+      },
+      {
+       "team": "Sunderland",
+       "player": "3 others",
        "role": "",
-       "status": "nothing verified"
+       "status": "out"
+      },
+      {
+       "team": "Nottingham Forest",
+       "player": "Igor Jesus",
+       "role": "striker",
+       "status": "doubtful"
+      },
+      {
+       "team": "Nottingham Forest",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
       }
      ],
      "risks": [
-      "Córdoba have won 6 of 8 at home",
-      "Segunda xG is the least certain of the leagues",
-      "Team news not verified"
+      "Both teams scored in none of Sunderland's 6 home games (2-6)",
+      "Forest striker Igor Jesus doubtful"
      ]
     },
     {
      "n": "3",
-     "kickoff": "20:00",
-     "home": "Crystal Palace",
-     "away": "Manchester United",
+     "kickoff": "11:30",
+     "home": "Kocaelispor",
+     "away": "Gençlerbirliği S.K.",
      "competition": "",
-     "market": "W1",
-     "odds": 3.2,
-     "est": 30.0,
+     "market": "W1&O2.5",
+     "odds": 2.75,
+     "est": 34.0,
      "valueLeg": false,
      "result": "pending",
      "score": "",
      "points": [
-      "United have won none of 7 away games (5-14) and are without Šeško, Lisandro Martínez, Yoro, Mainoo, Baleba and Rashford."
+      "Gençlerbirliği concede 2.7 xG a game away and have let in 17 in 6."
      ],
-     "against": "Palace have won only 1 of 6 at home and concede 2 xG a game.",
+     "against": "Kocaelispor's home games went over only 2 of 6; Bingöl suspended; W1 shortened from 1.73 to 1.69 overnight, so the combo price has likely moved too.",
      "stats": {
-      "homeXg": 1.5,
-      "homeXga": 2.02,
-      "awayXg": 1.19,
-      "awayXga": 2.05,
-      "leagueHome": 1.53,
-      "leagueAway": 1.22,
-      "model": 40.0,
-      "modelOverall": 36.0,
-      "expHome": 1.85,
-      "expAway": 1.79
+      "homeXg": 1.3,
+      "homeXga": 0.99,
+      "awayXg": 0.86,
+      "awayXga": 2.71,
+      "leagueHome": 1.65,
+      "leagueAway": 1.38,
+      "model": 44.0,
+      "modelOverall": 42.0,
+      "expHome": 2.11,
+      "expAway": 0.67
      },
      "record": [
       {
-       "team": "Crystal Palace",
+       "team": "Kocaelispor",
        "games": "home",
        "market": "W1",
-       "hits": 1,
+       "hits": 3,
        "of": 6,
-       "goalsFor": 9,
-       "goalsAgainst": 16
+       "goalsFor": 8,
+       "goalsAgainst": 4
       },
       {
-       "team": "Manchester United",
+       "team": "Kocaelispor",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 8,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "Gençlerbirliği S.K.",
        "games": "away",
-       "market": "W2",
-       "hits": 0,
-       "of": 7,
-       "goalsFor": 5,
-       "goalsAgainst": 14
+       "market": "O2.5",
+       "hits": 4,
+       "of": 6,
+       "goalsFor": 2,
+       "goalsAgainst": 17
       }
      ],
      "news": [
       {
-       "team": "Manchester United",
-       "player": "6 players",
+       "team": "Kocaelispor",
+       "player": "T. Bingol",
        "role": "",
-       "status": "out"
+       "status": "suspended"
       },
       {
-       "team": "Crystal Palace",
-       "player": "B. Chilwell",
-       "role": "defender",
-       "status": "out"
-      },
-      {
-       "team": "Crystal Palace",
-       "player": "C. Riad",
-       "role": "defender",
-       "status": "out"
-      },
-      {
-       "team": "Crystal Palace",
+       "team": "Kocaelispor",
        "player": "3 others",
        "role": "",
-       "status": "doubtful"
+       "status": "out"
+      },
+      {
+       "team": "Gençlerbirliği S.K.",
+       "player": "3 players",
+       "role": "",
+       "status": "out"
       }
      ],
      "risks": [
-      "Palace have won only 1 of 6 at home and concede 2 xG a game"
+      "Kocaelispor's home games went over only 2 of 6",
+      "Bingöl suspended",
+      "W1 shortened from 1.73 to 1.69 overnight, so the combo price has likely moved too"
      ]
     },
     {
      "n": "4",
-     "kickoff": "20:45",
-     "home": "Napoli",
-     "away": "AC Milan",
+     "kickoff": "17:00",
+     "home": "Sarıyer",
+     "away": "Bursaspor",
      "competition": "",
-     "market": "W1",
-     "odds": 2.3,
+     "market": "W2&O2.5",
+     "odds": 2.2,
      "est": 41.0,
      "valueLeg": false,
      "result": "pending",
      "score": "",
      "points": [
-      "Napoli create 2.2 xG a game at home; Milan are without six players, including Rabiot, Saelemaekers and Gabbia."
+      "Bursaspor have won 12 of 17 and 6 of 9 away, with over 2.5 in 6 of those 9."
      ],
-     "against": "Napoli have won only 3 of 7 at home; goalkeeper Meret out.",
+     "against": "Sarıyer's home games went over only 3 of 9; second-tier league with only 11 games of xG each; team news not verified.",
      "stats": {
-      "homeXg": 2.19,
-      "homeXga": 1.02,
-      "awayXg": 1.44,
-      "awayXga": 1.19,
-      "leagueHome": 1.68,
-      "leagueAway": 1.39,
-      "model": 51.0,
-      "modelOverall": 44.0,
-      "expHome": 1.6,
-      "expAway": 1.01
+      "homeXg": 1.55,
+      "homeXga": 1.78,
+      "awayXg": 2.24,
+      "awayXga": 1.11,
+      "leagueHome": 1.48,
+      "leagueAway": 1.27,
+      "model": 54.0,
+      "modelOverall": 47.0,
+      "expHome": 1.08,
+      "expAway": 2.57
      },
      "record": [
       {
-       "team": "Napoli",
-       "games": "home",
-       "market": "W1",
-       "hits": 3,
-       "of": 7,
-       "goalsFor": 10,
-       "goalsAgainst": 7
-      },
-      {
-       "team": "AC Milan",
+       "team": "Bursaspor",
        "games": "away",
        "market": "W2",
-       "hits": 4,
-       "of": 7,
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 18,
+       "goalsAgainst": 9
+      },
+      {
+       "team": "Bursaspor",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 18,
+       "goalsAgainst": 9
+      },
+      {
+       "team": "Sarıyer",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 9,
        "goalsFor": 11,
-       "goalsAgainst": 6
+       "goalsAgainst": 11
       }
      ],
      "news": [
       {
-       "team": "AC Milan",
-       "player": "6 players",
+       "team": "Sarıyer",
+       "player": "",
        "role": "",
-       "status": "out"
+       "status": "nothing verified"
       },
       {
-       "team": "AC Milan",
-       "player": "M. Gila",
-       "role": "defender",
-       "status": "doubtful"
-      },
-      {
-       "team": "Napoli",
-       "player": "A. Meret",
-       "role": "goalkeeper",
-       "status": "out"
-      },
-      {
-       "team": "Napoli",
-       "player": "3 others",
+       "team": "Bursaspor",
+       "player": "",
        "role": "",
-       "status": "out"
+       "status": "nothing verified"
       }
      ],
      "risks": [
-      "Napoli have won only 3 of 7 at home",
-      "Goalkeeper Meret out"
+      "Sarıyer's home games went over only 3 of 9",
+      "Second-tier league with only 11 games of xG each",
+      "Team news not verified"
      ]
     },
     {
      "n": "5",
      "kickoff": "21:00",
-     "home": "Valladolid",
-     "away": "Tenerife",
+     "home": "Real Madrid",
+     "away": "Osasuna",
      "competition": "",
-     "market": "O2.5",
-     "odds": 2.05,
-     "est": 46.0,
+     "market": "BTTS",
+     "odds": 2.0,
+     "est": 47.0,
      "valueLeg": false,
      "result": "pending",
      "score": "",
      "points": [
-      "Valladolid's home games went over 6 of 8, with 2.4 xG for and 2.1 against over the last six."
+      "Osasuna scored in 5 of 7 away games despite little xG; both teams scored in 5 of Madrid's 7 home games."
      ],
-     "against": "Tenerife barely score away (0.8 xG a game); a second Segunda leg; team news not verified.",
+     "against": "Madrid concede 0.94 xG at home; Osasuna's away xG is low (1.34).",
      "stats": {
-      "homeXg": 2.07,
-      "homeXga": 1.96,
-      "awayXg": 0.79,
-      "awayXga": 1.58,
-      "leagueHome": 1.57,
-      "leagueAway": 1.13,
-      "model": 61.0,
+      "homeXg": 2.55,
+      "homeXga": 0.94,
+      "awayXg": 1.34,
+      "awayXga": 1.76,
+      "leagueHome": 1.61,
+      "leagueAway": 1.45,
+      "model": 56.0,
       "modelOverall": 50.0,
-      "expHome": 2.02,
-      "expAway": 1.15
+      "expHome": 2.77,
+      "expAway": 0.92
      },
      "record": [
       {
-       "team": "Valladolid",
+       "team": "Real Madrid",
        "games": "home",
-       "market": "O2.5",
-       "hits": 6,
-       "of": 8,
-       "goalsFor": 18,
-       "goalsAgainst": 12
+       "market": "BTTS",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 20,
+       "goalsAgainst": 6
       },
       {
-       "team": "Tenerife",
+       "team": "Osasuna",
        "games": "away",
-       "market": "O2.5",
-       "hits": 4,
-       "of": 8,
-       "goalsFor": 10,
-       "goalsAgainst": 16
+       "market": "BTTS",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 8,
+       "goalsAgainst": 20
       }
      ],
      "news": [
       {
-       "team": "Valladolid",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
+       "team": "Real Madrid",
+       "player": "A. Tchouameni",
+       "role": "midfielder",
+       "status": "suspended"
       },
       {
-       "team": "Tenerife",
-       "player": "",
+       "team": "Real Madrid",
+       "player": "Rodrygo",
+       "role": "forward",
+       "status": "out"
+      },
+      {
+       "team": "Real Madrid",
+       "player": "R. Asencio",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Osasuna",
+       "player": "4 players",
        "role": "",
-       "status": "nothing verified"
+       "status": "out"
       }
      ],
      "risks": [
-      "Tenerife barely score away (0.8 xG a game)",
-      "A second Segunda leg",
-      "Team news not verified"
+      "Madrid concede 0.94 xG at home",
+      "Osasuna's away xG is low (1.34)"
      ]
     }
    ],
    "rejected": [
-    "Real Madrid v Osasuna, BTTS: priced exactly 2.00, not over.",
-    "Lyon v Marseille, W1 2.15: Lyon have nine players out, including Mata, Sulc, Morton and Openda.",
-    "Sunderland v Nottingham Forest, BTTS 2.05: both teams scored in none of Sunderland's 6 home games.",
-    "FC Porto v Estrela, BTTS 2.25: Porto have conceded 2 in 6 home games; BTTS 2 of 6.",
-    "Coventry v Aston Villa, W1 3.75: Coventry striker Wright out.",
-    "Fredrikstad v Molde, W2 2.05: Molde have seven players out.",
-    "Legs in the day's main slip were left out, so the two slips share no match."
+    "Lyon v Marseille, W1&O2.5 3.20 (model +9 points): Lyon have nine players out, including Mata, Sulc, Morton and Openda.",
+    "Fredrikstad v Molde, W2 2.05 (model +9 points): Molde have seven players out.",
+    "Fenerbahçe v Trabzonspor, W1&BTTS 2.88 (model +9.0): tied with Real Madrid BTTS on the gap; the single market wins the tie (its price is verified), and the match is already in the day's slip.",
+    "Next by the model's gap, not needed: FK Jablonec v Bohemians W1&O2.5 3.25 (+8.9), VfL Osnabrück v St. Pauli W1 3.40 (+8.9), Crystal Palace v Manchester United W1 3.20 (+8.5), FC Voluntari v Dinamo București W2&BTTS 3.25 (+8.5), FC Porto v Estrela BTTS 2.25 (+8.4).",
+    "Earlier version of this slip (Athletic, Castellón, Palace, Napoli, Valladolid): picked with judgment on the record, not purely by the model; replaced at the user's request."
    ]
   },
   {
