@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:41:34+00:00",
+ "generatedAt": "2026-12-12T02:52:06+00:00",
  "slips": [
   {
    "id": "2026-12-12-acca",
@@ -594,7 +594,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "won",
    "totalOdds": 6.48,
    "hitProb": 10.6,
    "impliedProb": 15.4,
@@ -644,8 +644,8 @@
      "odds": 1.27,
      "est": 72.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-1",
      "points": [
       "Al-Qadisiyah have won 10 of 14; Al-Fateh have won 1 of 7 away and conceded 2.22 xG a game over their last six."
      ],
@@ -730,8 +730,8 @@
      "odds": 1.33,
      "est": 72.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "4-1",
      "points": [
       "Over 2.5 landed in 11 of 17 and 11 of 18 games. Emmen have conceded 2.81 xG a game over their last six, and Jong PSV 2.58."
      ],
@@ -815,8 +815,8 @@
      "odds": 1.36,
      "est": 70.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "6-2",
      "points": [
       "Over 2.5 landed in 13 of 18 and 14 of 18 games; VVV have gone over 2.5 in 7 of 9 away."
      ],
@@ -900,8 +900,8 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-2",
      "points": [
       "Al Kholood have gone over 2.5 in all 6 home games. Al-Hilal average 3.62 xG away and have won all 6 away games, 22-4."
      ],
@@ -987,8 +987,8 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-2",
      "points": [
       "Jong Utrecht have gone over 2.5 in 15 of 18 games, BTTS in 16 of 18."
      ],
@@ -1073,8 +1073,8 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-0",
      "points": [
       "The venue run gives 69% (Den Bosch concede 2.15 xG a game away)."
      ],
@@ -6728,33 +6728,33 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-10",
+  "to": "2026-12-11",
   "all": {
    "name": "All legs",
-   "count": 19,
-   "landed": 47.4,
-   "estimated": 58.3,
-   "implied": 55.9,
-   "returnPct": -16.6
+   "count": 25,
+   "landed": 60.0,
+   "estimated": 60.8,
+   "implied": 60.1,
+   "returnPct": -3.8
   },
   "markets": [
    {
-    "name": "Home win",
-    "count": 8,
-    "landed": 37.5,
-    "estimated": 58.5,
-    "implied": 54.9,
-    "returnPct": -34.8,
-    "code": "W1"
+    "name": "Over 2.5 goals",
+    "count": 12,
+    "landed": 75.0,
+    "estimated": 64.2,
+    "implied": 65.0,
+    "returnPct": 12.9,
+    "code": "O2.5"
    },
    {
-    "name": "Over 2.5 goals",
-    "count": 7,
-    "landed": 57.1,
-    "estimated": 61.3,
-    "implied": 59.9,
-    "returnPct": -5.4,
-    "code": "O2.5"
+    "name": "Home win",
+    "count": 9,
+    "landed": 44.4,
+    "estimated": 60.0,
+    "implied": 57.5,
+    "returnPct": -27.9,
+    "code": "W1"
    },
    {
     "name": "Away win",
@@ -6794,25 +6794,25 @@
    },
    {
     "name": "60–70%",
-    "count": 5,
-    "landed": 40.0,
-    "estimated": 64.2,
-    "implied": 61.3,
-    "returnPct": -32.4
+    "count": 8,
+    "landed": 62.5,
+    "estimated": 65.0,
+    "implied": 64.9,
+    "returnPct": -4.8
    },
    {
     "name": "70–100%",
-    "count": 2,
+    "count": 5,
     "landed": 100.0,
-    "estimated": 71.0,
-    "implied": 69.9,
-    "returnPct": 43.0
+    "estimated": 71.2,
+    "implied": 73.5,
+    "returnPct": 36.4
    }
   ],
   "slips": {
-   "count": 7,
-   "landed": 0,
-   "expected": 1.7
+   "count": 8,
+   "landed": 1,
+   "expected": 1.8
   }
  }
 }
