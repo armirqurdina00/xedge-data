@@ -1,6 +1,501 @@
 {
- "generatedAt": "2026-12-13T01:35:38+00:00",
+ "generatedAt": "2026-12-13T23:56:49+00:00",
  "slips": [
+  {
+   "id": "2026-12-14-acca",
+   "date": "2026-12-14",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 11.19,
+   "hitProb": 6.0,
+   "impliedProb": 8.9,
+   "confidence": 61,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "20:00",
+     "home": "Emmen",
+     "away": "Helmond Sport",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.4,
+     "est": 67.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "18 league games each with xG. Helmond have conceded 27 in 8 away games and failed to win any; 7 of those 8 went over. Emmen's last six: 2.21 xGA a game."
+     ],
+     "against": "Emmen's last-six xG has dropped to 1.21 overall; Eerste Divisie defending is erratic both ways; no team news found.",
+     "stats": {
+      "homeXg": 1.9,
+      "homeXga": 1.87,
+      "awayXg": 1.18,
+      "awayXga": 2.12,
+      "leagueHome": 2.05,
+      "leagueAway": 1.52,
+      "model": 73.0,
+      "modelOverall": 74.0,
+      "expHome": 2.3,
+      "expAway": 1.46
+     },
+     "record": [
+      {
+       "team": "Emmen",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 17,
+       "goalsAgainst": 15
+      },
+      {
+       "team": "Helmond Sport",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 10,
+       "goalsAgainst": 27
+      }
+     ],
+     "news": [
+      {
+       "team": "Emmen",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Helmond Sport",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Emmen's last-six xG has dropped to 1.21 overall",
+      "Eerste Divisie defending is erratic both ways",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "19:30",
+     "home": "Ferencvarosi TC",
+     "away": "Puskas Academy",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.4,
+     "est": 67.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Model leans on Ferencváros' home attack (2.57 xG a game, 0.71 against): expected 3.00–0.76."
+     ],
+     "against": "only 3 of Ferencváros' 8 home games and 2 of Puskás' 8 away games went over; xG covers only 9 and 8 of their 16 games (thin splits); may have played in Europe a few days earlier (unchecked); a 2-0 / 1-0 home win is the obvious losing score.",
+     "stats": {
+      "homeXg": 2.57,
+      "homeXga": 0.71,
+      "awayXg": 1.49,
+      "awayXga": 1.96,
+      "leagueHome": 1.69,
+      "leagueAway": 1.37,
+      "model": 72.0,
+      "modelOverall": 76.0,
+      "expHome": 3.0,
+      "expAway": 0.76
+     },
+     "record": [
+      {
+       "team": "Ferencvarosi TC",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 8,
+       "goalsFor": 13,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Puskas Academy",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 8,
+       "goalsFor": 12,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Ferencvarosi TC",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 16,
+       "goalsFor": 28,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Puskas Academy",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 16,
+       "goalsFor": 24,
+       "goalsAgainst": 24
+      }
+     ],
+     "news": [
+      {
+       "team": "Ferencvarosi TC",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Puskas Academy",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Only 3 of Ferencváros' 8 home games and 2 of Puskás' 8 away games went over",
+      "XG covers only 9 and 8 of their 16 games (thin splits)",
+      "May have played in Europe a few days earlier (unchecked)",
+      "A 2-0 / 1-0 home win is the obvious losing score"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "18:00",
+     "home": "NK Lokomotiva Zagreb",
+     "away": "Dinamo Zagreb",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.44,
+     "est": 65.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Dinamo average 2.60 xG overall (2.94 over the last six) and 43 goals in 16; 7 of 8 away games went over."
+     ],
+     "against": "Lokomotiva's home games are tight (4 of 8 over, 10-10); a Dinamo 2-0 is a likely score; no team news found.",
+     "stats": {
+      "homeXg": 1.07,
+      "homeXga": 1.5,
+      "awayXg": 2.23,
+      "awayXga": 1.1,
+      "leagueHome": 1.73,
+      "leagueAway": 1.29,
+      "model": 67.0,
+      "modelOverall": 70.0,
+      "expHome": 0.77,
+      "expAway": 2.65
+     },
+     "record": [
+      {
+       "team": "NK Lokomotiva Zagreb",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 10,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Dinamo Zagreb",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 18,
+       "goalsAgainst": 12
+      }
+     ],
+     "news": [
+      {
+       "team": "NK Lokomotiva Zagreb",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Dinamo Zagreb",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Lokomotiva's home games are tight (4 of 8 over, 10-10)",
+      "A Dinamo 2-0 is a likely score",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "17:00",
+     "home": "Zlin",
+     "away": "Plzen",
+     "competition": "",
+     "market": "W2",
+     "odds": 1.53,
+     "est": 60.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Zlín have won none of 17 league games and scored 3 in 9 at home; Plzeň's last six: 2.32 xG for, 0.99 against."
+     ],
+     "against": "the sides met in the domestic cup earlier this month (a listing shows Zlín winning 3-0, unconfirmed); Plzeň won only 4 of 8 away; Bet365 price not shown on betexplorer, so it could not be re-checked; no team news found.",
+     "stats": {
+      "homeXg": 0.8,
+      "homeXga": 1.42,
+      "awayXg": 1.6,
+      "awayXga": 1.3,
+      "leagueHome": 1.48,
+      "leagueAway": 1.35,
+      "model": 66.0,
+      "modelOverall": 61.0,
+      "expHome": 0.62,
+      "expAway": 1.82
+     },
+     "record": [
+      {
+       "team": "Plzen",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 18,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Plzen",
+       "games": "all",
+       "market": "W2",
+       "hits": 7,
+       "of": 17,
+       "goalsFor": 34,
+       "goalsAgainst": 25
+      },
+      {
+       "team": "Zlin",
+       "games": "home",
+       "market": "W1",
+       "hits": 0,
+       "of": 9,
+       "goalsFor": 3,
+       "goalsAgainst": 15
+      }
+     ],
+     "news": [
+      {
+       "team": "Zlin",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Plzen",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The sides met in the domestic cup earlier this month (a listing shows Zlín winning 3-0, unconfirmed)",
+      "Plzeň won only 4 of 8 away",
+      "Bet365 price not shown on betexplorer, so it could not be re-checked",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "19:00",
+     "home": "Hapoel Haifa",
+     "away": "Hapoel Beer Sheva",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.6,
+     "est": 59.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Beer Sheva's away games carry 1.99 xG for and 2.16 against; 13 league games each, 8 with xG."
+     ],
+     "against": "the model is 4 points under the price (inside the 5-point limit); only 3 of 7 Haifa home games and 4 of 7 Beer Sheva away games went over; thin xG sample (5 venue games each).",
+     "stats": {
+      "homeXg": 1.24,
+      "homeXga": 1.03,
+      "awayXg": 1.99,
+      "awayXga": 2.16,
+      "leagueHome": 1.39,
+      "leagueAway": 1.39,
+      "model": 57.0,
+      "modelOverall": 57.0,
+      "expHome": 1.67,
+      "expAway": 1.31
+     },
+     "record": [
+      {
+       "team": "Hapoel Haifa",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 8,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Hapoel Beer Sheva",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 18,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "Hapoel Haifa",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Hapoel Beer Sheva",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The model is 4 points under the price (inside the 5-point limit)",
+      "Only 3 of 7 Haifa home games and 4 of 7 Beer Sheva away games went over",
+      "Thin xG sample (5 venue games each)"
+     ]
+    },
+    {
+     "n": "6",
+     "kickoff": "19:00",
+     "home": "Teplice",
+     "away": "Sparta Praha",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.62,
+     "est": 58.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "17 league games each, all with xG; Teplice have scored in most home games (14 in 9) and Sparta concede 1.24 xGA away."
+     ],
+     "against": "Sparta kept clean sheets in 6 of 9 away games (BTTS 3 of 9); BTTS is an untested market; no team news found.",
+     "stats": {
+      "homeXg": 1.64,
+      "homeXga": 1.41,
+      "awayXg": 1.63,
+      "awayXga": 1.24,
+      "leagueHome": 1.48,
+      "leagueAway": 1.35,
+      "model": 59.0,
+      "modelOverall": 63.0,
+      "expHome": 1.2,
+      "expAway": 1.84
+     },
+     "record": [
+      {
+       "team": "Teplice",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 14,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Sparta Praha",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 9,
+       "goalsFor": 13,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Teplice",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 10,
+       "of": 17,
+       "goalsFor": 28,
+       "goalsAgainst": 28
+      },
+      {
+       "team": "Sparta Praha",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 8,
+       "of": 17,
+       "goalsFor": 32,
+       "goalsAgainst": 19
+      }
+     ],
+     "news": [
+      {
+       "team": "Teplice",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Sparta Praha",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Sparta kept clean sheets in 6 of 9 away games (BTTS 3 of 9)",
+      "BTTS is an untested market",
+      "No team news found"
+     ]
+    }
+   ],
+   "rejected": [
+    "Gaziantep FK v Beşiktaş W2 1.53 (61%, model 62%): Beşiktaş without D. Vlahovic (main striker, out), Trossard (suspended/injured) and two defenders (Agbadou, Murillo) — case against holds. O2.5 1.50 model 7.5 below price; BTTS 1.57 model 11 below.",
+    "Karpaty v Kryvbas O2.5 1.60 (59%, model 60%): xG on only 6 and 5 of their games (3 and 2 at the venue); the venue and overall runs disagree by 32 points (57% v 89%), a thin-data sign; Bet365 not shown on betexplorer. W1 1.44 model 27 above price (rule 5); BTTS 1.73 model 13 below (rule 4).",
+    "Atalanta v Genoa O2.5 1.67 / BTTS 1.62: Raspadori (forward), keeper Carnesecchi and Hien out for Atalanta, striker Colombo and Ostigard out for Genoa — attacking absences argue against the goals legs. W1 1.83 checked (model 50% v price 52%).",
+    "FC Volendam v FC Eindhoven: O2.5 1.33 and BTTS 1.36 below 1.40 with model below price (no standout case); W1 1.75 model 14 above price (rule 5).",
+    "Ferencváros W1 1.48 (model 22 above, rule 5); BTTS 1.50 (model 8 below, rule 4).",
+    "Juventus v Monza W1 1.40 (model 11 below, rule 4); O2.5 1.73 (model 8.5 below).",
+    "Benfica v SC Braga: W1 1.45, O2.5 1.53, BTTS 1.67 all 8–18 points below the price (rule 4).",
+    "Hapoel Haifa v Beer Sheva W2 1.62: model 19 below (rule 4).",
+    "Hull City v Tottenham W2 1.80: model 12 below (rule 4); O2.5 2.00 and BTTS 1.80 qualified but not needed.",
+    "Teplice v Sparta W2 1.70: model 6.5 below (rule 4).",
+    "Beitar Jerusalem v Hapoel Tel Aviv BTTS 1.57: model 5.4 below (rule 4); O2.5 1.70 qualified, not needed.",
+    "Pafos v Karmiotissa O2.5 1.44: model 8.5 below (rule 4).",
+    "Gaziantep v Beşiktaş, Oţelul v Petrolul W1 2.05, Vanspor v Esenler W2 2.00, Leverkusen W v Köln W W1 1.73, Pyramids, Al Ahly, Masr W1: model more than 10 above or 5 below the price.",
+    "Obolon'-Brovar v Epitsentr W2 2.05: outside 1.40–2.00 without a 3-point model edge.",
+    "Kerala Blasters v Minerva Punjab: only 7 league games each (rule 2).",
+    "About 55 shortlisted matches (Indonesia, Saudi lower divisions, Kenya, Tunisia, Armenia, Serie C/D, Liga Leumit, Premier League 2 and others): no xG in the API (rule 2).",
+    "Cup matches (Bulgaria Cup, Qatar Cup, DBU Pokalen) excluded as not league games.",
+    "Qualifying legs not needed because the slip had reached 10.00: Piast Gliwice v Zaglebie Lubin BTTS 1.67, Beitar v Hapoel Tel Aviv O2.5 1.70, Kifisia v OFI W1 2.00, Leverkusen W v Köln W O2.5 1.73, Eldense v Andorra BTTS 1.73 (Segunda, less certain xG), Vanspor v Esenler BTTS 1.73, Oţelul v Petrolul BTTS 1.73, Sochaux v Montpellier BTTS 1.80, Guadalajara v Cruz Azul BTTS 1.80, Lokomotiva v Dinamo BTTS 1.83, Juventus v Monza BTTS 1.95, Masr v Petrojet BTTS 1.91, Emmen W1 1.85, Espanyol v Celta BTTS 1.80, Zlín v Plzeň O2.5 1.70."
+   ]
+  },
   {
    "id": "2026-12-13-acca",
    "date": "2026-12-13",
@@ -10,7 +505,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 11.15,
    "hitProb": 5.7,
    "impliedProb": 9.0,
@@ -29,8 +524,8 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "0-3",
      "points": [
       "Leverkusen's away games went over 6 of 6; Werder's home games 5 of 6.",
       "Werder miss eight players, several of them defenders."
@@ -108,8 +603,8 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-0",
      "points": [
       "Club Brugge II concede 2.4 xG a game away; both sides' games went over in 4 of their last 5–6 at these venues."
      ],
@@ -177,8 +672,8 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "0-4",
      "points": [
       "Union have won all 6 away games (16-4) and 11 of 13 overall."
      ],
@@ -244,8 +739,8 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "6-5",
      "points": [
       "Both scored in 7 of Groningen's 8 home games; Feyenoord miss six players, several at the back."
      ],
@@ -322,8 +817,8 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-1",
      "points": [
       "Both teams scored in all 8 of Thun's away games."
      ],
@@ -389,8 +884,8 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-1",
      "points": [
       "AZ create 2.5 xG at home; NEC miss three defenders (Nuytinck, Sandler, Schuurs)."
      ],
@@ -471,8 +966,8 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "Fenerbahçe's home games went over 6 of 6 (20-6)."
      ],
@@ -552,7 +1047,7 @@
    "label": "Hot takes",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 76.9,
    "hitProb": 0.9,
    "impliedProb": 1.3,
@@ -571,8 +1066,8 @@
      "odds": 3.1,
      "est": 31.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "6-5",
      "points": [
       "Feyenoord create 2.35 xG away; both teams scored in 7 of Groningen's 8 home games."
      ],
@@ -654,8 +1149,8 @@
      "odds": 2.05,
      "est": 45.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-2",
      "points": [
       "Forest create 2.0 xG away; Sunderland miss two defenders (Ballard out, Meunier suspended)."
      ],
@@ -745,8 +1240,8 @@
      "odds": 2.75,
      "est": 34.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-1",
      "points": [
       "Gençlerbirliği concede 2.7 xG a game away and have let in 17 in 6."
      ],
@@ -828,8 +1323,8 @@
      "odds": 2.2,
      "est": 41.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-2",
      "points": [
       "Bursaspor have won 12 of 17 and 6 of 9 away, with over 2.5 in 6 of those 9."
      ],
@@ -905,8 +1400,8 @@
      "odds": 2.0,
      "est": 47.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "5-0",
      "points": [
       "Osasuna scored in 5 of 7 away games despite little xG; both teams scored in 5 of Madrid's 7 home games."
      ],
@@ -7710,23 +8205,23 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-12",
+  "to": "2026-12-13",
   "all": {
    "name": "All legs",
-   "count": 32,
-   "landed": 65.6,
-   "estimated": 62.2,
-   "implied": 62.5,
-   "returnPct": 1.4
+   "count": 39,
+   "landed": 66.7,
+   "estimated": 62.9,
+   "implied": 64.0,
+   "returnPct": 1.2
   },
   "markets": [
    {
     "name": "Over 2.5 goals",
-    "count": 18,
-    "landed": 77.8,
-    "estimated": 65.2,
-    "implied": 67.1,
-    "returnPct": 14.2,
+    "count": 22,
+    "landed": 72.7,
+    "estimated": 65.4,
+    "implied": 67.7,
+    "returnPct": 6.3,
     "code": "O2.5"
    },
    {
@@ -7740,20 +8235,20 @@
    },
    {
     "name": "Both teams score",
-    "count": 3,
-    "landed": 66.7,
-    "estimated": 58.3,
-    "implied": 59.4,
-    "returnPct": 11.7,
+    "count": 5,
+    "landed": 80.0,
+    "estimated": 61.4,
+    "implied": 64.2,
+    "returnPct": 23.0,
     "code": "BTTS"
    },
    {
     "name": "Away win",
-    "count": 2,
-    "landed": 50.0,
-    "estimated": 51.0,
-    "implied": 48.2,
-    "returnPct": 2.5,
+    "count": 3,
+    "landed": 66.7,
+    "estimated": 56.3,
+    "implied": 55.9,
+    "returnPct": 15.0,
     "code": "W2"
    }
   ],
@@ -7776,11 +8271,11 @@
    },
    {
     "name": "60–70%",
-    "count": 15,
-    "landed": 73.3,
-    "estimated": 66.0,
-    "implied": 67.8,
-    "returnPct": 6.8
+    "count": 22,
+    "landed": 72.7,
+    "estimated": 66.1,
+    "implied": 68.8,
+    "returnPct": 4.8
    },
    {
     "name": "70–100%",
@@ -7792,7 +8287,7 @@
    }
   ],
   "slips": {
-   "count": 9,
+   "count": 10,
    "landed": 1,
    "expected": 1.9
   }
