@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:07:59+00:00",
+ "generatedAt": "2026-12-14T09:24:18+00:00",
  "slips": [
   {
    "id": "2026-12-14-hot",
@@ -11,13 +11,13 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 17.48,
-   "hitProb": 4.4,
-   "impliedProb": 5.7,
+   "totalOdds": 34.09,
+   "hitProb": 2.1,
+   "impliedProb": 2.9,
    "confidence": 52,
    "confidenceParts": [],
    "whyTotal": "",
-   "pricesNote": "Prices: Bet365. Sochaux W1 3.70 re-read on betexplorer at 10:15 CET, unchanged. The two combos are from the API feed (06:00 UTC); betexplorer has no combo prices. Their single parts were re-read: Piast BTTS 1.67 unchanged but O2.5 shortened 1.85 → 1.70, so leg 1's combo is likely nearer 2.00 now; Eldense BTTS 1.73 and W1 2.60 unchanged. Check every price before placing.",
+   "pricesNote": "Prices: Bet365. Sochaux W1 3.70 re-read on betexplorer at 10:15 CET, unchanged. The two combos are from the API feed (06:00 UTC); betexplorer has no combo prices. Their single parts were re-read: Piast BTTS 1.67 unchanged but O2.5 shortened 1.85 → 1.70, so leg 1's combo is likely nearer 2.00 now; Eldense BTTS 1.73 and W1 2.60 unchanged. Kifisia W1 1.96 on betexplorer at 10:15 CET, 1.95 at Bet365 as the user saw it; quoted at 1.95. Check every price before placing.",
    "legs": [
     {
      "n": "1",
@@ -258,10 +258,87 @@
       "Montpellier have won 4 of 7 away and conceded 5",
       "The model's case rests on xG alone, against the results"
      ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:00",
+     "home": "Kifisia",
+     "away": "OFI",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 48.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Kifisia allow 0.62 xG a game at home; OFI create 1.03 and allow 1.55 away, and have won 2 of 6 away.",
+      "It qualified at the overnight 2.00. At 1.95 the gap is 2.9 points (rule: 3+) and the overall run, 49.2%, is under the price + 2 (49.5%)."
+     ],
+     "against": "Kifisia have won 1 of 6 at home (8-8); a low-scoring match, so the draw is about 30%; the price has caught up with the model.",
+     "stats": {
+      "homeXg": 1.24,
+      "homeXga": 0.62,
+      "awayXg": 1.03,
+      "awayXga": 1.55,
+      "leagueHome": 1.72,
+      "leagueAway": 1.04,
+      "model": 51.0,
+      "modelOverall": 49.0,
+      "expHome": 1.23,
+      "expAway": 0.61
+     },
+     "record": [
+      {
+       "team": "Kifisia",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 6,
+       "goalsFor": 8,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Kifisia",
+       "games": "all",
+       "market": "W1",
+       "hits": 5,
+       "of": 13,
+       "goalsFor": 21,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "OFI",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 6,
+       "goalsAgainst": 11
+      }
+     ],
+     "news": [
+      {
+       "team": "Kifisia",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "OFI",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Kifisia have won 1 of 6 at home (8-8)",
+      "A low-scoring match, so the draw is about 30%",
+      "The price has caught up with the model"
+     ]
     }
    ],
    "rejected": [
-    "Kifisia v OFI W1: 2.00 on the feed, 1.96 on betexplorer; at 1.96 the overall run (49.2%) is below the price + 2 (49.4%).",
     "Emmen v Helmond Sport W1&BTTS 3.00: the win price moved 1.85 → 1.76, so the combo is very likely shorter and the gap under 3 points; Emmen O2.5 is also in the daily slip.",
     "Eldense v FC Andorra O2.5 1.95 (+4.8): same match as leg 2, smaller gap.",
     "No other leg priced 1.95–4.00 had the model 3–10 points above the price with both runs agreeing."
