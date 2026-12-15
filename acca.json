@@ -1,6 +1,450 @@
 {
- "generatedAt": "2026-12-15T07:04:54+00:00",
+ "generatedAt": "2026-12-15T14:03:33+00:00",
  "slips": [
+  {
+   "id": "2026-12-16-acca",
+   "date": "2026-12-16",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 15.75,
+   "hitProb": 4.0,
+   "impliedProb": 6.3,
+   "confidence": 46,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "18:00",
+     "home": "Atromitos",
+     "away": "AEK Athens FC",
+     "competition": "",
+     "market": "W2",
+     "odds": 1.45,
+     "est": 64.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "AEK have won 9 of 12 (31-8) with 2.18 xG a game; Atromitos have won 1 of 13 and create 0.91 xG a game."
+     ],
+     "against": "AEK have won only 2 of 5 away (5-5); the price shortened from 1.48 to 1.45 since the morning.",
+     "stats": {
+      "homeXg": 1.18,
+      "homeXga": 1.47,
+      "awayXg": 1.38,
+      "awayXga": 1.0,
+      "leagueHome": 1.72,
+      "leagueAway": 1.05,
+      "model": 65.0,
+      "modelOverall": 68.0,
+      "expHome": 0.76,
+      "expAway": 1.93
+     },
+     "record": [
+      {
+       "team": "AEK Athens FC",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 5,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "AEK Athens FC",
+       "games": "all",
+       "market": "W2",
+       "hits": 9,
+       "of": 12,
+       "goalsFor": 31,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Atromitos",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 6,
+       "goalsFor": 7,
+       "goalsAgainst": 11
+      }
+     ],
+     "news": [
+      {
+       "team": "Atromitos",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "AEK Athens FC",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "AEK have won only 2 of 5 away (5-5)",
+      "The price shortened from 1.48 to 1.45 since the morning"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "15:30",
+     "home": "Al-Fateh",
+     "away": "Al Kholood",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.53,
+     "est": 61.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Al-Fateh concede 2.16 xG a game at home; Al Kholood create 1.87 and concede 1.72 away; Saudi Pro League games go over 57% of the time."
+     ],
+     "against": "Al-Fateh barely score (0.88 xG at home, 5 goals in 7 home games); only 4 of 7 Al-Fateh home games went over; a Saudi price that only betexplorer's Bet365 row confirms.",
+     "stats": {
+      "homeXg": 0.88,
+      "homeXga": 2.16,
+      "awayXg": 1.87,
+      "awayXga": 1.72,
+      "leagueHome": 1.55,
+      "leagueAway": 1.41,
+      "model": 70.0,
+      "modelOverall": 70.0,
+      "expHome": 0.9,
+      "expAway": 2.71
+     },
+     "record": [
+      {
+       "team": "Al-Fateh",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 5,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Al Kholood",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 13,
+       "goalsAgainst": 16
+      }
+     ],
+     "news": [
+      {
+       "team": "Al-Fateh",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Al Kholood",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Al-Fateh barely score (0.88 xG at home, 5 goals in 7 home games)",
+      "Only 4 of 7 Al-Fateh home games went over",
+      "A Saudi price that only betexplorer's Bet365 row confirms"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:00",
+     "home": "Jagiellonia",
+     "away": "Pogon Szczecin",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.62,
+     "est": 58.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Ekstraklasa games have both teams scoring 64% of the time; Jagiellonia create 2.32 xG a game over their last six and concede 1.70."
+     ],
+     "against": "the venue run says 49% (both teams scored in 4 of 8 Jagiellonia home games and 3 of 8 Pogon away games); the leg rests on the overall run and the league rate.",
+     "stats": {
+      "homeXg": 1.74,
+      "homeXga": 1.27,
+      "awayXg": 1.19,
+      "awayXga": 1.46,
+      "leagueHome": 1.62,
+      "leagueAway": 1.34,
+      "model": 49.0,
+      "modelOverall": 62.0,
+      "expHome": 1.49,
+      "expAway": 1.0
+     },
+     "record": [
+      {
+       "team": "Jagiellonia",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 9,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Pogon Szczecin",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 8,
+       "goalsFor": 10,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "Jagiellonia",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Pogon Szczecin",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The venue run says 49% (both teams scored in 4 of 8 Jagiellonia home games and 3 of 8 Pogon away games)",
+      "The leg rests on the overall run and the league rate"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "15:45",
+     "home": "Al Shabab",
+     "away": "NEOM",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.62,
+     "est": 58.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Al Shabab create 2.04 xG and concede 1.53 at home; NEOM create 1.31 away."
+     ],
+     "against": "both teams scored in only 2 of NEOM's 7 away games (7-5); the model sits just under the price.",
+     "stats": {
+      "homeXg": 2.04,
+      "homeXga": 1.53,
+      "awayXg": 1.31,
+      "awayXga": 1.55,
+      "leagueHome": 1.55,
+      "leagueAway": 1.41,
+      "model": 63.0,
+      "modelOverall": 52.0,
+      "expHome": 1.87,
+      "expAway": 1.35
+     },
+     "record": [
+      {
+       "team": "Al Shabab",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 16,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "NEOM",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 2,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 5
+      }
+     ],
+     "news": [
+      {
+       "team": "Al Shabab",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "NEOM",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Both teams scored in only 2 of NEOM's 7 away games (7-5)",
+      "The model sits just under the price"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "19:00",
+     "home": "AL Masry",
+     "away": "Ghazl El Mehalla",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.62,
+     "est": 55.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Ghazl El Mehalla create 0.69 xG a game away and have won 1 of 4 away; both model runs agree (58% and 57%)."
+     ],
+     "against": "AL Masry have won 2 of 5 at home (4-4) in a low-scoring league where draws are common; only 5 and 4 venue games; the price could not be checked on betexplorer.",
+     "stats": {
+      "homeXg": 0.97,
+      "homeXga": 0.71,
+      "awayXg": 0.69,
+      "awayXga": 1.52,
+      "leagueHome": 1.15,
+      "leagueAway": 1.12,
+      "model": 58.0,
+      "modelOverall": 57.0,
+      "expHome": 1.29,
+      "expAway": 0.46
+     },
+     "record": [
+      {
+       "team": "AL Masry",
+       "games": "home",
+       "market": "W1",
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 4,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "Ghazl El Mehalla",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 4,
+       "goalsFor": 2,
+       "goalsAgainst": 6
+      }
+     ],
+     "news": [
+      {
+       "team": "AL Masry",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Ghazl El Mehalla",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "AL Masry have won 2 of 5 at home (4-4) in a low-scoring league where draws are common",
+      "Only 5 and 4 venue games",
+      "The price could not be checked on betexplorer"
+     ]
+    },
+    {
+     "n": "6",
+     "kickoff": "20:00",
+     "home": "Beerschot VA",
+     "away": "Club Brugge II",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.67,
+     "est": 56.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Brugge II concede 2.34 xG a game away, so the match is expected to be open; both teams scored in 4 of Beerschot's 6 home games."
+     ],
+     "against": "the model sits 4.9 points under the price, near the 5-point limit, because Beerschot allow 0.79 xG a game at home and Brugge II create 1.05 away; Brugge II is a reserve side whose line-up changes; both teams scored in only 2 of Brugge II's 6 away games.",
+     "stats": {
+      "homeXg": 3.27,
+      "homeXga": 0.79,
+      "awayXg": 1.05,
+      "awayXga": 2.34,
+      "leagueHome": 1.88,
+      "leagueAway": 1.36,
+      "model": 43.0,
+      "modelOverall": 47.0,
+      "expHome": 4.11,
+      "expAway": 0.58
+     },
+     "record": [
+      {
+       "team": "Beerschot VA",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 6,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Club Brugge II",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 6,
+       "goalsAgainst": 13
+      }
+     ],
+     "news": [
+      {
+       "team": "Beerschot VA",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Club Brugge II",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The model sits 4.9 points under the price, near the 5-point limit, because Beerschot allow 0.79 xG a game at home and Brugge II create 1.05 away",
+      "Brugge II is a reserve side whose line-up changes",
+      "Both teams scored in only 2 of Brugge II's 6 away games"
+     ]
+    }
+   ],
+   "rejected": [
+    "Beerschot VA v Club Brugge II O2.5: 1.40 overnight, 1.36 on betexplorer; below 1.40 it needs the standout terms, and Beerschot have only 9 league games with xG (the terms need 10+).",
+    "Al-Fayha v Al-Nassr BTTS 1.80 (price 52%, model 49%): qualifies, not needed (the slip had reached 10.00).",
+    "Richards Bay v Orlando Pirates W2 1.36 and O2.5 2.10: model 15 and 12.5 points above the price (data sign).",
+    "Al-Fayha v Al-Nassr O2.5 1.44: model 9 points below the price.",
+    "Al-Fateh v Al Kholood BTTS 1.44: model 5.7 points below the price.",
+    "Polokwane City v Golden Arrows BTTS 2.20: outside 1.40–2.00 without a standout case.",
+    "Odisha v SC Delhi (all markets): only 3 league games with xG. Chennaiyin v Inter Kashi and Mineros Potosí v ABB: no xG.",
+    "Cup matches (Copa del Rey, League Cup, KNVB Beker, Taça de Portugal) and women's and youth leagues: out of scope."
+   ]
+  },
   {
    "id": "2026-12-15-acca",
    "date": "2026-12-15",
@@ -291,6 +735,575 @@
      "valueLeg": false,
      "result": "pending",
      "score": "",
+     "points": [
+      "Chiefs concede 0.65 xG a game at home; Galaxy have won 1 of 11 and create 0.79 xG a game away; overall run 65%."
+     ],
+     "against": "the venue run is only 49% on 4 home games (Chiefs average just 1.15 xG at home); the league is low-scoring (36% over 2.5), so a draw is a real chance; no team news found.",
+     "stats": {
+      "homeXg": 1.15,
+      "homeXga": 0.65,
+      "awayXg": 0.79,
+      "awayXga": 1.18,
+      "leagueHome": 1.3,
+      "leagueAway": 1.0,
+      "model": 49.0,
+      "modelOverall": 65.0,
+      "expHome": 1.06,
+      "expAway": 0.49
+     },
+     "record": [
+      {
+       "team": "Kaizer Chiefs",
+       "games": "home",
+       "market": "W1",
+       "hits": 2,
+       "of": 4,
+       "goalsFor": 7,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "Kaizer Chiefs",
+       "games": "all",
+       "market": "W1",
+       "hits": 4,
+       "of": 11,
+       "goalsFor": 16,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "TS Galaxy",
+       "games": "away",
+       "market": "W1",
+       "hits": 1,
+       "of": 6,
+       "goalsFor": 5,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "Kaizer Chiefs",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "TS Galaxy",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The venue run is only 49% on 4 home games (Chiefs average just 1.15 xG at home)",
+      "The league is low-scoring (36% over 2.5), so a draw is a real chance",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "20:45",
+     "home": "Doncaster",
+     "away": "Oxford United",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.57,
+     "est": 59.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Both teams scored in 7 of Oxford's 8 away games and 11 of Doncaster's 17; both runs 60–63%."
+     ],
+     "against": "Doncaster's home games had both teams scoring only 4 of 8; Doncaster have two players out (Clifton, Keane) and Oxford are without centre-back Helik plus two others.",
+     "stats": {
+      "homeXg": 1.34,
+      "homeXga": 1.45,
+      "awayXg": 1.45,
+      "awayXga": 1.85,
+      "leagueHome": 1.5,
+      "leagueAway": 1.28,
+      "model": 63.0,
+      "modelOverall": 60.0,
+      "expHome": 1.62,
+      "expAway": 1.55
+     },
+     "record": [
+      {
+       "team": "Doncaster",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 9,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Oxford United",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 14,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Doncaster",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 11,
+       "of": 17,
+       "goalsFor": 21,
+       "goalsAgainst": 29
+      },
+      {
+       "team": "Oxford United",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 13,
+       "of": 18,
+       "goalsFor": 34,
+       "goalsAgainst": 19
+      }
+     ],
+     "news": [
+      {
+       "team": "Doncaster",
+       "player": "H. Clifton",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Doncaster",
+       "player": "W. Keane",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Oxford United",
+       "player": "M. Helik",
+       "role": "centre-back",
+       "status": "out"
+      },
+      {
+       "team": "Oxford United",
+       "player": "2 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Doncaster's home games had both teams scoring only 4 of 8",
+      "Doncaster have two players out (Clifton, Keane) and Oxford are without centre-back Helik plus two others"
+     ]
+    },
+    {
+     "n": "6",
+     "kickoff": "20:45",
+     "home": "Peterborough",
+     "away": "Notts County",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.7,
+     "est": 55.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Peterborough concede 1.48 xG a game overall and have conceded 28 in 18; the pulled model is 4 points under the price, inside the 5-point limit."
+     ],
+     "against": "the venue run is only 39%, with Notts creating 0.81 xG a game away (6 goals in 7); Notts are missing six players, defenders Macari and Longelo-Mbule among them; the weakest leg on the slip.",
+     "stats": {
+      "homeXg": 1.57,
+      "homeXga": 1.14,
+      "awayXg": 0.81,
+      "awayXga": 1.5,
+      "leagueHome": 1.5,
+      "leagueAway": 1.28,
+      "model": 39.0,
+      "modelOverall": 48.0,
+      "expHome": 1.54,
+      "expAway": 0.68
+     },
+     "record": [
+      {
+       "team": "Peterborough",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 7,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Notts County",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 6,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Peterborough",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 10,
+       "of": 18,
+       "goalsFor": 16,
+       "goalsAgainst": 28
+      },
+      {
+       "team": "Notts County",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 8,
+       "of": 16,
+       "goalsFor": 15,
+       "goalsAgainst": 16
+      }
+     ],
+     "news": [
+      {
+       "team": "Notts County",
+       "player": "L. Macari",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Notts County",
+       "player": "R. Longelo-Mbule",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Notts County",
+       "player": "4 others",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Peterborough",
+       "player": "R. Adebisi",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Peterborough",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "The venue run is only 39%, with Notts creating 0.81 xG a game away (6 goals in 7)",
+      "Notts are missing six players, defenders Macari and Longelo-Mbule among them",
+      "The weakest leg on the slip"
+     ]
+    }
+   ],
+   "rejected": [
+    "Al-Hazm v Al-Qadisiyah FC W2 1.33 and Al-Ahli Jeddah v Al-Ettifaq W1 1.33: standout exception not granted, no team news could be verified (rule 3); the same matches' O2.5 used instead. Al-Ahli BTTS&O2.5 1.91: model 10.2 points above the price (rule 5).",
+    "Barnsley v Milton Keynes Dons: O2.5 1.48 model 7 points below the price, BTTS 1.44 7 points below, BTTS&O2.5 1.67 9 points below (rule 4); W2 2.05 model 14 points above (rule 5). All markets checked.",
+    "Peterborough v Notts County: O2.5 1.85 model 5.2 points below (rule 4); BTTS&O2.5 2.20 11.5 points below; W1 2.20 not needed (standout range).",
+    "Adelaide United v Brisbane Roar: only 6 and 5 league games (rule 2).",
+    "Chippa United v Amazulu W2 2.00: model 14 points below (rule 4).",
+    "Stellenbosch v Milford FC W1 2.10 and El Gouna v Abu Qair Semad BTTS 2.10: outside 1.40–2.00 without the 3-point model margin a standout needs.",
+    "Olympic El Qanah v Al Ittihad BTTS 2.20: model 7.5 points above, but standout not granted, no team news verified.",
+    "68 shortlisted matches with no xG for their league or one side (A-League aside): Saudi Division 1/2, Israel Liga Alef, Tunisia Ligue 2, Uganda, Lebanon, Portugal Liga Revelação, English non-league and U21, Scotland Championship/League One/Two, Romania Liga II, Algeria and others (rule 2).",
+    "Qualifying, not needed after 13.90: Colchester v Port Vale BTTS 1.80 (52%), Wadi Degla v Ceramica Cleopatra BTTS 1.83 (50%), Durban City v Marumo Gallants W1 1.95 (47%), Kruger United v Siwelele BTTS 2.00 (46%), Omonia Aradippou BTTS 2.00 / W2&O2.5 1.91 (same match as leg 3), Doncaster O2.5 1.67 and BTTS&O2.5 1.91 (same match as leg 5), Al-Ahli BTTS 1.67 and Al-Hazm BTTS 1.62 / BTTS&O2.5 1.83 (same matches as legs 1–2)."
+   ]
+  },
+  {
+   "id": "2026-12-14-hot",
+   "date": "2026-12-14",
+   "mode": "target",
+   "target": null,
+   "variant": "open",
+   "label": "Open",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "lost",
+   "totalOdds": 34.09,
+   "hitProb": 2.1,
+   "impliedProb": 2.9,
+   "confidence": 52,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "18:30",
+     "home": "Al-Ahli Jeddah",
+     "away": "Al-Ettifaq",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.44,
+     "est": 65.0,
+     "valueLeg": false,
+     "result": "won",
+     "score": "3-1",
+     "points": [
+      "Al-Ahli: 3.31 xG a game at home, every home game over 2.5 (7 of 7), 24 goals in 7; venue and overall runs agree (75%, 76%) before the pull to the league's 57%."
+     ],
+     "against": "Ettifaq's away games went over only 2 of 7 (10-5); Al-Ahli could win 2-0 and ease off; no team news found; possible rotation around Asian club games not checked.",
+     "stats": {
+      "homeXg": 3.31,
+      "homeXga": 1.38,
+      "awayXg": 1.11,
+      "awayXga": 1.49,
+      "leagueHome": 1.55,
+      "leagueAway": 1.41,
+      "model": 75.0,
+      "modelOverall": 76.0,
+      "expHome": 2.92,
+      "expAway": 1.03
+     },
+     "record": [
+      {
+       "team": "Al-Ahli Jeddah",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 7,
+       "goalsFor": 24,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Al-Ettifaq",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Al-Ahli Jeddah",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 13,
+       "of": 15,
+       "goalsFor": 37,
+       "goalsAgainst": 23
+      },
+      {
+       "team": "Al-Ettifaq",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 8,
+       "of": 15,
+       "goalsFor": 21,
+       "goalsAgainst": 22
+      }
+     ],
+     "news": [
+      {
+       "team": "Al-Ahli Jeddah",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Al-Ettifaq",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Ettifaq's away games went over only 2 of 7 (10-5)",
+      "Al-Ahli could win 2-0 and ease off",
+      "No team news found",
+      "Possible rotation around Asian club games not checked"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "15:50",
+     "home": "Al-Hazm",
+     "away": "Al-Qadisiyah FC",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.44,
+     "est": 65.0,
+     "valueLeg": false,
+     "result": "won",
+     "score": "1-2",
+     "points": [
+      "Qadisiyah create 2.83 xG a game away and Al-Hazm concede 2.09 a game overall; both runs 73–74% before the pull."
+     ],
+     "against": "Qadisiyah have conceded 2 goals in 7 away games and only 3 of those 7 went over; Al-Hazm's home games went over 2 of 7; a 2-0 or 3-0 is the obvious result; no team news found.",
+     "stats": {
+      "homeXg": 1.06,
+      "homeXga": 1.52,
+      "awayXg": 2.83,
+      "awayXga": 1.47,
+      "leagueHome": 1.55,
+      "leagueAway": 1.41,
+      "model": 73.0,
+      "modelOverall": 74.0,
+      "expHome": 0.92,
+      "expAway": 2.89
+     },
+     "record": [
+      {
+       "team": "Al-Hazm",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 9
+      },
+      {
+       "team": "Al-Qadisiyah FC",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 19,
+       "goalsAgainst": 2
+      },
+      {
+       "team": "Al-Hazm",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 8,
+       "of": 15,
+       "goalsFor": 21,
+       "goalsAgainst": 25
+      },
+      {
+       "team": "Al-Qadisiyah FC",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 15,
+       "goalsFor": 36,
+       "goalsAgainst": 14
+      }
+     ],
+     "news": [
+      {
+       "team": "Al-Hazm",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Al-Qadisiyah FC",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Qadisiyah have conceded 2 goals in 7 away games and only 3 of those 7 went over",
+      "Al-Hazm's home games went over 2 of 7",
+      "A 2-0 or 3-0 is the obvious result",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "18:00",
+     "home": "Omonia Aradippou",
+     "away": "Omonia Nicosia",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.62,
+     "est": 58.0,
+     "valueLeg": false,
+     "result": "lost",
+     "score": "0-0",
+     "points": [
+      "Nicosia average 2.06 xG away (17 goals in 6) and Aradippou concede 1.76 a game; both runs 63–64%."
+     ],
+     "against": "xG covers only 49 of the league's 97 games and 7 of Nicosia's 13, so the figure is thinner than it looks; a possible European fixture this week could mean rotation for Nicosia; no team news found.",
+     "stats": {
+      "homeXg": 1.7,
+      "homeXga": 1.7,
+      "awayXg": 2.06,
+      "awayXga": 0.98,
+      "leagueHome": 1.48,
+      "leagueAway": 1.33,
+      "model": 63.0,
+      "modelOverall": 64.0,
+      "expHome": 0.87,
+      "expAway": 2.38
+     },
+     "record": [
+      {
+       "team": "Omonia Aradippou",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 6,
+       "goalsFor": 5,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Omonia Nicosia",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 6,
+       "goalsFor": 17,
+       "goalsAgainst": 4
+      },
+      {
+       "team": "Omonia Aradippou",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 13,
+       "goalsFor": 9,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "Omonia Nicosia",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 13,
+       "goalsFor": 26,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "Omonia Aradippou",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Omonia Nicosia",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "XG covers only 49 of the league's 97 games and 7 of Nicosia's 13, so the figure is thinner than it looks",
+      "A possible European fixture this week could mean rotation for Nicosia",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:30",
+     "home": "Kaizer Chiefs",
+     "away": "TS Galaxy",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.55,
+     "est": 59.0,
+     "valueLeg": false,
+     "result": "lost",
+     "score": "2-2",
      "points": [
       "Chiefs concede 0.65 xG a game at home; Galaxy have won 1 of 11 and create 0.79 xG a game away; overall run 65%."
      ],
