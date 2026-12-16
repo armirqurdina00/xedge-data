@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:17:33+00:00",
+ "generatedAt": "2026-12-16T03:46:43+00:00",
  "slips": [
   {
    "id": "2026-12-16-acca",
@@ -446,329 +446,6 @@
    ]
   },
   {
-   "id": "2026-12-15-hot",
-   "date": "2026-12-15",
-   "mode": "target",
-   "target": null,
-   "variant": "hot",
-   "label": "Hot takes",
-   "bookmaker": "Bet365",
-   "timezone": "",
-   "status": "pending",
-   "totalOdds": 40.07,
-   "hitProb": 1.8,
-   "impliedProb": 2.5,
-   "confidence": 45,
-   "confidenceParts": [],
-   "whyTotal": "",
-   "pricesNote": "Prices: Bet365 from the API-Football feed, refreshed 2026-12-15 at about 15:15 CET. Betexplorer shows no Bet365 row for the Egyptian and South African matches and has no combo prices, so none of the four could be re-read. Leg 4 kicks off at 15:50 CET. Check every price before placing.",
-   "legs": [
-    {
-     "n": "1",
-     "kickoff": "19:00",
-     "home": "Olympic El Qanah",
-     "away": "Al Ittihad",
-     "competition": "",
-     "market": "BTTS",
-     "odds": 2.2,
-     "est": 42.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Olympic El Qanah concede 1.73 xG a game at home, and both teams scored in all 4 of their home games."
-     ],
-     "against": "only 4 and 5 venue games; a low-scoring league (BTTS 47%); Al Ittihad have conceded 3 in 5 away games.",
-     "stats": {
-      "homeXg": 1.06,
-      "homeXga": 1.73,
-      "awayXg": 1.0,
-      "awayXga": 1.22,
-      "leagueHome": 1.15,
-      "leagueAway": 1.12,
-      "model": 54.0,
-      "modelOverall": 51.0,
-      "expHome": 1.13,
-      "expAway": 1.62
-     },
-     "record": [
-      {
-       "team": "Olympic El Qanah",
-       "games": "home",
-       "market": "BTTS",
-       "hits": 4,
-       "of": 4,
-       "goalsFor": 4,
-       "goalsAgainst": 6
-      },
-      {
-       "team": "Al Ittihad",
-       "games": "away",
-       "market": "BTTS",
-       "hits": 2,
-       "of": 5,
-       "goalsFor": 6,
-       "goalsAgainst": 3
-      }
-     ],
-     "news": [
-      {
-       "team": "Olympic El Qanah",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Al Ittihad",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Only 4 and 5 venue games",
-      "A low-scoring league (BTTS 47%)",
-      "Al Ittihad have conceded 3 in 5 away games"
-     ]
-    },
-    {
-     "n": "2",
-     "kickoff": "18:30",
-     "home": "Durban City",
-     "away": "Marumo Gallants",
-     "competition": "",
-     "market": "BTTS&O2.5",
-     "odds": 3.1,
-     "est": 29.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Marumo Gallants concede 1.84 xG a game away (2-8 in 4 away games)."
-     ],
-     "against": "Marumo have scored 2 in 4 away games, and the leg needs them to score; only 4 and 5 venue games; the South African league goes over 2.5 only 36% of the time.",
-     "stats": {
-      "homeXg": 1.31,
-      "homeXga": 0.95,
-      "awayXg": 0.94,
-      "awayXga": 1.84,
-      "leagueHome": 1.3,
-      "leagueAway": 1.0,
-      "model": 38.0,
-      "modelOverall": 35.0,
-      "expHome": 1.88,
-      "expAway": 0.85
-     },
-     "record": [
-      {
-       "team": "Durban City",
-       "games": "home",
-       "market": "BTTS",
-       "hits": 3,
-       "of": 5,
-       "goalsFor": 5,
-       "goalsAgainst": 4
-      },
-      {
-       "team": "Durban City",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 2,
-       "of": 5,
-       "goalsFor": 5,
-       "goalsAgainst": 4
-      },
-      {
-       "team": "Marumo Gallants",
-       "games": "away",
-       "market": "BTTS",
-       "hits": 2,
-       "of": 4,
-       "goalsFor": 2,
-       "goalsAgainst": 8
-      },
-      {
-       "team": "Marumo Gallants",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 2,
-       "of": 4,
-       "goalsFor": 2,
-       "goalsAgainst": 8
-      }
-     ],
-     "news": [
-      {
-       "team": "Durban City",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Marumo Gallants",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Marumo have scored 2 in 4 away games, and the leg needs them to score",
-      "Only 4 and 5 venue games",
-      "The South African league goes over 2.5 only 36% of the time"
-     ]
-    },
-    {
-     "n": "3",
-     "kickoff": "18:30",
-     "home": "Kruger United",
-     "away": "Siwelele",
-     "competition": "",
-     "market": "W1",
-     "odds": 2.35,
-     "est": 39.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Siwelele create 0.67 xG a game away and have won none of 6 away (4-12); both runs agree (42% and 44%)."
-     ],
-     "against": "Kruger United have won 1 of 6 at home (5-16) and concede 2.0 xG a game there; a win leg the model backs on xG against poor results, like Sochaux on 2026-12-14.",
-     "stats": {
-      "homeXg": 1.05,
-      "homeXga": 2.0,
-      "awayXg": 0.67,
-      "awayXga": 1.82,
-      "leagueHome": 1.3,
-      "leagueAway": 1.0,
-      "model": 42.0,
-      "modelOverall": 44.0,
-      "expHome": 1.49,
-      "expAway": 1.28
-     },
-     "record": [
-      {
-       "team": "Kruger United",
-       "games": "home",
-       "market": "W1",
-       "hits": 1,
-       "of": 6,
-       "goalsFor": 5,
-       "goalsAgainst": 16
-      },
-      {
-       "team": "Siwelele",
-       "games": "away",
-       "market": "W2",
-       "hits": 0,
-       "of": 6,
-       "goalsFor": 4,
-       "goalsAgainst": 12
-      }
-     ],
-     "news": [
-      {
-       "team": "Kruger United",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Siwelele",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Kruger United have won 1 of 6 at home (5-16) and concede 2.0 xG a game there",
-      "A win leg the model backs on xG against poor results, like Sochaux on 2026-12-14"
-     ]
-    },
-    {
-     "n": "4",
-     "kickoff": "15:50",
-     "home": "Al-Hazm",
-     "away": "Al-Qadisiyah FC",
-     "competition": "",
-     "market": "W2&BTTS",
-     "odds": 2.5,
-     "est": 37.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Al-Qadisiyah create 2.83 xG a game away and have won 6 of 7 away; Al-Hazm concede 2.09 xG a game overall."
-     ],
-     "against": "Al-Qadisiyah have conceded 2 in 7 away games, and both teams scored in only 1 of those 7; the leg needs Al-Hazm to score; it shares a match with the daily slip's Al-Hazm v Al-Qadisiyah O2.5.",
-     "stats": {
-      "homeXg": 1.06,
-      "homeXga": 1.52,
-      "awayXg": 2.83,
-      "awayXga": 1.47,
-      "leagueHome": 1.55,
-      "leagueAway": 1.41,
-      "model": 40.0,
-      "modelOverall": 40.0,
-      "expHome": 0.92,
-      "expAway": 2.89
-     },
-     "record": [
-      {
-       "team": "Al-Qadisiyah FC",
-       "games": "away",
-       "market": "W2",
-       "hits": 6,
-       "of": 7,
-       "goalsFor": 19,
-       "goalsAgainst": 2
-      },
-      {
-       "team": "Al-Qadisiyah FC",
-       "games": "away",
-       "market": "BTTS",
-       "hits": 1,
-       "of": 7,
-       "goalsFor": 19,
-       "goalsAgainst": 2
-      },
-      {
-       "team": "Al-Hazm",
-       "games": "home",
-       "market": "BTTS",
-       "hits": 4,
-       "of": 7,
-       "goalsFor": 7,
-       "goalsAgainst": 9
-      }
-     ],
-     "news": [
-      {
-       "team": "Al-Hazm",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Al-Qadisiyah FC",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Al-Qadisiyah have conceded 2 in 7 away games, and both teams scored in only 1 of those 7",
-      "The leg needs Al-Hazm to score",
-      "It shares a match with the daily slip's Al-Hazm v Al-Qadisiyah O2.5"
-     ]
-    }
-   ],
-   "rejected": [
-    "Colchester v Port Vale O2.5: 2.00 in the morning, 1.95 on betexplorer; at 1.95 the model is 2.1 points above the price (rule: 3+).",
-    "Olympic El Qanah v Al Ittihad O2.5 2.50 (+5.5), Durban City v Marumo Gallants BTTS 2.25 (+5.2) and O2.5 2.50 (+4.2): same matches as legs 1 and 2, smaller gaps.",
-    "No other leg priced 1.95–4.00 had the model 3–10 points above the price with both runs agreeing."
-   ]
-  },
-  {
    "id": "2026-12-15-acca",
    "date": "2026-12-15",
    "mode": "open",
@@ -777,7 +454,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 13.9,
    "hitProb": 4.7,
    "impliedProb": 7.2,
@@ -796,8 +473,8 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "Al-Ahli: 3.31 xG a game at home, every home game over 2.5 (7 of 7), 24 goals in 7; venue and overall runs agree (75%, 76%) before the pull to the league's 57%."
      ],
@@ -883,8 +560,8 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-6",
      "points": [
       "Qadisiyah create 2.83 xG a game away and Al-Hazm concede 2.09 a game overall; both runs 73–74% before the pull."
      ],
@@ -970,8 +647,8 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-2",
      "points": [
       "Nicosia average 2.06 xG away (17 goals in 6) and Aradippou concede 1.76 a game; both runs 63–64%."
      ],
@@ -1056,8 +733,8 @@
      "odds": 1.55,
      "est": 59.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-1",
      "points": [
       "Chiefs concede 0.65 xG a game at home; Galaxy have won 1 of 11 and create 0.79 xG a game away; overall run 65%."
      ],
@@ -1133,8 +810,8 @@
      "odds": 1.57,
      "est": 59.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-0",
      "points": [
       "Both teams scored in 7 of Oxford's 8 away games and 11 of Doncaster's 17; both runs 60–63%."
      ],
@@ -1230,8 +907,8 @@
      "odds": 1.7,
      "est": 55.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-4",
      "points": [
       "Peterborough concede 1.48 xG a game overall and have conceded 28 in 18; the pulled model is 4 points under the price, inside the 5-point limit."
      ],
@@ -1338,8 +1015,8 @@
    ]
   },
   {
-   "id": "2026-12-14-hot",
-   "date": "2026-12-14",
+   "id": "2026-12-15-hot",
+   "date": "2026-12-15",
    "mode": "target",
    "target": null,
    "variant": "hot",
@@ -1347,336 +1024,316 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
-   "totalOdds": 34.09,
-   "hitProb": 2.1,
-   "impliedProb": 2.9,
-   "confidence": 52,
+   "totalOdds": 40.07,
+   "hitProb": 1.8,
+   "impliedProb": 2.5,
+   "confidence": 45,
    "confidenceParts": [],
    "whyTotal": "",
-   "pricesNote": "Prices: Bet365. Sochaux W1 3.70 re-read on betexplorer at 10:15 CET, unchanged. The two combos are from the API feed (06:00 UTC); betexplorer has no combo prices. Their single parts were re-read: Piast BTTS 1.67 unchanged but O2.5 shortened 1.85 → 1.70, so leg 1's combo is likely nearer 2.00 now; Eldense BTTS 1.73 and W1 2.60 unchanged. Kifisia W1 1.96 on betexplorer at 10:15 CET, 1.95 at Bet365 as the user saw it; quoted at 1.95. Check every price before placing.",
+   "pricesNote": "Prices: Bet365 from the API-Football feed, refreshed 2026-12-15 at about 15:15 CET. Betexplorer shows no Bet365 row for the Egyptian and South African matches and has no combo prices, so none of the four could be re-read. Leg 4 kicks off at 15:50 CET. Check every price before placing.",
    "legs": [
     {
      "n": "1",
      "kickoff": "19:00",
-     "home": "Piast Gliwice",
-     "away": "Zaglebie Lubin",
+     "home": "Olympic El Qanah",
+     "away": "Al Ittihad",
      "competition": "",
-     "market": "BTTS&O2.5",
-     "odds": 2.1,
-     "est": 44.0,
+     "market": "BTTS",
+     "odds": 2.2,
+     "est": 42.0,
      "valueLeg": false,
-     "result": "won",
-     "score": "3-1",
+     "result": "lost",
+     "score": "0-2",
      "points": [
-      "Ekstraklasa games have both teams scoring 64% of the time; Zaglebie concede 1.97 xG a game away and both teams scored in 6 of their 8 away games."
+      "Olympic El Qanah concede 1.73 xG a game at home, and both teams scored in all 4 of their home games."
      ],
-     "against": "the over 2.5 price shortened from 1.85 to 1.70 this morning, so the combo is probably nearer 2.00 and the gap smaller; Zaglebie create only 1.21 xG a game away; this match was a rejected candidate for the daily slip, not in it.",
+     "against": "only 4 and 5 venue games; a low-scoring league (BTTS 47%); Al Ittihad have conceded 3 in 5 away games.",
      "stats": {
-      "homeXg": 1.61,
-      "homeXga": 1.78,
-      "awayXg": 1.21,
-      "awayXga": 1.97,
-      "leagueHome": 1.61,
-      "leagueAway": 1.34,
-      "model": 55.0,
-      "modelOverall": 47.0,
-      "expHome": 1.88,
-      "expAway": 1.43
+      "homeXg": 1.06,
+      "homeXga": 1.73,
+      "awayXg": 1.0,
+      "awayXga": 1.22,
+      "leagueHome": 1.15,
+      "leagueAway": 1.12,
+      "model": 54.0,
+      "modelOverall": 51.0,
+      "expHome": 1.13,
+      "expAway": 1.62
      },
      "record": [
       {
-       "team": "Piast Gliwice",
+       "team": "Olympic El Qanah",
        "games": "home",
        "market": "BTTS",
-       "hits": 6,
-       "of": 9,
-       "goalsFor": 19,
-       "goalsAgainst": 13
+       "hits": 4,
+       "of": 4,
+       "goalsFor": 4,
+       "goalsAgainst": 6
       },
       {
-       "team": "Piast Gliwice",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 6,
-       "of": 9,
-       "goalsFor": 19,
-       "goalsAgainst": 13
-      },
-      {
-       "team": "Zaglebie Lubin",
+       "team": "Al Ittihad",
        "games": "away",
        "market": "BTTS",
-       "hits": 6,
-       "of": 8,
-       "goalsFor": 10,
-       "goalsAgainst": 15
-      },
-      {
-       "team": "Zaglebie Lubin",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 10,
-       "goalsAgainst": 15
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 6,
+       "goalsAgainst": 3
       }
      ],
      "news": [
       {
-       "team": "Piast Gliwice",
+       "team": "Olympic El Qanah",
        "player": "",
        "role": "",
        "status": "nothing verified"
       },
       {
-       "team": "Zaglebie Lubin",
+       "team": "Al Ittihad",
        "player": "",
        "role": "",
        "status": "nothing verified"
       }
      ],
      "risks": [
-      "The over 2.5 price shortened from 1.85 to 1.70 this morning, so the combo is probably nearer 2.00 and the gap smaller",
-      "Zaglebie create only 1.21 xG a game away",
-      "This match was a rejected candidate for the daily slip, not in it"
+      "Only 4 and 5 venue games",
+      "A low-scoring league (BTTS 47%)",
+      "Al Ittihad have conceded 3 in 5 away games"
      ]
     },
     {
      "n": "2",
-     "kickoff": "20:30",
-     "home": "Eldense",
-     "away": "FC Andorra",
+     "kickoff": "18:30",
+     "home": "Durban City",
+     "away": "Marumo Gallants",
      "competition": "",
      "market": "BTTS&O2.5",
-     "odds": 2.25,
-     "est": 42.0,
+     "odds": 3.1,
+     "est": 29.0,
      "valueLeg": false,
-     "result": "won",
-     "score": "1-2",
+     "result": "lost",
+     "score": "0-2",
      "points": [
-      "Eldense have 2.09 xG a game over their last six; Andorra concede 1.73 a game over their last six."
+      "Marumo Gallants concede 1.84 xG a game away (2-8 in 4 away games)."
      ],
-     "against": "Segunda, where the xG sources disagree most; Andorra's away xG over the last six is only 0.99; the venue run (54%) and the overall run (44%) are 10 points apart.",
+     "against": "Marumo have scored 2 in 4 away games, and the leg needs them to score; only 4 and 5 venue games; the South African league goes over 2.5 only 36% of the time.",
      "stats": {
-      "homeXg": 1.73,
-      "homeXga": 1.42,
-      "awayXg": 1.35,
-      "awayXga": 1.72,
-      "leagueHome": 1.55,
-      "leagueAway": 1.13,
-      "model": 54.0,
-      "modelOverall": 44.0,
-      "expHome": 1.83,
-      "expAway": 1.42
+      "homeXg": 1.31,
+      "homeXga": 0.95,
+      "awayXg": 0.94,
+      "awayXga": 1.84,
+      "leagueHome": 1.3,
+      "leagueAway": 1.0,
+      "model": 38.0,
+      "modelOverall": 35.0,
+      "expHome": 1.88,
+      "expAway": 0.85
      },
      "record": [
       {
-       "team": "Eldense",
+       "team": "Durban City",
        "games": "home",
        "market": "BTTS",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 14,
-       "goalsAgainst": 10
+       "hits": 3,
+       "of": 5,
+       "goalsFor": 5,
+       "goalsAgainst": 4
       },
       {
-       "team": "Eldense",
+       "team": "Durban City",
        "games": "home",
        "market": "O2.5",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 14,
-       "goalsAgainst": 10
+       "hits": 2,
+       "of": 5,
+       "goalsFor": 5,
+       "goalsAgainst": 4
       },
       {
-       "team": "FC Andorra",
+       "team": "Marumo Gallants",
        "games": "away",
        "market": "BTTS",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 9,
-       "goalsAgainst": 17
+       "hits": 2,
+       "of": 4,
+       "goalsFor": 2,
+       "goalsAgainst": 8
       },
       {
-       "team": "FC Andorra",
+       "team": "Marumo Gallants",
        "games": "away",
        "market": "O2.5",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 9,
-       "goalsAgainst": 17
+       "hits": 2,
+       "of": 4,
+       "goalsFor": 2,
+       "goalsAgainst": 8
       }
      ],
      "news": [
       {
-       "team": "Eldense",
+       "team": "Durban City",
        "player": "",
        "role": "",
        "status": "nothing verified"
       },
       {
-       "team": "FC Andorra",
+       "team": "Marumo Gallants",
        "player": "",
        "role": "",
        "status": "nothing verified"
       }
      ],
      "risks": [
-      "Segunda, where the xG sources disagree most",
-      "Andorra's away xG over the last six is only 0.99",
-      "The venue run (54%) and the overall run (44%) are 10 points apart"
+      "Marumo have scored 2 in 4 away games, and the leg needs them to score",
+      "Only 4 and 5 venue games",
+      "The South African league goes over 2.5 only 36% of the time"
      ]
     },
     {
      "n": "3",
-     "kickoff": "20:45",
-     "home": "Sochaux",
-     "away": "Montpellier",
+     "kickoff": "18:30",
+     "home": "Kruger United",
+     "away": "Siwelele",
      "competition": "",
      "market": "W1",
-     "odds": 3.7,
-     "est": 24.0,
+     "odds": 2.35,
+     "est": 39.0,
      "valueLeg": false,
      "result": "lost",
-     "score": "0-0",
+     "score": "1-1",
      "points": [
-      "Both runs agree (31% and 30%); Montpellier's away xGA is 1.48 a game."
+      "Siwelele create 0.67 xG a game away and have won none of 6 away (4-12); both runs agree (42% and 44%)."
      ],
-     "against": "Sochaux have won 2 of 14 (2 of 6 at home) and are outscored at home 6-10; Montpellier have won 4 of 7 away and conceded 5; the model's case rests on xG alone, against the results.",
+     "against": "Kruger United have won 1 of 6 at home (5-16) and concede 2.0 xG a game there; a win leg the model backs on xG against poor results, like Sochaux on 2026-12-14.",
      "stats": {
-      "homeXg": 1.18,
-      "homeXga": 1.77,
-      "awayXg": 1.07,
-      "awayXga": 1.48,
-      "leagueHome": 1.41,
-      "leagueAway": 1.34,
-      "model": 31.0,
-      "modelOverall": 30.0,
-      "expHome": 1.25,
-      "expAway": 1.54
+      "homeXg": 1.05,
+      "homeXga": 2.0,
+      "awayXg": 0.67,
+      "awayXga": 1.82,
+      "leagueHome": 1.3,
+      "leagueAway": 1.0,
+      "model": 42.0,
+      "modelOverall": 44.0,
+      "expHome": 1.49,
+      "expAway": 1.28
      },
      "record": [
       {
-       "team": "Sochaux",
-       "games": "home",
-       "market": "W1",
-       "hits": 2,
-       "of": 6,
-       "goalsFor": 6,
-       "goalsAgainst": 10
-      },
-      {
-       "team": "Sochaux",
-       "games": "all",
-       "market": "W1",
-       "hits": 2,
-       "of": 14,
-       "goalsFor": 10,
-       "goalsAgainst": 18
-      }
-     ],
-     "news": [
-      {
-       "team": "Sochaux",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Montpellier",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Sochaux have won 2 of 14 (2 of 6 at home) and are outscored at home 6-10",
-      "Montpellier have won 4 of 7 away and conceded 5",
-      "The model's case rests on xG alone, against the results"
-     ]
-    },
-    {
-     "n": "4",
-     "kickoff": "18:00",
-     "home": "Kifisia",
-     "away": "OFI",
-     "competition": "",
-     "market": "W1",
-     "odds": 1.95,
-     "est": 48.0,
-     "valueLeg": false,
-     "result": "lost",
-     "score": "2-2",
-     "points": [
-      "Kifisia allow 0.62 xG a game at home; OFI create 1.03 and allow 1.55 away, and have won 2 of 6 away.",
-      "It qualified at the overnight 2.00. At 1.95 the gap is 2.9 points (rule: 3+) and the overall run, 49.2%, is under the price + 2 (49.5%)."
-     ],
-     "against": "Kifisia have won 1 of 6 at home (8-8); a low-scoring match, so the draw is about 30%; the price has caught up with the model.",
-     "stats": {
-      "homeXg": 1.24,
-      "homeXga": 0.62,
-      "awayXg": 1.03,
-      "awayXga": 1.55,
-      "leagueHome": 1.72,
-      "leagueAway": 1.04,
-      "model": 51.0,
-      "modelOverall": 49.0,
-      "expHome": 1.23,
-      "expAway": 0.61
-     },
-     "record": [
-      {
-       "team": "Kifisia",
+       "team": "Kruger United",
        "games": "home",
        "market": "W1",
        "hits": 1,
        "of": 6,
-       "goalsFor": 8,
-       "goalsAgainst": 8
+       "goalsFor": 5,
+       "goalsAgainst": 16
       },
       {
-       "team": "Kifisia",
-       "games": "all",
-       "market": "W1",
-       "hits": 5,
-       "of": 13,
-       "goalsFor": 21,
-       "goalsAgainst": 22
-      },
-      {
-       "team": "OFI",
+       "team": "Siwelele",
        "games": "away",
        "market": "W2",
-       "hits": 2,
+       "hits": 0,
        "of": 6,
-       "goalsFor": 6,
-       "goalsAgainst": 11
+       "goalsFor": 4,
+       "goalsAgainst": 12
       }
      ],
      "news": [
       {
-       "team": "Kifisia",
+       "team": "Kruger United",
        "player": "",
        "role": "",
        "status": "nothing verified"
       },
       {
-       "team": "OFI",
+       "team": "Siwelele",
        "player": "",
        "role": "",
        "status": "nothing verified"
       }
      ],
      "risks": [
-      "Kifisia have won 1 of 6 at home (8-8)",
-      "A low-scoring match, so the draw is about 30%",
-      "The price has caught up with the model"
+      "Kruger United have won 1 of 6 at home (5-16) and concede 2.0 xG a game there",
+      "A win leg the model backs on xG against poor results, like Sochaux on 2026-12-14"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "15:50",
+     "home": "Al-Hazm",
+     "away": "Al-Qadisiyah FC",
+     "competition": "",
+     "market": "W2&BTTS",
+     "odds": 2.5,
+     "est": 37.0,
+     "valueLeg": false,
+     "result": "won",
+     "score": "1-6",
+     "points": [
+      "Al-Qadisiyah create 2.83 xG a game away and have won 6 of 7 away; Al-Hazm concede 2.09 xG a game overall."
+     ],
+     "against": "Al-Qadisiyah have conceded 2 in 7 away games, and both teams scored in only 1 of those 7; the leg needs Al-Hazm to score; it shares a match with the daily slip's Al-Hazm v Al-Qadisiyah O2.5.",
+     "stats": {
+      "homeXg": 1.06,
+      "homeXga": 1.52,
+      "awayXg": 2.83,
+      "awayXga": 1.47,
+      "leagueHome": 1.55,
+      "leagueAway": 1.41,
+      "model": 40.0,
+      "modelOverall": 40.0,
+      "expHome": 0.92,
+      "expAway": 2.89
+     },
+     "record": [
+      {
+       "team": "Al-Qadisiyah FC",
+       "games": "away",
+       "market": "W2",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": 19,
+       "goalsAgainst": 2
+      },
+      {
+       "team": "Al-Qadisiyah FC",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 19,
+       "goalsAgainst": 2
+      },
+      {
+       "team": "Al-Hazm",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 7,
+       "goalsAgainst": 9
+      }
+     ],
+     "news": [
+      {
+       "team": "Al-Hazm",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Al-Qadisiyah FC",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Al-Qadisiyah have conceded 2 in 7 away games, and both teams scored in only 1 of those 7",
+      "The leg needs Al-Hazm to score",
+      "It shares a match with the daily slip's Al-Hazm v Al-Qadisiyah O2.5"
      ]
     }
    ],
    "rejected": [
-    "Emmen v Helmond Sport W1&BTTS 3.00: the win price moved 1.85 → 1.76, so the combo is very likely shorter and the gap under 3 points; Emmen O2.5 is also in the daily slip.",
-    "Eldense v FC Andorra O2.5 1.95 (+4.8): same match as leg 2, smaller gap.",
+    "Colchester v Port Vale O2.5: 2.00 in the morning, 1.95 on betexplorer; at 1.95 the model is 2.1 points above the price (rule: 3+).",
+    "Olympic El Qanah v Al Ittihad O2.5 2.50 (+5.5), Durban City v Marumo Gallants BTTS 2.25 (+5.2) and O2.5 2.50 (+4.2): same matches as legs 1 and 2, smaller gaps.",
     "No other leg priced 1.95–4.00 had the model 3–10 points above the price with both runs agreeing."
    ]
   },
@@ -2173,6 +1830,349 @@
     "About 55 shortlisted matches (Indonesia, Saudi lower divisions, Kenya, Tunisia, Armenia, Serie C/D, Liga Leumit, Premier League 2 and others): no xG in the API (rule 2).",
     "Cup matches (Bulgaria Cup, Qatar Cup, DBU Pokalen) excluded as not league games.",
     "Qualifying legs not needed because the slip had reached 10.00: Piast Gliwice v Zaglebie Lubin BTTS 1.67, Beitar v Hapoel Tel Aviv O2.5 1.70, Kifisia v OFI W1 2.00, Leverkusen W v Köln W O2.5 1.73, Eldense v Andorra BTTS 1.73 (Segunda, less certain xG), Vanspor v Esenler BTTS 1.73, Oţelul v Petrolul BTTS 1.73, Sochaux v Montpellier BTTS 1.80, Guadalajara v Cruz Azul BTTS 1.80, Lokomotiva v Dinamo BTTS 1.83, Juventus v Monza BTTS 1.95, Masr v Petrojet BTTS 1.91, Emmen W1 1.85, Espanyol v Celta BTTS 1.80, Zlín v Plzeň O2.5 1.70."
+   ]
+  },
+  {
+   "id": "2026-12-14-hot",
+   "date": "2026-12-14",
+   "mode": "target",
+   "target": null,
+   "variant": "hot",
+   "label": "Hot takes",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "lost",
+   "totalOdds": 34.09,
+   "hitProb": 2.1,
+   "impliedProb": 2.9,
+   "confidence": 52,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "Prices: Bet365. Sochaux W1 3.70 re-read on betexplorer at 10:15 CET, unchanged. The two combos are from the API feed (06:00 UTC); betexplorer has no combo prices. Their single parts were re-read: Piast BTTS 1.67 unchanged but O2.5 shortened 1.85 → 1.70, so leg 1's combo is likely nearer 2.00 now; Eldense BTTS 1.73 and W1 2.60 unchanged. Kifisia W1 1.96 on betexplorer at 10:15 CET, 1.95 at Bet365 as the user saw it; quoted at 1.95. Check every price before placing.",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "19:00",
+     "home": "Piast Gliwice",
+     "away": "Zaglebie Lubin",
+     "competition": "",
+     "market": "BTTS&O2.5",
+     "odds": 2.1,
+     "est": 44.0,
+     "valueLeg": false,
+     "result": "won",
+     "score": "3-1",
+     "points": [
+      "Ekstraklasa games have both teams scoring 64% of the time; Zaglebie concede 1.97 xG a game away and both teams scored in 6 of their 8 away games."
+     ],
+     "against": "the over 2.5 price shortened from 1.85 to 1.70 this morning, so the combo is probably nearer 2.00 and the gap smaller; Zaglebie create only 1.21 xG a game away; this match was a rejected candidate for the daily slip, not in it.",
+     "stats": {
+      "homeXg": 1.61,
+      "homeXga": 1.78,
+      "awayXg": 1.21,
+      "awayXga": 1.97,
+      "leagueHome": 1.61,
+      "leagueAway": 1.34,
+      "model": 55.0,
+      "modelOverall": 47.0,
+      "expHome": 1.88,
+      "expAway": 1.43
+     },
+     "record": [
+      {
+       "team": "Piast Gliwice",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 19,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Piast Gliwice",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 19,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Zaglebie Lubin",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 10,
+       "goalsAgainst": 15
+      },
+      {
+       "team": "Zaglebie Lubin",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 10,
+       "goalsAgainst": 15
+      }
+     ],
+     "news": [
+      {
+       "team": "Piast Gliwice",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Zaglebie Lubin",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The over 2.5 price shortened from 1.85 to 1.70 this morning, so the combo is probably nearer 2.00 and the gap smaller",
+      "Zaglebie create only 1.21 xG a game away",
+      "This match was a rejected candidate for the daily slip, not in it"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "20:30",
+     "home": "Eldense",
+     "away": "FC Andorra",
+     "competition": "",
+     "market": "BTTS&O2.5",
+     "odds": 2.25,
+     "est": 42.0,
+     "valueLeg": false,
+     "result": "won",
+     "score": "1-2",
+     "points": [
+      "Eldense have 2.09 xG a game over their last six; Andorra concede 1.73 a game over their last six."
+     ],
+     "against": "Segunda, where the xG sources disagree most; Andorra's away xG over the last six is only 0.99; the venue run (54%) and the overall run (44%) are 10 points apart.",
+     "stats": {
+      "homeXg": 1.73,
+      "homeXga": 1.42,
+      "awayXg": 1.35,
+      "awayXga": 1.72,
+      "leagueHome": 1.55,
+      "leagueAway": 1.13,
+      "model": 54.0,
+      "modelOverall": 44.0,
+      "expHome": 1.83,
+      "expAway": 1.42
+     },
+     "record": [
+      {
+       "team": "Eldense",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 14,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Eldense",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 14,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "FC Andorra",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 9,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "FC Andorra",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 9,
+       "goalsAgainst": 17
+      }
+     ],
+     "news": [
+      {
+       "team": "Eldense",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "FC Andorra",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Segunda, where the xG sources disagree most",
+      "Andorra's away xG over the last six is only 0.99",
+      "The venue run (54%) and the overall run (44%) are 10 points apart"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:45",
+     "home": "Sochaux",
+     "away": "Montpellier",
+     "competition": "",
+     "market": "W1",
+     "odds": 3.7,
+     "est": 24.0,
+     "valueLeg": false,
+     "result": "lost",
+     "score": "0-0",
+     "points": [
+      "Both runs agree (31% and 30%); Montpellier's away xGA is 1.48 a game."
+     ],
+     "against": "Sochaux have won 2 of 14 (2 of 6 at home) and are outscored at home 6-10; Montpellier have won 4 of 7 away and conceded 5; the model's case rests on xG alone, against the results.",
+     "stats": {
+      "homeXg": 1.18,
+      "homeXga": 1.77,
+      "awayXg": 1.07,
+      "awayXga": 1.48,
+      "leagueHome": 1.41,
+      "leagueAway": 1.34,
+      "model": 31.0,
+      "modelOverall": 30.0,
+      "expHome": 1.25,
+      "expAway": 1.54
+     },
+     "record": [
+      {
+       "team": "Sochaux",
+       "games": "home",
+       "market": "W1",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 6,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Sochaux",
+       "games": "all",
+       "market": "W1",
+       "hits": 2,
+       "of": 14,
+       "goalsFor": 10,
+       "goalsAgainst": 18
+      }
+     ],
+     "news": [
+      {
+       "team": "Sochaux",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Montpellier",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Sochaux have won 2 of 14 (2 of 6 at home) and are outscored at home 6-10",
+      "Montpellier have won 4 of 7 away and conceded 5",
+      "The model's case rests on xG alone, against the results"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:00",
+     "home": "Kifisia",
+     "away": "OFI",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.95,
+     "est": 48.0,
+     "valueLeg": false,
+     "result": "lost",
+     "score": "2-2",
+     "points": [
+      "Kifisia allow 0.62 xG a game at home; OFI create 1.03 and allow 1.55 away, and have won 2 of 6 away.",
+      "It qualified at the overnight 2.00. At 1.95 the gap is 2.9 points (rule: 3+) and the overall run, 49.2%, is under the price + 2 (49.5%)."
+     ],
+     "against": "Kifisia have won 1 of 6 at home (8-8); a low-scoring match, so the draw is about 30%; the price has caught up with the model.",
+     "stats": {
+      "homeXg": 1.24,
+      "homeXga": 0.62,
+      "awayXg": 1.03,
+      "awayXga": 1.55,
+      "leagueHome": 1.72,
+      "leagueAway": 1.04,
+      "model": 51.0,
+      "modelOverall": 49.0,
+      "expHome": 1.23,
+      "expAway": 0.61
+     },
+     "record": [
+      {
+       "team": "Kifisia",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 6,
+       "goalsFor": 8,
+       "goalsAgainst": 8
+      },
+      {
+       "team": "Kifisia",
+       "games": "all",
+       "market": "W1",
+       "hits": 5,
+       "of": 13,
+       "goalsFor": 21,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "OFI",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 6,
+       "goalsFor": 6,
+       "goalsAgainst": 11
+      }
+     ],
+     "news": [
+      {
+       "team": "Kifisia",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "OFI",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Kifisia have won 1 of 6 at home (8-8)",
+      "A low-scoring match, so the draw is about 30%",
+      "The price has caught up with the model"
+     ]
+    }
+   ],
+   "rejected": [
+    "Emmen v Helmond Sport W1&BTTS 3.00: the win price moved 1.85 → 1.76, so the combo is very likely shorter and the gap under 3 points; Emmen O2.5 is also in the daily slip.",
+    "Eldense v FC Andorra O2.5 1.95 (+4.8): same match as leg 2, smaller gap.",
+    "No other leg priced 1.95–4.00 had the model 3–10 points above the price with both runs agreeing."
    ]
   },
   {
@@ -9884,41 +9884,41 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-14",
+  "to": "2026-12-15",
   "all": {
    "name": "All legs",
-   "count": 44,
-   "landed": 68.2,
-   "estimated": 63.0,
+   "count": 50,
+   "landed": 68.0,
+   "estimated": 62.6,
    "implied": 64.4,
    "returnPct": 3.5
   },
   "markets": [
    {
     "name": "Over 2.5 goals",
-    "count": 26,
-    "landed": 73.1,
-    "estimated": 65.3,
-    "implied": 67.8,
-    "returnPct": 7.0,
+    "count": 29,
+    "landed": 75.9,
+    "estimated": 65.0,
+    "implied": 67.7,
+    "returnPct": 11.5,
     "code": "O2.5"
    },
    {
     "name": "Home win",
-    "count": 9,
-    "landed": 44.4,
-    "estimated": 60.0,
-    "implied": 57.5,
-    "returnPct": -27.9,
+    "count": 10,
+    "landed": 40.0,
+    "estimated": 59.9,
+    "implied": 58.2,
+    "returnPct": -35.1,
     "code": "W1"
    },
    {
     "name": "Both teams score",
-    "count": 6,
-    "landed": 83.3,
-    "estimated": 60.8,
-    "implied": 63.8,
-    "returnPct": 29.5,
+    "count": 8,
+    "landed": 75.0,
+    "estimated": 59.9,
+    "implied": 63.2,
+    "returnPct": 18.4,
     "code": "BTTS"
    },
    {
@@ -9942,19 +9942,19 @@
    },
    {
     "name": "50–60%",
-    "count": 12,
-    "landed": 58.3,
-    "estimated": 55.9,
-    "implied": 54.4,
-    "returnPct": 6.8
+    "count": 16,
+    "landed": 56.2,
+    "estimated": 56.4,
+    "implied": 56.4,
+    "returnPct": 0.9
    },
    {
     "name": "60–70%",
-    "count": 25,
-    "landed": 72.0,
-    "estimated": 66.1,
+    "count": 27,
+    "landed": 74.1,
+    "estimated": 66.0,
     "implied": 69.0,
-    "returnPct": 3.6
+    "returnPct": 6.6
    },
    {
     "name": "70–100%",
@@ -9966,9 +9966,9 @@
    }
   ],
   "slips": {
-   "count": 11,
+   "count": 12,
    "landed": 1,
-   "expected": 2.0
+   "expected": 2.1
   }
  }
 }
