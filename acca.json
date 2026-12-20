@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:51:05+00:00",
+ "generatedAt": "2026-12-20T21:59:07+00:00",
  "slips": [
   {
    "id": "2026-12-21-acca",
@@ -14,6 +14,7 @@
    "totalOdds": 10.85,
    "hitProb": 6.4,
    "impliedProb": 9.2,
+   "landing": 6.0,
    "confidence": 41,
    "confidenceParts": [],
    "whyTotal": "",
@@ -406,6 +407,7 @@
    "totalOdds": 10.23,
    "hitProb": 7.7,
    "impliedProb": 9.8,
+   "landing": null,
    "confidence": 49,
    "confidenceParts": [],
    "whyTotal": "",
@@ -759,6 +761,7 @@
    "totalOdds": 45.58,
    "hitProb": 1.58,
    "impliedProb": 2.2,
+   "landing": null,
    "confidence": 56,
    "confidenceParts": [],
    "whyTotal": "",
@@ -1090,6 +1093,7 @@
    "totalOdds": 16.05,
    "hitProb": 3.9,
    "impliedProb": 6.2,
+   "landing": null,
    "confidence": 49,
    "confidenceParts": [],
    "whyTotal": "",
@@ -1738,6 +1742,7 @@
    "totalOdds": 98.28,
    "hitProb": 0.79,
    "impliedProb": 1.0,
+   "landing": null,
    "confidence": 49,
    "confidenceParts": [],
    "whyTotal": "",
@@ -2083,6 +2088,7 @@
    "totalOdds": 15.75,
    "hitProb": 4.0,
    "impliedProb": 6.3,
+   "landing": null,
    "confidence": 52,
    "confidenceParts": [],
    "whyTotal": "",
@@ -2527,6 +2533,7 @@
    "totalOdds": 13.9,
    "hitProb": 4.7,
    "impliedProb": 7.2,
+   "landing": null,
    "confidence": 54,
    "confidenceParts": [],
    "whyTotal": "",
@@ -3096,6 +3103,7 @@
    "totalOdds": 40.07,
    "hitProb": 1.8,
    "impliedProb": 2.5,
+   "landing": null,
    "confidence": 45,
    "confidenceParts": [],
    "whyTotal": "",
@@ -3419,6 +3427,7 @@
    "totalOdds": 11.19,
    "hitProb": 6.0,
    "impliedProb": 8.9,
+   "landing": null,
    "confidence": 61,
    "confidenceParts": [],
    "whyTotal": "",
@@ -3914,6 +3923,7 @@
    "totalOdds": 34.09,
    "hitProb": 2.1,
    "impliedProb": 2.9,
+   "landing": null,
    "confidence": 52,
    "confidenceParts": [],
    "whyTotal": "",
@@ -4257,6 +4267,7 @@
    "totalOdds": 11.15,
    "hitProb": 5.7,
    "impliedProb": 9.0,
+   "landing": null,
    "confidence": 61,
    "confidenceParts": [],
    "whyTotal": "",
@@ -4799,6 +4810,7 @@
    "totalOdds": 76.9,
    "hitProb": 0.9,
    "impliedProb": 1.3,
+   "landing": null,
    "confidence": 48,
    "confidenceParts": [],
    "whyTotal": "",
@@ -5239,6 +5251,7 @@
    "totalOdds": 10.84,
    "hitProb": 6.2,
    "impliedProb": 9.2,
+   "landing": null,
    "confidence": 61,
    "confidenceParts": [],
    "whyTotal": "",
@@ -5823,6 +5836,7 @@
    "totalOdds": 6.48,
    "hitProb": 10.6,
    "impliedProb": 15.4,
+   "landing": null,
    "confidence": 61,
    "confidenceParts": [
     {
@@ -6397,6 +6411,7 @@
    "totalOdds": 3.69,
    "hitProb": 29.8,
    "impliedProb": 27.1,
+   "landing": null,
    "confidence": 57,
    "confidenceParts": [
     {
@@ -6725,6 +6740,7 @@
    "totalOdds": 10.35,
    "hitProb": 11.5,
    "impliedProb": 9.7,
+   "landing": null,
    "confidence": 48,
    "confidenceParts": [
     {
@@ -7230,6 +7246,7 @@
    "totalOdds": 22.13,
    "hitProb": 5.7,
    "impliedProb": 4.5,
+   "landing": null,
    "confidence": 48,
    "confidenceParts": [
     {
@@ -7735,6 +7752,7 @@
    "totalOdds": 3.26,
    "hitProb": 36.8,
    "impliedProb": 30.7,
+   "landing": null,
    "confidence": 59,
    "confidenceParts": [
     {
@@ -8022,6 +8040,7 @@
    "totalOdds": 9.42,
    "hitProb": 13.7,
    "impliedProb": 10.6,
+   "landing": null,
    "confidence": 59,
    "confidenceParts": [
     {
@@ -8414,6 +8433,7 @@
    "totalOdds": 18.84,
    "hitProb": 7.2,
    "impliedProb": 5.3,
+   "landing": null,
    "confidence": 59,
    "confidenceParts": [
     {
@@ -8924,6 +8944,7 @@
    "totalOdds": 3.32,
    "hitProb": 35.0,
    "impliedProb": 30.1,
+   "landing": null,
    "confidence": 59,
    "confidenceParts": [
     {
@@ -9190,6 +9211,7 @@
    "totalOdds": 9.96,
    "hitProb": 12.9,
    "impliedProb": 10.0,
+   "landing": null,
    "confidence": 59,
    "confidenceParts": [
     {
@@ -9580,6 +9602,7 @@
    "totalOdds": 19.93,
    "hitProb": 6.5,
    "impliedProb": 5.0,
+   "landing": null,
    "confidence": 59,
    "confidenceParts": [
     {
@@ -10108,6 +10131,7 @@
    "totalOdds": 8.99,
    "hitProb": 12.3,
    "impliedProb": 11.1,
+   "landing": null,
    "confidence": 60,
    "confidenceParts": [
     {
@@ -10535,6 +10559,7 @@
    "totalOdds": 3.8,
    "hitProb": 28.6,
    "impliedProb": 26.3,
+   "landing": null,
    "confidence": 58,
    "confidenceParts": [],
    "whyTotal": "of 57 matches modelled, only these two legs were still above break-even after team news. The third candidate (Castellón) shortened to 1.69 and dropped below fair, and every other leg ranked at 1.00 or under, so a third leg would only lower the hit probability. Value leg: Lazio (55% against a 51.3% break-even). Plzen v Teplice BTTS is less than a point above break-even.",
@@ -10750,6 +10775,7 @@
    "totalOdds": 21.03,
    "hitProb": 4.7,
    "impliedProb": 4.8,
+   "landing": null,
    "confidence": 58,
    "confidenceParts": [],
    "whyTotal": "",
@@ -11232,6 +11258,7 @@
    "totalOdds": 7.53,
    "hitProb": 15.3,
    "impliedProb": 13.3,
+   "landing": null,
    "confidence": 65,
    "confidenceParts": [],
    "whyTotal": "three legs showed an edge that survived the team news; the fourth and fifth candidates (Strasbourg, Man Utd) did not, and a fourth leg costs more hit probability than it adds. Value leg: Villarreal (53% against a 48.8% break-even). Cardiff and Hertha are about 1.5–2 points above break-even, which is inside the model's error.",
@@ -11544,6 +11571,7 @@
    "totalOdds": 7.43,
    "hitProb": 14.6,
    "impliedProb": 13.5,
+   "landing": null,
    "confidence": 60,
    "confidenceParts": [
     {
