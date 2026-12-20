@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:13:15+00:00",
+ "generatedAt": "2026-12-20T13:40:22+00:00",
  "slips": [
   {
    "id": "2026-12-20-hot",
@@ -333,7 +333,7 @@
    ]
   },
   {
-   "id": "2026-12-20-acca",
+   "id": "2026-12-20-acca-2",
    "date": "2026-12-20",
    "mode": "open",
    "target": null,
@@ -342,623 +342,347 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 11.47,
-   "hitProb": 5.6,
-   "impliedProb": 8.7,
-   "confidence": 56,
+   "totalOdds": 10.23,
+   "hitProb": 7.7,
+   "impliedProb": 9.8,
+   "confidence": 49,
    "confidenceParts": [],
    "whyTotal": "",
    "pricesNote": "",
    "legs": [
     {
      "n": "1",
-     "kickoff": "14:30",
-     "home": "Cambuur",
-     "away": "Groningen",
+     "kickoff": "16:00",
+     "home": "UTA Arad",
+     "away": "Universitatea Cluj",
      "competition": "",
      "market": "O2.5",
-     "odds": 1.4,
-     "est": 67.0,
+     "odds": 1.9,
+     "est": 50.0,
      "valueLeg": false,
      "result": "pending",
      "score": "",
      "points": [
-      "Cambuur's home games: over 2.5 in 8 of 8; both sides' games average over 4 goals; 15 games with xG each."
+      "Raw model 59% before the pull to the league rate; U Cluj away games went over 6 of 9."
      ],
-     "against": "the saved Eredivisie file stops at 6 December; no team news.",
+     "against": "UTA's home games went over only 3 of 9; the edge is small (3 points).",
      "stats": {
-      "homeXg": 1.46,
-      "homeXga": 1.82,
-      "awayXg": 1.86,
-      "awayXga": 2.22,
-      "leagueHome": 1.78,
-      "leagueAway": 1.97,
-      "model": 77.0,
-      "modelOverall": 71.0,
-      "expHome": 1.87,
-      "expAway": 2.16
+      "homeXg": 1.98,
+      "homeXga": 1.21,
+      "awayXg": 1.57,
+      "awayXga": 1.59,
+      "leagueHome": 1.58,
+      "leagueAway": 1.06,
+      "model": 60.0,
+      "modelOverall": 58.0,
+      "expHome": 1.67,
+      "expAway": 1.43
      },
      "record": [
       {
-       "team": "Cambuur",
+       "team": "UTA Arad",
        "games": "home",
        "market": "O2.5",
-       "hits": 8,
-       "of": 8,
-       "goalsFor": 16,
-       "goalsAgainst": 22
+       "hits": 3,
+       "of": 9,
+       "goalsFor": 12,
+       "goalsAgainst": 10
       },
       {
-       "team": "Groningen",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 7,
-       "goalsFor": 17,
-       "goalsAgainst": 15
-      },
-      {
-       "team": "Cambuur",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 13,
-       "of": 15,
-       "goalsFor": 31,
-       "goalsAgainst": 33
-      },
-      {
-       "team": "Groningen",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 12,
-       "of": 15,
-       "goalsFor": 32,
-       "goalsAgainst": 33
-      }
-     ],
-     "news": [
-      {
-       "team": "Cambuur",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Groningen",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "The saved Eredivisie file stops at 6 December",
-      "No team news"
-     ]
-    },
-    {
-     "n": "2",
-     "kickoff": "13:30",
-     "home": "Stuttgart II",
-     "away": "FC Saarbrücken",
-     "competition": "",
-     "market": "O2.5",
-     "odds": 1.4,
-     "est": 67.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Stuttgart II's home games went over 7 times in 8; both sides' games average 3.5 goals or more."
-     ],
-     "against": "only 3 home xG games for Stuttgart II and 4 away for Saarbrücken (8–9 overall, just above the minimum); a reserve side's lineup changes week to week; the saved 3. Liga file stops at 6 December.",
-     "stats": {
-      "homeXg": 2.2,
-      "homeXga": 1.45,
-      "awayXg": 2.06,
-      "awayXga": 2.05,
-      "leagueHome": 1.76,
-      "leagueAway": 1.47,
-      "model": 81.0,
-      "modelOverall": 75.0,
-      "expHome": 2.56,
-      "expAway": 1.78
-     },
-     "record": [
-      {
-       "team": "Stuttgart II",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 7,
-       "of": 8,
-       "goalsFor": 15,
-       "goalsAgainst": 16
-      },
-      {
-       "team": "FC Saarbrücken",
+       "team": "Universitatea Cluj",
        "games": "away",
        "market": "O2.5",
        "hits": 6,
-       "of": 8,
-       "goalsFor": 19,
-       "goalsAgainst": 15
-      },
-      {
-       "team": "Stuttgart II",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 11,
-       "of": 16,
-       "goalsFor": 28,
-       "goalsAgainst": 28
-      },
-      {
-       "team": "FC Saarbrücken",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 12,
-       "of": 16,
-       "goalsFor": 34,
-       "goalsAgainst": 30
-      }
-     ],
-     "news": [
-      {
-       "team": "Stuttgart II",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "FC Saarbrücken",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Only 3 home xG games for Stuttgart II and 4 away for Saarbrücken (8–9 overall, just above the minimum)",
-      "A reserve side's lineup changes week to week",
-      "The saved 3",
-      "Liga file stops at 6 December"
-     ]
-    },
-    {
-     "n": "3",
-     "kickoff": "16:30",
-     "home": "Verl",
-     "away": "Havelse",
-     "competition": "",
-     "market": "O2.5",
-     "odds": 1.4,
-     "est": 67.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Verl's home games went over 8 times in 8; Havelse concede 3.01 xG a game away (21 goals in 8)."
-     ],
-     "against": "Havelse have scored only 4 in 8 away and Verl's xG over the last six is 0.54 a game, so the goals may come from one side only; the saved file stops at 6 December.",
-     "stats": {
-      "homeXg": 1.17,
-      "homeXga": 2.3,
-      "awayXg": 0.91,
-      "awayXga": 3.01,
-      "leagueHome": 1.76,
-      "leagueAway": 1.47,
-      "model": 63.0,
-      "modelOverall": 68.0,
-      "expHome": 2.0,
-      "expAway": 1.25
-     },
-     "record": [
-      {
-       "team": "Verl",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 8,
-       "of": 8,
-       "goalsFor": 12,
-       "goalsAgainst": 18
-      },
-      {
-       "team": "Havelse",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 4,
-       "goalsAgainst": 21
-      },
-      {
-       "team": "Verl",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 12,
-       "of": 16,
-       "goalsFor": 19,
-       "goalsAgainst": 31
-      },
-      {
-       "team": "Havelse",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 12,
-       "of": 16,
-       "goalsFor": 19,
-       "goalsAgainst": 42
-      }
-     ],
-     "news": [
-      {
-       "team": "Verl",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Havelse",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Havelse have scored only 4 in 8 away and Verl's xG over the last six is 0.54 a game, so the goals may come from one side only",
-      "The saved file stops at 6 December"
-     ]
-    },
-    {
-     "n": "4",
-     "kickoff": "13:00",
-     "home": "Aberdeen",
-     "away": "Celtic",
-     "competition": "",
-     "market": "O2.5",
-     "odds": 1.44,
-     "est": 66.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Celtic create 2.92 xG a game away; 17 games with xG each."
-     ],
-     "against": "Aberdeen's home games went over only 4 times in 9 (8-11 goals); the saved Scottish file stops at 7 December.",
-     "stats": {
-      "homeXg": 1.72,
-      "homeXga": 1.38,
-      "awayXg": 2.92,
-      "awayXga": 1.06,
-      "leagueHome": 1.55,
-      "leagueAway": 1.59,
-      "model": 70.0,
-      "modelOverall": 71.0,
-      "expHome": 1.05,
-      "expAway": 2.6
-     },
-     "record": [
-      {
-       "team": "Aberdeen",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 4,
        "of": 9,
-       "goalsFor": 8,
+       "goalsFor": 16,
        "goalsAgainst": 11
       },
       {
-       "team": "Celtic",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 8,
-       "goalsFor": 16,
-       "goalsAgainst": 9
-      },
-      {
-       "team": "Aberdeen",
+       "team": "UTA Arad",
        "games": "all",
        "market": "O2.5",
-       "hits": 10,
-       "of": 17,
-       "goalsFor": 22,
+       "hits": 8,
+       "of": 19,
+       "goalsFor": 21,
        "goalsAgainst": 29
       },
       {
-       "team": "Celtic",
+       "team": "Universitatea Cluj",
        "games": "all",
        "market": "O2.5",
-       "hits": 11,
-       "of": 17,
-       "goalsFor": 41,
-       "goalsAgainst": 16
-      }
-     ],
-     "news": [
-      {
-       "team": "Aberdeen",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Celtic",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Aberdeen's home games went over only 4 times in 9 (8-11 goals)",
-      "The saved Scottish file stops at 7 December"
-     ]
-    },
-    {
-     "n": "5",
-     "kickoff": "16:00",
-     "home": "Sporting Hasselt",
-     "away": "Lokeren-Temse",
-     "competition": "",
-     "market": "BTTS",
-     "odds": 1.4,
-     "est": 66.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Both sides create 1.5–2.1 xG a game at the venue; both teams scored in 8 of 13 for each side."
-     ],
-     "against": "the model is 4.5 points below the price, near the 5-point limit; only 4 home xG games for Hasselt.",
-     "stats": {
-      "homeXg": 2.13,
-      "homeXga": 1.74,
-      "awayXg": 1.57,
-      "awayXga": 1.32,
-      "leagueHome": 1.88,
-      "leagueAway": 1.36,
-      "model": 66.0,
-      "modelOverall": 67.0,
-      "expHome": 1.51,
-      "expAway": 1.9
-     },
-     "record": [
-      {
-       "team": "Sporting Hasselt",
-       "games": "home",
-       "market": "BTTS",
-       "hits": 3,
-       "of": 6,
-       "goalsFor": 10,
-       "goalsAgainst": 7
-      },
-      {
-       "team": "Lokeren-Temse",
-       "games": "away",
-       "market": "BTTS",
-       "hits": 3,
-       "of": 6,
-       "goalsFor": 10,
-       "goalsAgainst": 11
-      },
-      {
-       "team": "Sporting Hasselt",
-       "games": "all",
-       "market": "BTTS",
-       "hits": 8,
-       "of": 13,
-       "goalsFor": 24,
-       "goalsAgainst": 21
-      },
-      {
-       "team": "Lokeren-Temse",
-       "games": "all",
-       "market": "BTTS",
-       "hits": 8,
-       "of": 13,
-       "goalsFor": 22,
-       "goalsAgainst": 23
-      }
-     ],
-     "news": [
-      {
-       "team": "Sporting Hasselt",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Lokeren-Temse",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "The model is 4.5 points below the price, near the 5-point limit",
-      "Only 4 home xG games for Hasselt"
-     ]
-    },
-    {
-     "n": "6",
-     "kickoff": "16:00",
-     "home": "St. Truiden",
-     "away": "Kortrijk",
-     "competition": "",
-     "market": "O2.5",
-     "odds": 1.44,
-     "est": 65.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "St. Truiden create 2.23 xG a game at home; Kortrijk concede 2.24 away."
-     ],
-     "against": "Kortrijk have scored 6 goals in 13 games, so it rests on St. Truiden scoring three; the saved Belgian file stops at 29 November.",
-     "stats": {
-      "homeXg": 2.23,
-      "homeXga": 1.49,
-      "awayXg": 1.07,
-      "awayXga": 2.24,
-      "leagueHome": 1.79,
-      "leagueAway": 1.33,
-      "model": 77.0,
-      "modelOverall": 71.0,
-      "expHome": 2.85,
-      "expAway": 1.17
-     },
-     "record": [
-      {
-       "team": "St. Truiden",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 7,
-       "goalsFor": 13,
-       "goalsAgainst": 12
-      },
-      {
-       "team": "Kortrijk",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 4,
-       "of": 7,
-       "goalsFor": 3,
-       "goalsAgainst": 14
-      },
-      {
-       "team": "St. Truiden",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 10,
-       "of": 13,
-       "goalsFor": 27,
-       "goalsAgainst": 27
-      },
-      {
-       "team": "Kortrijk",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 7,
-       "of": 13,
-       "goalsFor": 6,
-       "goalsAgainst": 26
-      }
-     ],
-     "news": [
-      {
-       "team": "St. Truiden",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Kortrijk",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "Kortrijk have scored 6 goals in 13 games, so it rests on St",
-      "Truiden scoring three",
-      "The saved Belgian file stops at 29 November"
-     ]
-    },
-    {
-     "n": "7",
-     "kickoff": "16:30",
-     "home": "Panathinaikos",
-     "away": "Iraklis 1908",
-     "competition": "",
-     "market": "O2.5",
-     "odds": 1.44,
-     "est": 65.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Panathinaikos create 2.79 xG a game at home (20-3 in 7); the model gives 70% before the pull to the Greek league's low over-2.5 rate.",
-      "Taken over NEC Nijmegen v ADO Den Haag W1 1.45 (65.3%): NEC have won none of 8 home games this season, which does not fit a 1.45 price and may be a data error."
-     ],
-     "against": "Panathinaikos' home games went over only 4 times in 7, many of them won 2-0 or 3-0; the model is 3.4 points below the price.",
-     "stats": {
-      "homeXg": 2.79,
-      "homeXga": 0.68,
-      "awayXg": 0.74,
-      "awayXga": 1.75,
-      "leagueHome": 1.72,
-      "leagueAway": 1.05,
-      "model": 70.0,
-      "modelOverall": 71.0,
-      "expHome": 3.15,
-      "expAway": 0.48
-     },
-     "record": [
-      {
-       "team": "Panathinaikos",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 4,
-       "of": 7,
-       "goalsFor": 20,
-       "goalsAgainst": 3
-      },
-      {
-       "team": "Iraklis 1908",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 3,
-       "of": 8,
-       "goalsFor": 7,
-       "goalsAgainst": 16
-      },
-      {
-       "team": "Panathinaikos",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 7,
-       "of": 14,
-       "goalsFor": 32,
-       "goalsAgainst": 6
-      },
-      {
-       "team": "Iraklis 1908",
-       "games": "all",
-       "market": "O2.5",
-       "hits": 7,
-       "of": 14,
-       "goalsFor": 17,
+       "hits": 13,
+       "of": 19,
+       "goalsFor": 35,
        "goalsAgainst": 24
       }
      ],
      "news": [
       {
-       "team": "Panathinaikos",
+       "team": "UTA Arad",
        "player": "",
        "role": "",
        "status": "nothing verified"
       },
       {
-       "team": "Iraklis 1908",
+       "team": "Universitatea Cluj",
        "player": "",
        "role": "",
        "status": "nothing verified"
       }
      ],
      "risks": [
-      "Panathinaikos' home games went over only 4 times in 7, many of them won 2-0 or 3-0",
-      "The model is 3.4 points below the price"
+      "UTA's home games went over only 3 of 9",
+      "The edge is small (3 points)"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "17:15",
+     "home": "Palermo",
+     "away": "Virtus Entella",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 2.0,
+     "est": 47.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Palermo's games had both teams score 13 of 16; the biggest edge on the slip."
+     ],
+     "against": "Entella scored only 7 in 8 away games (1.10 xG); part of the edge comes from Serie B's high BTTS rate.",
+     "stats": {
+      "homeXg": 1.93,
+      "homeXga": 1.24,
+      "awayXg": 1.1,
+      "awayXga": 1.18,
+      "leagueHome": 1.49,
+      "leagueAway": 1.21,
+      "model": 52.0,
+      "modelOverall": 50.0,
+      "expHome": 1.5,
+      "expAway": 1.13
+     },
+     "record": [
+      {
+       "team": "Palermo",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 20,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Virtus Entella",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 8,
+       "goalsFor": 7,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Palermo",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 13,
+       "of": 16,
+       "goalsFor": 37,
+       "goalsAgainst": 21
+      },
+      {
+       "team": "Virtus Entella",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 9,
+       "of": 16,
+       "goalsFor": 15,
+       "goalsAgainst": 22
+      }
+     ],
+     "news": [
+      {
+       "team": "Palermo",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Virtus Entella",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Entella scored only 7 in 8 away games (1.10 xG)",
+      "Part of the edge comes from Serie B's high BTTS rate"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "17:30",
+     "home": "Arsenal",
+     "away": "Manchester United",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.38,
+     "est": 69.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Arsenal won 6 of 7 at home on 2.21 xG for, 0.72 against; venue run 79%, overall 71%."
+     ],
+     "against": "a big rivalry game where the price is very efficient; no team news found.",
+     "stats": {
+      "homeXg": 2.21,
+      "homeXga": 0.72,
+      "awayXg": 1.4,
+      "awayXga": 2.04,
+      "leagueHome": 1.55,
+      "leagueAway": 1.25,
+      "model": 79.0,
+      "modelOverall": 71.0,
+      "expHome": 2.7,
+      "expAway": 0.74
+     },
+     "record": [
+      {
+       "team": "Arsenal",
+       "games": "home",
+       "market": "W1",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": 16,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Arsenal",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 15,
+       "goalsFor": 25,
+       "goalsAgainst": 12
+      }
+     ],
+     "news": [
+      {
+       "team": "Arsenal",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Manchester United",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "A big rivalry game where the price is very efficient",
+      "No team news found"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:30",
+     "home": "Aris Thessalonikis",
+     "away": "AEK Athens",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.95,
+     "est": 48.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "AEK create 1.38 xG away; Aris 1.80 at home."
+     ],
+     "against": "AEK concede little (0.88 xGA overall, 8 goals in 12); venue samples are 6 and 5 games.",
+     "stats": {
+      "homeXg": 1.8,
+      "homeXga": 1.06,
+      "awayXg": 1.38,
+      "awayXga": 1.0,
+      "leagueHome": 1.72,
+      "leagueAway": 1.05,
+      "model": 52.0,
+      "modelOverall": 55.0,
+      "expHome": 1.16,
+      "expAway": 1.39
+     },
+     "record": [
+      {
+       "team": "Aris Thessalonikis",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 6,
+       "goalsFor": 11,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "AEK Athens",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 5,
+       "goalsFor": 5,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Aris Thessalonikis",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 14,
+       "goalsFor": 19,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "AEK Athens",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 12,
+       "goalsFor": 31,
+       "goalsAgainst": 8
+      }
+     ],
+     "news": [
+      {
+       "team": "Aris Thessalonikis",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "AEK Athens",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "AEK concede little (0.88 xGA overall, 8 goals in 12)",
+      "Venue samples are 6 and 5 games"
      ]
     }
    ],
    "rejected": [
-    "NEC Nijmegen v ADO Den Haag W1 1.45 (model 62%): home record of 0 wins in 8 does not fit the price; possible data error.",
-    "Union Berlin v Hoffenheim O2.5 1.44 (model 66%): the same match's W2 is rated 13 points above its price (data-problem sign).",
-    "K. Lierse S.K. v Genk U23 O2.5 1.44 (model 69.5%): the same match's W1 is rated 22 points above its price (data-problem sign).",
-    "Arsenal v Manchester Utd W1 1.38 (model 75%, +6.9) and St. Truiden v Kortrijk W1 1.38: the standout terms need clear team news, and there is none.",
-    "Cambuur v Groningen BTTS 1.36, Stuttgart II v Saarbrücken BTTS 1.36, Hasselt v Lokeren-Temse O2.5 1.36, Nijmegen v Den Haag O2.5 1.36: below 1.40.",
-    "Union Berlin v Hoffenheim BTTS, Arsenal v Manchester Utd O2.5, Verl v Havelse W1: model more than 5 points below the price.",
-    "Not needed (slip reached 10.00): Aberdeen v Celtic W2 1.45, G.A. Eagles v Ajax BTTS 1.44, Atalanta v Napoli O2.5 1.50, Freiburg v Stuttgart BTTS 1.50, Rangers v Hearts O2.5 1.53, Servette v Young Boys O2.5 1.53, Rayo Vallecano v Malaga W1 1.57, Dinamo Zagreb v Hajduk Split W1 1.48.",
-    "No xG in the saved files: Portugal's second division, Ligue 1 and Ligue 2 had no matches; Cyprus had no Bet365 prices."
+    "Matches before 15:30 left out to leave time to place: Catanzaro v Arezzo BTTS (+9.4) and Brighton v Ipswich BTTS (+5.0) would have made the best set (10.07, model 13.5%).",
+    "Celta Vigo v Atlético BTTS 1.95 (+5.7): Atlético reported without Álvarez, Sørloth, Lookman and Baena.",
+    "Castellón v Granada BTTS 1.83 (+3.3): Castellón conceded 1 goal in 8 home games, BTTS 1 of 8; the record contradicts the model.",
+    "Schalke v Gladbach O2.5 1.62 (+8.2): saved data shows Schalke with no goals in 6 home games and no home over 2.5, which looks broken; some sources also list the match on 19 December.",
+    "PSV v Zwolle BTTS 1.70 (+5.0): raw model 50%, all of the edge comes from the league's BTTS rate.",
+    "Dinamo Bucuresti v Rapid, Freiburg v Stuttgart, Union Berlin v Hoffenheim, Lierse v Genk U23: another market more than 10 points above its price.",
+    "St. Truiden v Kortrijk (W1 +6.0, O2.5 +5.5): saved Belgian data stops at 29 November.",
+    "Rangers W1 1.53 (+6.3) and Verl BTTS 1.53 (+2.5): qualified, but sets with them rated less likely to land.",
+    "Muglaspor, Düsseldorf, Beer Sheva, Puskás: fewer than 10 games with xG."
    ]
   },
   {
