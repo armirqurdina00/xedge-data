@@ -1,6 +1,116 @@
 {
- "generatedAt": "2026-12-20T22:09:57+00:00",
+ "generatedAt": "2026-12-20T22:23:47+00:00",
  "slips": [
+  {
+   "id": "2026-12-21-acca-3",
+   "date": "2026-12-21",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 1.5,
+   "hitProb": 62.5,
+   "impliedProb": 66.7,
+   "landing": 64.0,
+   "confidence": 49,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "21:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.5,
+     "est": 63.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Chelsea score 2.4 and concede 1.6 a game at home; Villa score 2.3 and concede 1.7 away; both sides create 1.7–1.9 xG at these venues."
+     ],
+     "against": "both teams scored in only 5 of Chelsea's 8 home games and 3 of Villa's 7 away games; no team news; the league-rate pull puts it just under the price.",
+     "stats": {
+      "homeXg": 1.71,
+      "homeXga": 1.34,
+      "awayXg": 1.94,
+      "awayXga": 1.76,
+      "leagueHome": 1.55,
+      "leagueAway": 1.25,
+      "model": 71.0,
+      "modelOverall": 64.0,
+      "expHome": 1.8,
+      "expAway": 1.9
+     },
+     "record": [
+      {
+       "team": "Chelsea",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 19,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Aston Villa",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 16,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Chelsea",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 9,
+       "of": 15,
+       "goalsFor": 30,
+       "goalsAgainst": 27
+      },
+      {
+       "team": "Aston Villa",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 9,
+       "of": 15,
+       "goalsFor": 27,
+       "goalsAgainst": 23
+      }
+     ],
+     "news": [
+      {
+       "team": "Chelsea",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Aston Villa",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Both teams scored in only 5 of Chelsea's 8 home games and 3 of Villa's 7 away games",
+      "No team news",
+      "The league-rate pull puts it just under the price"
+     ]
+    }
+   ],
+   "rejected": [
+    "Everything else on the day: see the earlier 2026-12-21 checks (Benfica, Craiova, Tel Aviv, Al Ittihad, Athletic, Trabzonspor; Al Hilal over 2.5 at 1.30 and Porto at 1.39 under the 1.40 floor)."
+   ]
+  },
   {
    "id": "2026-12-20-acca-2",
    "date": "2026-12-20",
