@@ -1,6 +1,124 @@
 {
- "generatedAt": "2026-12-20T22:45:04+00:00",
+ "generatedAt": "2026-12-20T22:49:35+00:00",
  "slips": [
+  {
+   "id": "2026-12-26-acca",
+   "date": "2026-12-26",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 1.67,
+   "hitProb": 56.8,
+   "impliedProb": 59.9,
+   "landing": 62.0,
+   "confidence": 43,
+   "confidenceParts": [],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "13:30",
+     "home": "Bolton",
+     "away": "Burnley",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.67,
+     "est": 57.0,
+     "valueLeg": false,
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Both defences leak: Bolton concede 2.0 a game at home (1.77 xGA), Burnley 2.2 away (2.16 xGA); each side scores about 1.5 at these venues.",
+      "Every figure clears break-even: xG 79% venue and 70% overall (68% and 63% after the pull to the league's 57%), goals-based 70%, venue counts 13 of 20 over."
+     ],
+     "against": "no team news; the saved Championship data misses the last 3–4 games; the price was read six days early and may shorten.",
+     "stats": {
+      "homeXg": 1.56,
+      "homeXga": 1.77,
+      "awayXg": 1.54,
+      "awayXga": 2.16,
+      "leagueHome": 1.6,
+      "leagueAway": 1.24,
+      "model": 79.0,
+      "modelOverall": 70.0,
+      "expHome": 2.09,
+      "expAway": 2.08
+     },
+     "record": [
+      {
+       "team": "Bolton",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 10,
+       "goalsFor": 14,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Burnley",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 10,
+       "goalsFor": 16,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "Bolton",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 14,
+       "of": 20,
+       "goalsFor": 31,
+       "goalsAgainst": 37
+      },
+      {
+       "team": "Burnley",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 20,
+       "goalsFor": 27,
+       "goalsAgainst": 37
+      }
+     ],
+     "news": [
+      {
+       "team": "Bolton",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Burnley",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "No team news",
+      "The saved Championship data misses the last 3–4 games",
+      "The price was read six days early and may shorten"
+     ]
+    }
+   ],
+   "rejected": [
+    "Bolton v Burnley BTTS 1.57: data backs it (both sides' venue games 8 of 10), but landing about 64% barely reaches break-even (63.7%); over 2.5 clears it more clearly.",
+    "Everton v Sunderland BTTS 1.95 and O2.5 2.10: xG and goals clear break-even, but both sides' overall records sit below it (both teams scored in 14 of 30, over 2.5 in 12 of 30).",
+    "Barnet v Colchester W1 1.53 and O2.5 1.67: goals-based figures (61%, 55%) sit below break-even (65%, 60%).",
+    "Celtic v Motherwell BTTS 1.75: the overall xG run (55%) sits below break-even (57%).",
+    "Aston Villa v Leeds W2 3.00: Leeds won only 2 of 8 away.",
+    "Newcastle v Manchester City W2 1.85: xG venue 62% but overall 52% and goals 46%, below break-even 54%.",
+    "Kilmarnock v Rangers W2 1.38 and O2.5 1.36, Celtic W1 1.22: under the 1.40 floor.",
+    "Hull v Liverpool, Blackburn v Birmingham, Bradford v Stockport: xG and goals disagree, or everything sits below break-even."
+   ]
+  },
   {
    "id": "2026-12-20-acca-2",
    "date": "2026-12-20",
