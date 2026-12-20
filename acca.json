@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:10:11+00:00",
+ "generatedAt": "2026-12-20T21:33:59+00:00",
  "slips": [
   {
    "id": "2026-12-21-acca",
@@ -402,7 +402,7 @@
    "label": "Hot takes",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 45.58,
    "hitProb": 1.58,
    "impliedProb": 2.2,
@@ -421,8 +421,8 @@
      "odds": 2.75,
      "est": 34.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "4-0",
      "points": [
       "The venue and overall runs give 36–37%, just above the price; the rest of the gap comes from the pull to the Greek league's BTTS rate."
      ],
@@ -507,8 +507,8 @@
      "odds": 2.5,
      "est": 36.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-3",
      "points": [
       "UTA create 1.98 xG a game at home (2.19 over the last six); both runs agree at 44%."
      ],
@@ -573,8 +573,8 @@
      "odds": 1.95,
      "est": 48.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "5-0",
      "points": [
       "Palermo's games had both teams scoring 13 times in 16; Palermo create 1.93 xG a game at home."
      ],
@@ -657,8 +657,8 @@
      "odds": 3.4,
      "est": 27.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-2",
      "points": [
       "Vaduz create 2.14 xG a game at home; the venue run gives 37%."
      ],
@@ -733,7 +733,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 10.23,
    "hitProb": 7.7,
    "impliedProb": 9.8,
@@ -752,8 +752,8 @@
      "odds": 1.9,
      "est": 50.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-3",
      "points": [
       "Raw model 59% before the pull to the league rate; U Cluj away games went over 6 of 9."
      ],
@@ -837,8 +837,8 @@
      "odds": 2.0,
      "est": 47.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "5-0",
      "points": [
       "Palermo's games had both teams score 13 of 16; the biggest edge on the slip."
      ],
@@ -922,8 +922,8 @@
      "odds": 1.38,
      "est": 69.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-2",
      "points": [
       "Arsenal won 6 of 7 at home on 2.21 xG for, 0.72 against; venue run 79%, overall 71%."
      ],
@@ -989,8 +989,8 @@
      "odds": 1.95,
      "est": 48.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-0",
      "points": [
       "AEK create 1.38 xG away; Aris 1.80 at home."
      ],
@@ -1086,7 +1086,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 16.05,
    "hitProb": 3.9,
    "impliedProb": 6.2,
@@ -1105,8 +1105,8 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-6",
      "points": [
       "15 games with xG each; Frosinone's home games average 4.1 goals, Lazio's games overall 3.1.",
       "The model gives 69.5% before the pull to the league's 59.5%."
@@ -1198,8 +1198,8 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "0-3",
      "points": [
       "19 games with xG each; Heracles' away games had both teams scoring 8 times in 9; Eerste Divisie BTTS rate 66%."
      ],
@@ -1283,8 +1283,8 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-0",
      "points": [
       "Viktoria Köln's home games: over 2.5 in 8 of 8, 27-13."
      ],
@@ -1370,8 +1370,8 @@
      "odds": 1.5,
      "est": 63.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-0",
      "points": [
       "14 games with xG each; both venue runs put the expected total near 3.5."
      ],
@@ -1457,8 +1457,8 @@
      "odds": 1.53,
      "est": 61.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "3-1",
      "points": [
       "11 games with xG each; league over-2.5 rate 64%."
      ],
@@ -1543,8 +1543,8 @@
      "odds": 1.53,
      "est": 61.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-5",
      "points": [
       "14–15 games with xG each; Al Khaleej's games had both teams scoring 10 times in 15."
      ],
@@ -1629,8 +1629,8 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-1",
      "points": [
       "16–17 games with xG each; xG says both sides create (1.80 and 1.48 a game at the venue).",
       "Taken over Antwerp v Leuven, Istra 1961 v Osijek and Telstar v Willem II (all within a point): those matches have a data-problem sign (a market rated 11–18 points above its price)."
@@ -1734,7 +1734,7 @@
    "label": "Hot takes",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 98.28,
    "hitProb": 0.79,
    "impliedProb": 1.0,
@@ -1753,8 +1753,8 @@
      "odds": 2.1,
      "est": 45.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "2-0",
      "points": [
       "West Brom's last six: 2.61 xG for, 0.84 against; Sheffield Utd without five players and probably Bamford."
      ],
@@ -1862,8 +1862,8 @@
      "odds": 4.0,
      "est": 23.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-0",
      "points": [
       "Kiel away: 3 goals scored in 7, one win; xG says both sides are level."
      ],
@@ -1930,8 +1930,8 @@
      "odds": 3.25,
      "est": 29.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-6",
      "points": [
       "Frosinone have won 6 of 8 at home (23-10) on 2.08 xG a game; Lazio's keeper is a doubt."
      ],
@@ -2003,8 +2003,8 @@
      "odds": 3.6,
      "est": 26.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-0",
      "points": [
       "Cambridge concede 1.43 xG a game over the last six; Stevenage have conceded only 8 in 8 away."
      ],
@@ -2079,7 +2079,7 @@
    "label": "Open",
    "bookmaker": "Bet365",
    "timezone": "",
-   "status": "pending",
+   "status": "lost",
    "totalOdds": 15.75,
    "hitProb": 4.0,
    "impliedProb": 6.3,
@@ -2098,8 +2098,8 @@
      "odds": 1.45,
      "est": 64.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "0-3",
      "points": [
       "AEK have won 9 of 12 (31-8) with 2.18 xG a game; Atromitos have won 1 of 13 and create 0.91 xG a game."
      ],
@@ -2174,8 +2174,8 @@
      "odds": 1.53,
      "est": 61.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "1-2",
      "points": [
       "Al-Fateh concede 2.16 xG a game at home; Al Kholood create 1.87 and concede 1.72 away; Saudi Pro League games go over 57% of the time."
      ],
@@ -2242,8 +2242,8 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "1-0",
      "points": [
       "Ekstraklasa games have both teams scoring 64% of the time; Jagiellonia create 2.32 xG a game over their last six and concede 1.70."
      ],
@@ -2309,8 +2309,8 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "won",
+     "score": "4-2",
      "points": [
       "Al Shabab create 2.04 xG and concede 1.53 at home; NEOM create 1.31 away."
      ],
@@ -2376,8 +2376,8 @@
      "odds": 1.62,
      "est": 55.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "2-2",
      "points": [
       "Ghazl El Mehalla create 0.69 xG a game away and have won 1 of 4 away; both model runs agree (58% and 57%)."
      ],
@@ -2444,8 +2444,8 @@
      "odds": 1.67,
      "est": 56.0,
      "valueLeg": false,
-     "result": "pending",
-     "score": "",
+     "result": "lost",
+     "score": "4-0",
      "points": [
       "Brugge II concede 2.34 xG a game away, so the match is expected to be open; both teams scored in 4 of Beerschot's 6 home games."
      ],
@@ -11953,77 +11953,77 @@
  ],
  "record": {
   "from": "2026-12-04",
-  "to": "2026-12-15",
+  "to": "2026-12-20",
   "all": {
    "name": "All legs",
-   "count": 50,
-   "landed": 68.0,
-   "estimated": 62.6,
-   "implied": 64.4,
-   "returnPct": 3.5
+   "count": 59,
+   "landed": 67.8,
+   "estimated": 61.9,
+   "implied": 64.1,
+   "returnPct": 3.6
   },
   "markets": [
    {
     "name": "Over 2.5 goals",
-    "count": 29,
-    "landed": 75.9,
-    "estimated": 65.0,
-    "implied": 67.7,
-    "returnPct": 11.5,
+    "count": 32,
+    "landed": 78.1,
+    "estimated": 64.3,
+    "implied": 67.1,
+    "returnPct": 16.5,
     "code": "O2.5"
    },
    {
     "name": "Home win",
-    "count": 10,
-    "landed": 40.0,
-    "estimated": 59.9,
-    "implied": 58.2,
-    "returnPct": -35.1,
+    "count": 12,
+    "landed": 41.7,
+    "estimated": 60.2,
+    "implied": 59.7,
+    "returnPct": -34.4,
     "code": "W1"
    },
    {
     "name": "Both teams score",
-    "count": 8,
-    "landed": 75.0,
-    "estimated": 59.9,
-    "implied": 63.2,
-    "returnPct": 18.4,
+    "count": 11,
+    "landed": 63.6,
+    "estimated": 58.3,
+    "implied": 61.7,
+    "returnPct": 0.8,
     "code": "BTTS"
    },
    {
     "name": "Away win",
-    "count": 3,
-    "landed": 66.7,
-    "estimated": 56.3,
-    "implied": 55.9,
-    "returnPct": 15.0,
+    "count": 4,
+    "landed": 75.0,
+    "estimated": 58.2,
+    "implied": 59.2,
+    "returnPct": 22.5,
     "code": "W2"
    }
   ],
   "bands": [
    {
     "name": "Under 50%",
-    "count": 2,
+    "count": 3,
     "landed": 0.0,
-    "estimated": 45.5,
-    "implied": 43.0,
+    "estimated": 46.3,
+    "implied": 45.8,
     "returnPct": -100.0
    },
    {
     "name": "50–60%",
-    "count": 16,
-    "landed": 56.2,
-    "estimated": 56.4,
-    "implied": 56.4,
-    "returnPct": 0.9
+    "count": 20,
+    "landed": 55.0,
+    "estimated": 56.0,
+    "implied": 56.9,
+    "returnPct": -1.7
    },
    {
     "name": "60–70%",
-    "count": 27,
-    "landed": 74.1,
-    "estimated": 66.0,
-    "implied": 69.0,
-    "returnPct": 6.6
+    "count": 31,
+    "landed": 77.4,
+    "estimated": 65.7,
+    "implied": 68.9,
+    "returnPct": 11.8
    },
    {
     "name": "70–100%",
@@ -12035,9 +12035,9 @@
    }
   ],
   "slips": {
-   "count": 12,
+   "count": 15,
    "landed": 1,
-   "expected": 2.1
+   "expected": 2.2
   }
  }
 }
