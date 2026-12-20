@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-20T21:59:07+00:00",
+ "generatedAt": "2026-12-20T22:09:23+00:00",
  "slips": [
   {
-   "id": "2026-12-21-acca",
+   "id": "2026-12-21-acca-2",
    "date": "2026-12-21",
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 10.85,
-   "hitProb": 6.4,
-   "impliedProb": 9.2,
-   "landing": 6.0,
-   "confidence": 41,
+   "totalOdds": 1.81,
+   "hitProb": 48.2,
+   "impliedProb": 55.2,
+   "landing": 49.0,
+   "confidence": 45,
    "confidenceParts": [],
    "whyTotal": "",
-   "pricesNote": "Prices read on betexplorer (Bet365 row) on 2026-12-20 at about 22:30 CET; dates checked on each match page. Legs 2–4 are combo prices betexplorer does not show: estimated from Bet365's win and over 2.5 prices and the model's link between them, less a usual margin. Check them in Bet365 (Result & Total Goals) before placing; if the total is under about 9.5, say so and the slip is rebuilt.",
+   "pricesNote": "Prices read on betexplorer (Bet365 row) on 2026-12-20 at about 22:30 CET. Check both before placing.",
    "legs": [
     {
      "n": "1",
@@ -33,9 +33,9 @@
      "result": "pending",
      "score": "",
      "points": [
-      "Al Hilal average 3.6 xG away and scored 24 in 7; Al Riyadh concede 17 in 6 at home."
+      "Al Hilal score 3.4 a game away (24 in 7, 3.6 xG); Al Riyadh concede nearly 3 a game at home; Hilal's away games went over 6 of 7."
      ],
-     "against": "Hilal can win 2-0 and manage the game; Riyadh score little (7 in 6 at home).",
+     "against": "the model's overall run (67%) sits a little under the price; Hilal can win 2-0 and slow down.",
      "stats": {
       "homeXg": 1.1,
       "homeXga": 1.89,
@@ -66,6 +66,15 @@
        "of": 7,
        "goalsFor": 24,
        "goalsAgainst": 6
+      },
+      {
+       "team": "Al Hilal",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 10,
+       "of": 14,
+       "goalsFor": 40,
+       "goalsAgainst": 12
       }
      ],
      "news": [
@@ -83,241 +92,12 @@
       }
      ],
      "risks": [
-      "Hilal can win 2-0 and manage the game",
-      "Riyadh score little (7 in 6 at home)"
+      "The model's overall run (67%) sits a little under the price",
+      "Hilal can win 2-0 and slow down"
      ]
     },
     {
      "n": "2",
-     "kickoff": "19:00",
-     "home": "Universitatea Craiova",
-     "away": "Otelul Galati",
-     "competition": "",
-     "market": "W1&O2.5",
-     "odds": 1.95,
-     "est": 47.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Craiova won 8 of 9 at home, 27-4, with 7 of 9 over 2.5; Otelul have no away win and concede 20 in 9."
-     ],
-     "against": "a 2-0 or 1-0 win loses the leg; the price is estimated.",
-     "stats": {
-      "homeXg": 2.35,
-      "homeXga": 0.73,
-      "awayXg": 0.88,
-      "awayXga": 1.81,
-      "leagueHome": null,
-      "leagueAway": null,
-      "model": 47.0,
-      "modelOverall": 56.0,
-      "expHome": null,
-      "expAway": null
-     },
-     "record": [
-      {
-       "team": "Universitatea Craiova",
-       "games": "home",
-       "market": "W1",
-       "hits": 8,
-       "of": 9,
-       "goalsFor": 27,
-       "goalsAgainst": 4
-      },
-      {
-       "team": "Universitatea Craiova",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 7,
-       "of": 9,
-       "goalsFor": 27,
-       "goalsAgainst": 4
-      },
-      {
-       "team": "Otelul Galati",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 6,
-       "of": 9,
-       "goalsFor": 10,
-       "goalsAgainst": 20
-      }
-     ],
-     "news": [
-      {
-       "team": "Universitatea Craiova",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Otelul Galati",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "A 2-0 or 1-0 win loses the leg",
-      "The price is estimated"
-     ]
-    },
-    {
-     "n": "3",
-     "kickoff": "19:30",
-     "home": "Maccabi Haifa",
-     "away": "Maccabi Tel Aviv",
-     "competition": "",
-     "market": "W2&O2.5",
-     "odds": 2.2,
-     "est": 42.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Tel Aviv won 5 of 6 away, 19-5, on 3.43 xG a game; Haifa's home games all went over 2.5 (6 of 6) and they concede 2.5 a game there."
-     ],
-     "against": "the model rates Tel Aviv far above the 1.70 price (68–78% against 52%), which can mean the market knows something; a big home game for Haifa; the price is estimated.",
-     "stats": {
-      "homeXg": 1.76,
-      "homeXga": 1.38,
-      "awayXg": 3.43,
-      "awayXga": 0.9,
-      "leagueHome": null,
-      "leagueAway": null,
-      "model": 64.0,
-      "modelOverall": 53.0,
-      "expHome": null,
-      "expAway": null
-     },
-     "record": [
-      {
-       "team": "Maccabi Tel Aviv",
-       "games": "away",
-       "market": "W2",
-       "hits": 5,
-       "of": 6,
-       "goalsFor": 19,
-       "goalsAgainst": 5
-      },
-      {
-       "team": "Maccabi Tel Aviv",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 6,
-       "goalsFor": 19,
-       "goalsAgainst": 5
-      },
-      {
-       "team": "Maccabi Haifa",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 6,
-       "of": 6,
-       "goalsFor": 11,
-       "goalsAgainst": 15
-      }
-     ],
-     "news": [
-      {
-       "team": "Maccabi Haifa",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Maccabi Tel Aviv",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "The model rates Tel Aviv far above the 1.70 price (68–78% against 52%), which can mean the market knows something",
-      "A big home game for Haifa",
-      "The price is estimated"
-     ]
-    },
-    {
-     "n": "4",
-     "kickoff": "19:45",
-     "home": "Rio Ave",
-     "away": "Benfica",
-     "competition": "",
-     "market": "W2&O2.5",
-     "odds": 1.4,
-     "est": 67.0,
-     "valueLeg": false,
-     "result": "pending",
-     "score": "",
-     "points": [
-      "Benfica won 6 of 7 away and every away game went over 2.5 (24-6); Rio Ave concede 18 in 7 at home."
-     ],
-     "against": "a short price that only adds 1.40; the price is estimated.",
-     "stats": {
-      "homeXg": 0.8,
-      "homeXga": 1.77,
-      "awayXg": 1.71,
-      "awayXga": 0.83,
-      "leagueHome": null,
-      "leagueAway": null,
-      "model": 53.0,
-      "modelOverall": 59.0,
-      "expHome": null,
-      "expAway": null
-     },
-     "record": [
-      {
-       "team": "Benfica",
-       "games": "away",
-       "market": "W2",
-       "hits": 6,
-       "of": 7,
-       "goalsFor": 24,
-       "goalsAgainst": 6
-      },
-      {
-       "team": "Benfica",
-       "games": "away",
-       "market": "O2.5",
-       "hits": 7,
-       "of": 7,
-       "goalsFor": 24,
-       "goalsAgainst": 6
-      },
-      {
-       "team": "Rio Ave",
-       "games": "home",
-       "market": "O2.5",
-       "hits": 5,
-       "of": 7,
-       "goalsFor": 8,
-       "goalsAgainst": 18
-      }
-     ],
-     "news": [
-      {
-       "team": "Rio Ave",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      },
-      {
-       "team": "Benfica",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
-      }
-     ],
-     "risks": [
-      "A short price that only adds 1.40",
-      "The price is estimated"
-     ]
-    },
-    {
-     "n": "5",
      "kickoff": "21:45",
      "home": "Famalicao",
      "away": "FC Porto",
@@ -329,9 +109,9 @@
      "result": "pending",
      "score": "",
      "points": [
-      "Porto won 13 of 14, 34-9, and 6 of 7 away; Famalicao create 0.81 xG at home."
+      "Porto won 13 of 14 (34-9) and 6 of 7 away; Famalicao create 0.81 xG at home."
      ],
-     "against": "the last game of the night, so the slip may be decided late; a straight win only, as Famalicao's home games are low-scoring (7-8 in 6).",
+     "against": "the last game of the night; no team news.",
      "stats": {
       "homeXg": 0.81,
       "homeXga": 1.45,
@@ -379,19 +159,19 @@
       }
      ],
      "risks": [
-      "The last game of the night, so the slip may be decided late",
-      "A straight win only, as Famalicao's home games are low-scoring (7-8 in 6)"
+      "The last game of the night",
+      "No team news"
      ]
     }
    ],
    "rejected": [
+    "Rio Ave v Benfica, W2 & O2.5 (estimated ~1.40): the model rates over 2.5 at 56–59% against a 74% price, so it argues against the goals part; Benfica to win alone (1.10) is under the 1.30 floor.",
+    "Universitatea Craiova v Otelul: the win (1.25) is under the floor; with over 2.5, the model (50–55%) argues against the goals part.",
+    "Maccabi Haifa v Maccabi Tel Aviv, W2 1.70: the model rates Tel Aviv far above the price (68–78% against 52%), a warning sign; a big home game for Haifa with no team news.",
     "Al Ittihad v Al Shabab W1 2.05: Ittihad without a win in three, Shabab won 5 of their last 6.",
-    "Athletic Club v Betis W1 1.90: model 62% but Athletic won only 3 of 8 at home; the record argues against it.",
-    "Trabzonspor v Kocaelispor W1 1.42: 7 of 7 home wins, but the model rates it 49–53% against a 64% price.",
-    "Chelsea v Aston Villa: model and price agree on every market; no edge either way and nothing clear in the record.",
-    "Manisa v Sarıyer, Mardin v Pendikspor, Celta B v Eldense: under 10 games with xG at the venue or coin-flip markets.",
-    "Benfica W2 1.10 and Al Hilal W2 1.08 straight: too short to help; Benfica played as win & over instead.",
-    "Mumbai City v Inter Kashi: Inter Kashi have 5 games with xG."
+    "Athletic Club v Betis W1 1.90: Athletic won only 3 of 8 at home.",
+    "Trabzonspor v Kocaelispor W1 1.42: the model rates it 49–53% against a 64% price.",
+    "Chelsea v Aston Villa, Manisa v Sarıyer, Mardin v Pendikspor, Celta B v Eldense, Mumbai City v Inter Kashi: nothing passes (coin-flip markets or thin data)."
    ]
   },
   {
@@ -400,7 +180,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -1086,7 +866,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -2081,7 +1861,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -2526,7 +2306,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -3420,7 +3200,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -4260,7 +4040,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -5244,7 +5024,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "lost",
@@ -5829,7 +5609,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "won",
@@ -6404,7 +6184,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
@@ -7745,7 +7525,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
@@ -8937,7 +8717,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
@@ -10124,7 +9904,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
@@ -10552,7 +10332,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
@@ -11251,7 +11031,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
@@ -11564,7 +11344,7 @@
    "mode": "open",
    "target": null,
    "variant": "open",
-   "label": "10x",
+   "label": "Main slip",
    "bookmaker": "Bet365",
    "timezone": "CET",
    "status": "lost",
