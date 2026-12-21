@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:49:35+00:00",
+ "generatedAt": "2026-12-21T09:29:54+00:00",
  "slips": [
   {
    "id": "2026-12-26-acca",
@@ -30,6 +30,7 @@
      "odds": 1.67,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "pending",
      "score": "",
      "points": [
@@ -120,6 +121,154 @@
    ]
   },
   {
+   "id": "2026-12-21-acca-4",
+   "date": "2026-12-21",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 1.53,
+   "hitProb": 63.4,
+   "impliedProb": 65.4,
+   "landing": 63.0,
+   "confidence": 49,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 18,
+     "max": 25,
+     "why": "14 priced matches in xG leagues."
+    },
+    {
+     "name": "Stats",
+     "score": 20,
+     "max": 30,
+     "why": "Both sides have xG for all 15 games; home/away splits rest on 8 and 7 games; saved data stops on 13 December."
+    },
+    {
+     "name": "Team news",
+     "score": 0,
+     "max": 20,
+     "why": "Nothing found for either side."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG source; prices from betexplorer only."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand, 21 hours before kick-off."
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "21:00",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.53,
+     "est": 63.0,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Chelsea at home score 2.4 and concede 1.6 a game; Villa away score 2.3 and concede 1.7. A goals-only figure gives 76%.",
+      "xG at these venues gives 72%; 11 of Chelsea's 15 games and 10 of Villa's 15 went over 2.5."
+     ],
+     "against": "xG over all games gives 63% and pulled to the Premier League rate 59%, both below break-even; no team news; the saved data is 8 days old; it does not beat the price, so over many bets it loses a little.",
+     "stats": {
+      "homeXg": 1.71,
+      "homeXga": 1.34,
+      "awayXg": 1.94,
+      "awayXga": 1.76,
+      "leagueHome": 1.55,
+      "leagueAway": 1.25,
+      "model": 72.0,
+      "modelOverall": 63.0,
+      "expHome": 1.8,
+      "expAway": 1.9
+     },
+     "record": [
+      {
+       "team": "Chelsea",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 19,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Aston Villa",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 16,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Chelsea",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 15,
+       "goalsFor": null,
+       "goalsAgainst": null
+      },
+      {
+       "team": "Aston Villa",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 10,
+       "of": 15,
+       "goalsFor": null,
+       "goalsAgainst": null
+      }
+     ],
+     "news": [
+      {
+       "team": "Chelsea",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Aston Villa",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "XG over all games gives 63% and pulled to the Premier League rate 59%, both below break-even",
+      "No team news",
+      "The saved data is 8 days old",
+      "It does not beat the price, so over many bets it loses a little"
+     ]
+    }
+   ],
+   "rejected": [
+    "Chelsea v Aston Villa, both teams score 1.50: both scored in only 8 of their 15 games at these venues, far below the 66.7% needed.",
+    "Maccabi Haifa v Maccabi Tel Aviv, over 2.5 1.44: every figure clears break-even, but only 8 of 14 games have xG for each side.",
+    "Maccabi Haifa v Maccabi Tel Aviv, Tel Aviv win 1.70: the model is 18–28 points above the fair price, the size of gap that means a data error; 8 games with xG.",
+    "Athletic v Betis, Athletic win 1.90: Athletic have won 3 of 8 at home; goals-based 42%.",
+    "Trabzonspor, Manisa, Al Ittihad, Craiova, Celta B, Famalicão v Porto (over 2.5 and both teams score): goals or xG at the venue well below break-even."
+   ]
+  },
+  {
    "id": "2026-12-20-acca-2",
    "date": "2026-12-20",
    "mode": "open",
@@ -148,6 +297,7 @@
      "odds": 1.9,
      "est": 50.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-3",
      "points": [
@@ -233,6 +383,7 @@
      "odds": 2.0,
      "est": 47.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "5-0",
      "points": [
@@ -318,6 +469,7 @@
      "odds": 1.38,
      "est": 69.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-2",
      "points": [
@@ -385,6 +537,7 @@
      "odds": 1.95,
      "est": 48.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-0",
      "points": [
@@ -502,6 +655,7 @@
      "odds": 2.75,
      "est": 34.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "4-0",
      "points": [
@@ -588,6 +742,7 @@
      "odds": 2.5,
      "est": 36.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-3",
      "points": [
@@ -654,6 +809,7 @@
      "odds": 1.95,
      "est": 48.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "5-0",
      "points": [
@@ -738,6 +894,7 @@
      "odds": 3.4,
      "est": 27.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-2",
      "points": [
@@ -834,6 +991,7 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-6",
      "points": [
@@ -927,6 +1085,7 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-3",
      "points": [
@@ -1012,6 +1171,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -1099,6 +1259,7 @@
      "odds": 1.5,
      "est": 63.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -1186,6 +1347,7 @@
      "odds": 1.53,
      "est": 61.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -1272,6 +1434,7 @@
      "odds": 1.53,
      "est": 61.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-5",
      "points": [
@@ -1358,6 +1521,7 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-1",
      "points": [
@@ -1483,6 +1647,7 @@
      "odds": 2.1,
      "est": 45.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-0",
      "points": [
@@ -1592,6 +1757,7 @@
      "odds": 4.0,
      "est": 23.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-0",
      "points": [
@@ -1660,6 +1826,7 @@
      "odds": 3.25,
      "est": 29.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-6",
      "points": [
@@ -1733,6 +1900,7 @@
      "odds": 3.6,
      "est": 26.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -1829,6 +1997,7 @@
      "odds": 1.45,
      "est": 64.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "0-3",
      "points": [
@@ -1905,6 +2074,7 @@
      "odds": 1.53,
      "est": 61.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-2",
      "points": [
@@ -1973,6 +2143,7 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -2040,6 +2211,7 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "4-2",
      "points": [
@@ -2107,6 +2279,7 @@
      "odds": 1.62,
      "est": 55.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-2",
      "points": [
@@ -2175,6 +2348,7 @@
      "odds": 1.67,
      "est": 56.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "4-0",
      "points": [
@@ -2274,6 +2448,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -2361,6 +2536,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-6",
      "points": [
@@ -2448,6 +2624,7 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-2",
      "points": [
@@ -2534,6 +2711,7 @@
      "odds": 1.55,
      "est": 59.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -2611,6 +2789,7 @@
      "odds": 1.57,
      "est": 59.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -2708,6 +2887,7 @@
      "odds": 1.7,
      "est": 55.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-4",
      "points": [
@@ -2844,6 +3024,7 @@
      "odds": 2.2,
      "est": 42.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -2912,6 +3093,7 @@
      "odds": 3.1,
      "est": 29.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -2998,6 +3180,7 @@
      "odds": 2.35,
      "est": 39.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -3065,6 +3248,7 @@
      "odds": 2.5,
      "est": 37.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-6",
      "points": [
@@ -3168,6 +3352,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-3",
      "points": [
@@ -3236,6 +3421,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -3323,6 +3509,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "0-4",
      "points": [
@@ -3391,6 +3578,7 @@
      "odds": 1.53,
      "est": 60.0,
      "valueLeg": false,
+     "kind": null,
      "result": "void",
      "score": "",
      "points": [
@@ -3469,6 +3657,7 @@
      "odds": 1.6,
      "est": 59.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-3",
      "points": [
@@ -3537,6 +3726,7 @@
      "odds": 1.62,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -3664,6 +3854,7 @@
      "odds": 2.1,
      "est": 44.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -3750,6 +3941,7 @@
      "odds": 2.25,
      "est": 42.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-2",
      "points": [
@@ -3836,6 +4028,7 @@
      "odds": 3.7,
      "est": 24.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-0",
      "points": [
@@ -3904,6 +4097,7 @@
      "odds": 1.95,
      "est": 48.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-2",
      "points": [
@@ -4008,6 +4202,7 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "0-3",
      "points": [
@@ -4087,6 +4282,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -4156,6 +4352,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "0-4",
      "points": [
@@ -4223,6 +4420,7 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "6-5",
      "points": [
@@ -4301,6 +4499,7 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-1",
      "points": [
@@ -4368,6 +4567,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-1",
      "points": [
@@ -4450,6 +4650,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -4551,6 +4752,7 @@
      "odds": 3.1,
      "est": 31.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "6-5",
      "points": [
@@ -4634,6 +4836,7 @@
      "odds": 2.05,
      "est": 45.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-2",
      "points": [
@@ -4725,6 +4928,7 @@
      "odds": 2.75,
      "est": 34.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-1",
      "points": [
@@ -4808,6 +5012,7 @@
      "odds": 2.2,
      "est": 41.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -4885,6 +5090,7 @@
      "odds": 2.0,
      "est": 47.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "5-0",
      "points": [
@@ -4992,6 +5198,7 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "4-1",
      "points": [
@@ -5087,6 +5294,7 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-1",
      "points": [
@@ -5164,6 +5372,7 @@
      "odds": 1.4,
      "est": 68.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-2",
      "points": [
@@ -5239,6 +5448,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "4-0",
      "points": [
@@ -5306,6 +5516,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-0",
      "points": [
@@ -5394,6 +5605,7 @@
      "odds": 1.4,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -5472,6 +5684,7 @@
      "odds": 1.44,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -5608,6 +5821,7 @@
      "odds": 1.27,
      "est": 72.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-1",
      "points": [
@@ -5694,6 +5908,7 @@
      "odds": 1.33,
      "est": 72.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "4-1",
      "points": [
@@ -5779,6 +5994,7 @@
      "odds": 1.36,
      "est": 70.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "6-2",
      "points": [
@@ -5864,6 +6080,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-2",
      "points": [
@@ -5951,6 +6168,7 @@
      "odds": 1.4,
      "est": 67.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-2",
      "points": [
@@ -6037,6 +6255,7 @@
      "odds": 1.44,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-0",
      "points": [
@@ -6183,6 +6402,7 @@
      "odds": 1.42,
      "est": 71.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-0",
      "points": [
@@ -6313,6 +6533,7 @@
      "odds": 2.6,
      "est": 42.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-4",
      "points": [
@@ -6512,6 +6733,7 @@
      "odds": 1.42,
      "est": 71.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-0",
      "points": [
@@ -6642,6 +6864,7 @@
      "odds": 2.6,
      "est": 42.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-4",
      "points": [
@@ -6777,6 +7000,7 @@
      "odds": 1.62,
      "est": 64.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -6865,6 +7089,7 @@
      "odds": 1.73,
      "est": 60.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-1",
      "points": [
@@ -7018,6 +7243,7 @@
      "odds": 1.42,
      "est": 71.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-0",
      "points": [
@@ -7148,6 +7374,7 @@
      "odds": 2.6,
      "est": 42.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-4",
      "points": [
@@ -7283,6 +7510,7 @@
      "odds": 3.7,
      "est": 30.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-3",
      "points": [
@@ -7372,6 +7600,7 @@
      "odds": 1.62,
      "est": 64.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-0",
      "points": [
@@ -7524,6 +7753,7 @@
      "odds": 1.67,
      "est": 65.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -7656,6 +7886,7 @@
      "odds": 1.95,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -7812,6 +8043,7 @@
      "odds": 2.3,
      "est": 47.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -7951,6 +8183,7 @@
      "odds": 1.95,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -8040,6 +8273,7 @@
      "odds": 2.1,
      "est": 51.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-0",
      "points": [
@@ -8205,6 +8439,7 @@
      "odds": 2.3,
      "est": 47.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -8344,6 +8579,7 @@
      "odds": 1.95,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "0-2",
      "points": [
@@ -8433,6 +8669,7 @@
      "odds": 2.0,
      "est": 53.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-0",
      "points": [
@@ -8551,6 +8788,7 @@
      "odds": 2.1,
      "est": 51.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-0",
      "points": [
@@ -8716,6 +8954,7 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-4",
      "points": [
@@ -8798,6 +9037,7 @@
      "odds": 1.62,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -8983,6 +9223,7 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-4",
      "points": [
@@ -9065,6 +9306,7 @@
      "odds": 1.62,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -9187,6 +9429,7 @@
      "odds": 3.0,
      "est": 37.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "0-2",
      "points": [
@@ -9374,6 +9617,7 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-4",
      "points": [
@@ -9456,6 +9700,7 @@
      "odds": 1.62,
      "est": 66.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -9578,6 +9823,7 @@
      "odds": 3.0,
      "est": 37.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "0-2",
      "points": [
@@ -9699,6 +9945,7 @@
      "odds": 2.0,
      "est": 50.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "1-2",
      "points": [
@@ -9903,6 +10150,7 @@
      "odds": 1.65,
      "est": 62.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-2",
      "points": [
@@ -9972,6 +10220,7 @@
      "odds": 1.75,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -10077,6 +10326,7 @@
      "odds": 1.8,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-1",
      "points": [
@@ -10164,6 +10414,7 @@
      "odds": 1.73,
      "est": 60.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -10300,6 +10551,7 @@
      "odds": 1.95,
      "est": 55.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-2",
      "points": [
@@ -10407,6 +10659,7 @@
      "odds": 1.95,
      "est": 52.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-2",
      "points": [
@@ -10516,6 +10769,7 @@
      "odds": 1.95,
      "est": 55.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-2",
      "points": [
@@ -10621,6 +10875,7 @@
      "odds": 1.95,
      "est": 52.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-2",
      "points": [
@@ -10697,6 +10952,7 @@
      "odds": 1.69,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "2-0",
      "points": [
@@ -10796,6 +11052,7 @@
      "odds": 1.67,
      "est": 58.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-3",
      "points": [
@@ -10897,6 +11154,7 @@
      "odds": 1.96,
      "est": 50.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -10999,6 +11257,7 @@
      "odds": 1.75,
      "est": 59.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-2",
      "points": [
@@ -11087,6 +11346,7 @@
      "odds": 2.05,
      "est": 53.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -11205,6 +11465,7 @@
      "odds": 2.1,
      "est": 49.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "3-3",
      "points": [
@@ -11343,6 +11604,7 @@
      "odds": 1.5,
      "est": 68.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
@@ -11441,6 +11703,7 @@
      "odds": 1.44,
      "est": 71.0,
      "valueLeg": false,
+     "kind": null,
      "result": "won",
      "score": "3-1",
      "points": [
@@ -11510,6 +11773,7 @@
      "odds": 1.8,
      "est": 57.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "2-0",
      "points": [
@@ -11596,6 +11860,7 @@
      "odds": 1.91,
      "est": 53.0,
      "valueLeg": false,
+     "kind": null,
      "result": "lost",
      "score": "1-1",
      "points": [
