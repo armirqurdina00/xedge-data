@@ -1,8 +1,304 @@
 {
- "generatedAt": "2026-12-21T09:29:54+00:00",
+ "generatedAt": "2026-12-24T11:35:52+00:00",
  "slips": [
   {
-   "id": "2026-12-26-acca",
+   "id": "2026-12-27-acca-2",
+   "date": "2026-12-27",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 3.09,
+   "hitProb": 28.5,
+   "impliedProb": 32.4,
+   "landing": 32.0,
+   "confidence": 65,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 18,
+     "max": 25,
+     "why": "15 priced matches, 13 with current xG."
+    },
+    {
+     "name": "Stats",
+     "score": 30,
+     "max": 30,
+     "why": "18 games with xG a side, 8–9 at the venue; data runs to 20 December."
+    },
+    {
+     "name": "Team news",
+     "score": 6,
+     "max": 20,
+     "why": "Absences found for Modena, Palermo and Hibernian; nothing current for Hearts."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only; no sharp price for the Hearts leg."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand, three days before kick-off."
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "12:30",
+     "home": "Modena",
+     "away": "Palermo",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.85,
+     "est": 54.0,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Goals-based figure 59%. Palermo have scored in all 18 games and won 5-0 last time out; Modena score 2.0 a game at home.",
+      "Palermo are missing two defenders and goalkeeper Joronen; main striker Pohjanpalo is in the probable lineup."
+     ],
+     "against": "Modena concede only 0.6 a game at home; their last three games had 1, 1 and 2 goals; xG over all games is 52%, 2 points under break-even; the price has drifted from 1.80 to 1.85 since 21 December.",
+     "stats": {
+      "homeXg": 1.85,
+      "homeXga": 0.8,
+      "awayXg": 1.72,
+      "awayXga": 1.63,
+      "leagueHome": 1.5,
+      "leagueAway": 1.19,
+      "model": 60.0,
+      "modelOverall": 52.0,
+      "expHome": 1.96,
+      "expAway": 1.14
+     },
+     "record": [
+      {
+       "team": "Modena",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 18,
+       "goalsAgainst": 5
+      },
+      {
+       "team": "Palermo",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 18,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Modena",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 18,
+       "goalsFor": 32,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Palermo",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 13,
+       "of": 18,
+       "goalsFor": 43,
+       "goalsAgainst": 21
+      }
+     ],
+     "news": [
+      {
+       "team": "Modena",
+       "player": "Sersanti",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Modena",
+       "player": "Manquant",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Modena",
+       "player": "Stenio",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Modena",
+       "player": "Caso",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Palermo",
+       "player": "Joronen",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Palermo",
+       "player": "Bani",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Palermo",
+       "player": "Pierozzi",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Palermo",
+       "player": "Mazzitelli",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Palermo",
+       "player": "Magnani",
+       "role": "defender",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Modena concede only 0.6 a game at home",
+      "Their last three games had 1, 1 and 2 goals",
+      "XG over all games is 52%, 2 points under break-even",
+      "The price has drifted from 1.80 to 1.85 since 21 December"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "13:00",
+     "home": "Hearts",
+     "away": "Hibernian",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.67,
+     "est": 59.0,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Goals-based figure 65.5%. Hearts have scored in all 18 games; both teams scored in 25 of the two sides' 36 games.",
+      "Hibernian scored in 6 of 8 away and conceded in 7 of 8."
+     ],
+     "against": "the fair price is 4 points under break-even and there is no sharp price to check it; Hearts won their last three home games 3-1, 4-1 and 3-0; nothing current on Hearts' injuries; Hibernian have been without striker Lowe for weeks, which their recent results already reflect.",
+     "stats": {
+      "homeXg": 2.21,
+      "homeXga": 1.11,
+      "awayXg": 1.56,
+      "awayXga": 1.42,
+      "leagueHome": 1.57,
+      "leagueAway": 1.55,
+      "model": 58.0,
+      "modelOverall": 59.0,
+      "expHome": 1.86,
+      "expAway": 1.16
+     },
+     "record": [
+      {
+       "team": "Hearts",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 27,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Hibernian",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 8,
+       "goalsFor": 12,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Hearts",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 12,
+       "of": 18,
+       "goalsFor": 50,
+       "goalsAgainst": 28
+      },
+      {
+       "team": "Hibernian",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 13,
+       "of": 18,
+       "goalsFor": 22,
+       "goalsAgainst": 30
+      }
+     ],
+     "news": [
+      {
+       "team": "Hearts",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Hibernian",
+       "player": "Lowe",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Hibernian",
+       "player": "Megwa",
+       "role": "right-back",
+       "status": "out"
+      },
+      {
+       "team": "Hibernian",
+       "player": "Passlack",
+       "role": "defender",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "The fair price is 4 points under break-even and there is no sharp price to check it",
+      "Hearts won their last three home games 3-1, 4-1 and 3-0",
+      "Nothing current on Hearts' injuries",
+      "Hibernian have been without striker Lowe for weeks, which their recent results already reflect"
+     ]
+    }
+   ],
+   "rejected": [
+    "Arezzo v Vicenza, both teams score 1.95: the figures still scrape through, but both attacks are weak. Arezzo failed to score in 3 of 8 at home, Vicenza are down to 1.01 xG a game and have six players out plus one suspended.",
+    "Crystal Palace v Arsenal, both teams score 1.75: solid on the numbers, but Palace strikers Mateta and Strand Larsen are both out.",
+    "Manchester United v Nottingham Forest, both teams score 1.57 and over 2.5 1.62: xG says 77–80% but the results do not follow: both scored in 19 of their 32 games and 17 went over. Forest have 17 goals from about 27 xG.",
+    "Anderlecht v St. Truiden, Anderlecht win 1.90: passes on the stats, but the model is 10 points above the fair price, a warning sign, and St. Truiden's recent xG is strong (2.26 for, 1.08 against).",
+    "Hearts v Hibernian, over 2.5 1.57: xG 58–59% against 63.7% needed.",
+    "Gent v Antwerp, over 2.5 1.80 and Gent win 1.67: venue xG 50% and 49%, well short.",
+    "Sampdoria v Verona, both teams score 1.80: goals-based 51.7% against 55.6% needed.",
+    "Coventry v Chelsea, Cesena v Pisa, Genk v Lommel, Mechelen v Waregem, Santa Clara v Estrela (wins, over 2.5 and both teams score where priced 1.40–2.00): goals or xG well below break-even.",
+    "Melbourne City v Auckland, Adelaide v Central Coast: no current xG data.",
+    "Combo markets were not checked: their prices came from the API."
+   ]
+  },
+  {
+   "id": "2026-12-26-acca-3",
    "date": "2026-12-26",
    "mode": "open",
    "target": null,
@@ -12,11 +308,42 @@
    "timezone": "",
    "status": "pending",
    "totalOdds": 1.67,
-   "hitProb": 56.8,
+   "hitProb": 57.6,
    "impliedProb": 59.9,
    "landing": 62.0,
-   "confidence": 43,
-   "confidenceParts": [],
+   "confidence": 71,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 18,
+     "max": 25,
+     "why": "16 priced matches, 15 with current xG."
+    },
+    {
+     "name": "Stats",
+     "score": 30,
+     "max": 30,
+     "why": "22 games with xG a side, 11 at the venue; data runs to 19 December."
+    },
+    {
+     "name": "Team news",
+     "score": 12,
+     "max": 20,
+     "why": "Probable lineups and absences from one preview dated 23 December."
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only."
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand, two days before kick-off."
+    }
+   ],
    "whyTotal": "",
    "pricesNote": "",
    "legs": [
@@ -28,27 +355,28 @@
      "competition": "",
      "market": "O2.5",
      "odds": 1.67,
-     "est": 57.0,
+     "est": 62.0,
      "valueLeg": false,
-     "kind": null,
+     "kind": "value",
      "result": "pending",
      "score": "",
      "points": [
-      "Both defences leak: Bolton concede 2.0 a game at home (1.77 xGA), Burnley 2.2 away (2.16 xGA); each side scores about 1.5 at these venues.",
-      "Every figure clears break-even: xG 79% venue and 70% overall (68% and 63% after the pull to the league's 57%), goals-based 70%, venue counts 13 of 20 over."
+      "Burnley have conceded 43 in 22, the most in the division; Bolton have conceded 40.",
+      "Goals-based figure 67%. Bolton scored in 10 of 11 at home, Burnley in 10 of 11 away.",
+      "Burnley drew 3-3 last time out and Bolton lost 3-2."
      ],
-     "against": "no team news; the saved Championship data misses the last 3–4 games; the price was read six days early and may shorten.",
+     "against": "the price itself is 2 points short of break-even, so the leg relies on the stats; Bolton's last home game finished 1-0; Burnley create only 1.26 xG a game overall.",
      "stats": {
-      "homeXg": 1.56,
-      "homeXga": 1.77,
-      "awayXg": 1.54,
-      "awayXga": 2.16,
+      "homeXg": 1.41,
+      "homeXga": 1.65,
+      "awayXg": 1.37,
+      "awayXga": 2.14,
       "leagueHome": 1.6,
       "leagueAway": 1.24,
-      "model": 79.0,
-      "modelOverall": 70.0,
-      "expHome": 2.09,
-      "expAway": 2.08
+      "model": 70.0,
+      "modelOverall": 66.0,
+      "expHome": 1.9,
+      "expAway": 1.74
      },
      "record": [
       {
@@ -56,68 +384,84 @@
        "games": "home",
        "market": "O2.5",
        "hits": 7,
-       "of": 10,
-       "goalsFor": 14,
+       "of": 11,
+       "goalsFor": 15,
        "goalsAgainst": 20
       },
       {
        "team": "Burnley",
        "games": "away",
        "market": "O2.5",
-       "hits": 6,
-       "of": 10,
+       "hits": 7,
+       "of": 11,
        "goalsFor": 16,
-       "goalsAgainst": 22
+       "goalsAgainst": 25
       },
       {
        "team": "Bolton",
        "games": "all",
        "market": "O2.5",
-       "hits": 14,
-       "of": 20,
-       "goalsFor": 31,
-       "goalsAgainst": 37
+       "hits": 15,
+       "of": 22,
+       "goalsFor": 34,
+       "goalsAgainst": 40
       },
       {
        "team": "Burnley",
        "games": "all",
        "market": "O2.5",
-       "hits": 11,
-       "of": 20,
-       "goalsFor": 27,
-       "goalsAgainst": 37
+       "hits": 13,
+       "of": 22,
+       "goalsFor": 30,
+       "goalsAgainst": 43
       }
      ],
      "news": [
       {
        "team": "Bolton",
-       "player": "",
-       "role": "",
-       "status": "nothing verified"
+       "player": "Larrazabal",
+       "role": "wide player",
+       "status": "suspended"
       },
       {
        "team": "Burnley",
-       "player": "",
+       "player": "Hatate",
        "role": "",
-       "status": "nothing verified"
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "Ekdal",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Burnley",
+       "player": "Amdouni",
+       "role": "winger",
+       "status": "out"
       }
      ],
      "risks": [
-      "No team news",
-      "The saved Championship data misses the last 3–4 games",
-      "The price was read six days early and may shorten"
+      "The price itself is 2 points short of break-even, so the leg relies on the stats",
+      "Bolton's last home game finished 1-0",
+      "Burnley create only 1.26 xG a game overall"
      ]
     }
    ],
    "rejected": [
-    "Bolton v Burnley BTTS 1.57: data backs it (both sides' venue games 8 of 10), but landing about 64% barely reaches break-even (63.7%); over 2.5 clears it more clearly.",
-    "Everton v Sunderland BTTS 1.95 and O2.5 2.10: xG and goals clear break-even, but both sides' overall records sit below it (both teams scored in 14 of 30, over 2.5 in 12 of 30).",
-    "Barnet v Colchester W1 1.53 and O2.5 1.67: goals-based figures (61%, 55%) sit below break-even (65%, 60%).",
-    "Celtic v Motherwell BTTS 1.75: the overall xG run (55%) sits below break-even (57%).",
-    "Aston Villa v Leeds W2 3.00: Leeds won only 2 of 8 away.",
-    "Newcastle v Manchester City W2 1.85: xG venue 62% but overall 52% and goals 46%, below break-even 54%.",
-    "Kilmarnock v Rangers W2 1.38 and O2.5 1.36, Celtic W1 1.22: under the 1.40 floor.",
-    "Hull v Liverpool, Blackburn v Birmingham, Bradford v Stockport: xG and goals disagree, or everything sits below break-even."
+    "Everton v Sunderland, both teams score 1.95: the stats still pass (xG 58%, goals-based 54%), but Sunderland are without striker Brobbey, Xhaka and Talbi, with Isidor and Le Fée doubtful. They average only 0.9 goals a game.",
+    "Bolton v Burnley, both teams score 1.53: landing about 65% against 65.4% needed; over 2.5 is the better leg and only one is allowed per match.",
+    "RAAL La Louvière v Beveren, over 2.5 1.80: pulled model 64.5% is 11 points above the fair price, a warning sign; Beveren have scored in only 2 of 7 away games.",
+    "Kilmarnock v Rangers, both teams score 1.70: fair 53.4% is more than 5 points under the 58.8% needed; landing about 55.5%, just past the 3-point limit; no current team news.",
+    "Kilmarnock v Rangers, over 2.5 1.44: goals-based 62.5% against 69.4% needed.",
+    "Avellino v Juve Stabia, Avellino win 1.79: only 7 wins in 18 games; fair 50.5% against 55.9% needed.",
+    "Leuven v Westerlo, over 2.5 1.53: goals-based 60.8% against 65.4% needed.",
+    "Barnet v Colchester, Barnet win 1.53: goals-based 60.7% against 65.4% needed.",
+    "Celtic v Motherwell, both teams score 1.80: xG over all games 49% against 55.6% needed.",
+    "Aston Villa v Leeds, Blackburn v Birmingham, Bradford v Stockport, Club Brugge v Charleroi, Kortrijk v Cercle, Hull v Liverpool, Newcastle v Man City (wins, over 2.5 and both teams score where priced 1.40–2.00): goals or xG well below break-even.",
+    "WS Wanderers v Newcastle Jets: no current xG data.",
+    "Combo markets were not checked: their prices came from the API."
    ]
   },
   {
