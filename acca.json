@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T11:35:52+00:00",
+ "generatedAt": "2026-12-24T11:41:58+00:00",
  "slips": [
   {
-   "id": "2026-12-27-acca-2",
+   "id": "2026-12-27-acca-3",
    "date": "2026-12-27",
    "mode": "open",
    "target": null,
@@ -11,41 +11,41 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 3.09,
-   "hitProb": 28.5,
-   "impliedProb": 32.4,
-   "landing": 32.0,
-   "confidence": 65,
+   "totalOdds": 11.45,
+   "hitProb": 6.9,
+   "impliedProb": 8.7,
+   "landing": 8.0,
+   "confidence": 60,
    "confidenceParts": [
     {
      "name": "Choice of games",
      "score": 18,
      "max": 25,
-     "why": "15 priced matches, 13 with current xG."
+     "why": "15 priced matches, 13 with current xG"
     },
     {
      "name": "Stats",
-     "score": 30,
+     "score": 25,
      "max": 30,
-     "why": "18 games with xG a side, 8–9 at the venue; data runs to 20 December."
+     "why": "15–18 games with xG a side; the Anderlecht leg rests on 7 games at the venue"
     },
     {
      "name": "Team news",
      "score": 6,
      "max": 20,
-     "why": "Absences found for Modena, Palermo and Hibernian; nothing current for Hearts."
+     "why": "Absences found for Modena, Palermo, Hibernian, Arezzo and Vicenza; nothing for Hearts or the Anderlecht game"
     },
     {
      "name": "Sources",
      "score": 8,
      "max": 15,
-     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only; no sharp price for the Hearts leg."
+     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only; no sharp price for two legs"
     },
     {
      "name": "Prices",
      "score": 3,
      "max": 10,
-     "why": "Read second-hand, three days before kick-off."
+     "why": "Read second-hand, three days before kick-off"
     }
    ],
    "whyTotal": "",
@@ -282,23 +282,219 @@
       "Nothing current on Hearts' injuries",
       "Hibernian have been without striker Lowe for weeks, which their recent results already reflect"
      ]
+    },
+    {
+     "n": "3",
+     "kickoff": "13:30",
+     "home": "Anderlecht",
+     "away": "St. Truiden",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.9,
+     "est": 51.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Anderlecht have won 6 of 7 at home, conceding 2 goals; St. Truiden have won 1 of 7 away.",
+      "xG gives 66% at the venue and 56% overall; goals-based figure 58%."
+     ],
+     "against": "the model is 10 points above the fair price, which is a warning sign; St. Truiden's last six are strong on xG (2.26 for, 1.08 against); no team news; 7 games a side at the venue.",
+     "stats": {
+      "homeXg": 2.24,
+      "homeXga": 0.67,
+      "awayXg": 1.78,
+      "awayXga": 1.63,
+      "leagueHome": 1.83,
+      "leagueAway": 1.39,
+      "model": 66.0,
+      "modelOverall": 56.0,
+      "expHome": 2.16,
+      "expAway": 0.89
+     },
+     "record": [
+      {
+       "team": "Anderlecht",
+       "games": "home",
+       "market": "W1",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": 14,
+       "goalsAgainst": 2
+      },
+      {
+       "team": "St. Truiden",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 7,
+       "goalsFor": 16,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Anderlecht",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 15,
+       "goalsFor": 21,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "St. Truiden",
+       "games": "all",
+       "market": "W2",
+       "hits": 4,
+       "of": 15,
+       "goalsFor": 34,
+       "goalsAgainst": 30
+      }
+     ],
+     "news": [
+      {
+       "team": "Anderlecht",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "St. Truiden",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The model is 10 points above the fair price, which is a warning sign",
+      "St",
+      "Truiden's last six are strong on xG (2.26 for, 1.08 against)",
+      "No team news",
+      "7 games a side at the venue"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "15:00",
+     "home": "Arezzo",
+     "away": "Vicenza",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.95,
+     "est": 50.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Both teams scored in 7 of Vicenza's 9 away games; they scored in 8 of 9 and conceded in 8 of 9.",
+      "Goals-based figure 57%; xG 55% at the venue and 51% overall."
+     ],
+     "against": "both attacks are modest (about 1.0 xG a game each); Arezzo failed to score in 3 of 8 at home; Vicenza have seven players missing; no sharp price.",
+     "stats": {
+      "homeXg": 1.16,
+      "homeXga": 1.33,
+      "awayXg": 1.15,
+      "awayXga": 1.89,
+      "leagueHome": 1.5,
+      "leagueAway": 1.19,
+      "model": 55.0,
+      "modelOverall": 51.0,
+      "expHome": 1.42,
+      "expAway": 1.26
+     },
+     "record": [
+      {
+       "team": "Arezzo",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 7,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Vicenza",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 7,
+       "of": 9,
+       "goalsFor": 12,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Arezzo",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 8,
+       "of": 18,
+       "goalsFor": 15,
+       "goalsAgainst": 29
+      },
+      {
+       "team": "Vicenza",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 13,
+       "of": 18,
+       "goalsFor": 20,
+       "goalsAgainst": 36
+      }
+     ],
+     "news": [
+      {
+       "team": "Arezzo",
+       "player": "Chierico",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Arezzo",
+       "player": "Ferrari",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Arezzo",
+       "player": "Iaccarino",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Vicenza",
+       "player": "Valoti",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Vicenza",
+       "player": "6 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Both attacks are modest (about 1.0 xG a game each)",
+      "Arezzo failed to score in 3 of 8 at home",
+      "Vicenza have seven players missing",
+      "No sharp price"
+     ]
     }
    ],
    "rejected": [
-    "Arezzo v Vicenza, both teams score 1.95: the figures still scrape through, but both attacks are weak. Arezzo failed to score in 3 of 8 at home, Vicenza are down to 1.01 xG a game and have six players out plus one suspended.",
     "Crystal Palace v Arsenal, both teams score 1.75: solid on the numbers, but Palace strikers Mateta and Strand Larsen are both out.",
-    "Manchester United v Nottingham Forest, both teams score 1.57 and over 2.5 1.62: xG says 77–80% but the results do not follow: both scored in 19 of their 32 games and 17 went over. Forest have 17 goals from about 27 xG.",
-    "Anderlecht v St. Truiden, Anderlecht win 1.90: passes on the stats, but the model is 10 points above the fair price, a warning sign, and St. Truiden's recent xG is strong (2.26 for, 1.08 against).",
     "Hearts v Hibernian, over 2.5 1.57: xG 58–59% against 63.7% needed.",
-    "Gent v Antwerp, over 2.5 1.80 and Gent win 1.67: venue xG 50% and 49%, well short.",
+    "Gent v Antwerp, Gent win 1.67: xG at the venue 49% against 59.9% needed.",
     "Sampdoria v Verona, both teams score 1.80: goals-based 51.7% against 55.6% needed.",
     "Coventry v Chelsea, Cesena v Pisa, Genk v Lommel, Mechelen v Waregem, Santa Clara v Estrela (wins, over 2.5 and both teams score where priced 1.40–2.00): goals or xG well below break-even.",
     "Melbourne City v Auckland, Adelaide v Central Coast: no current xG data.",
-    "Combo markets were not checked: their prices came from the API."
+    "Combo markets were not checked: their prices came from the API.",
+    "Manchester United v Nottingham Forest, both teams score 1.57: close enough on the numbers, but with Anderlecht it stops at 9.22 and with Arezzo at 9.46; the chosen pair reaches 10x with no fifth leg. Forest have 17 goals from about 27 xG.",
+    "Gent v Antwerp, over 2.5 1.80: also a close leg (landing about 54% against 55.6% needed), but not needed to reach 10x."
    ]
   },
   {
-   "id": "2026-12-26-acca-3",
+   "id": "2026-12-26-acca-4",
    "date": "2026-12-26",
    "mode": "open",
    "target": null,
@@ -307,41 +503,41 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 1.67,
-   "hitProb": 57.6,
-   "impliedProb": 59.9,
-   "landing": 62.0,
-   "confidence": 71,
+   "totalOdds": 12.67,
+   "hitProb": 6.2,
+   "impliedProb": 7.9,
+   "landing": 7.0,
+   "confidence": 60,
    "confidenceParts": [
     {
      "name": "Choice of games",
      "score": 18,
      "max": 25,
-     "why": "16 priced matches, 15 with current xG."
+     "why": "16 priced matches, 15 with current xG"
     },
     {
      "name": "Stats",
-     "score": 30,
+     "score": 25,
      "max": 30,
-     "why": "22 games with xG a side, 11 at the venue; data runs to 19 December."
+     "why": "15–22 games with xG a side; the two Belgian legs rest on 7 games at the venue"
     },
     {
      "name": "Team news",
-     "score": 12,
+     "score": 6,
      "max": 20,
-     "why": "Probable lineups and absences from one preview dated 23 December."
+     "why": "Good for Bolton v Burnley and Barnet v Colchester; little or nothing for the other three"
     },
     {
      "name": "Sources",
      "score": 8,
      "max": 15,
-     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only."
+     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only"
     },
     {
      "name": "Prices",
      "score": 3,
      "max": 10,
-     "why": "Read second-hand, two days before kick-off."
+     "why": "Read second-hand, two days before kick-off"
     }
    ],
    "whyTotal": "",
@@ -447,21 +643,395 @@
       "Bolton's last home game finished 1-0",
       "Burnley create only 1.26 xG a game overall"
      ]
+    },
+    {
+     "n": "2",
+     "kickoff": "16:00",
+     "home": "Barnet",
+     "away": "Colchester",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.53,
+     "est": 62.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Barnet are top of the league and have won 7 of 10 at home; Colchester have not won in 10 away games.",
+      "xG gives 68% at the venue and 64% overall; Colchester create only 0.85 xG a game away."
+     ],
+     "against": "the goals-based figure is 60.7%, nearly 5 points under break-even; leading scorer Tshimanga has been out for almost two months and is not expected to start, though recent results already reflect that; the bench is thin.",
+     "stats": {
+      "homeXg": 1.82,
+      "homeXga": 1.12,
+      "awayXg": 0.85,
+      "awayXga": 1.77,
+      "leagueHome": 1.57,
+      "leagueAway": 1.13,
+      "model": 68.0,
+      "modelOverall": 64.0,
+      "expHome": 2.18,
+      "expAway": 0.84
+     },
+     "record": [
+      {
+       "team": "Barnet",
+       "games": "home",
+       "market": "W1",
+       "hits": 7,
+       "of": 10,
+       "goalsFor": 21,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Colchester",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 10,
+       "goalsFor": 8,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Barnet",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 19,
+       "goalsFor": 36,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "Colchester",
+       "games": "all",
+       "market": "W2",
+       "hits": 5,
+       "of": 20,
+       "goalsFor": 20,
+       "goalsAgainst": 27
+      }
+     ],
+     "news": [
+      {
+       "team": "Barnet",
+       "player": "Tshimanga",
+       "role": "striker",
+       "status": "doubtful"
+      },
+      {
+       "team": "Barnet",
+       "player": "Tavares",
+       "role": "",
+       "status": "out until 2027"
+      },
+      {
+       "team": "Barnet",
+       "player": "Comley",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Colchester",
+       "player": "Jay Williams",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Colchester",
+       "player": "Kuffour",
+       "role": "",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "The goals-based figure is 60.7%, nearly 5 points under break-even",
+      "Leading scorer Tshimanga has been out for almost two months and is not expected to start, though recent results already reflect that",
+      "The bench is thin"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "17:15",
+     "home": "Avellino",
+     "away": "Juve Stabia",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.8,
+     "est": 53.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Avellino's home games average 3.3 goals and they score 2.2 a game there; goals-based figure 59%.",
+      "Avellino's home xG over the last six is 2.38 a game."
+     ],
+     "against": "only 17 of the two sides' 36 games went over 2.5; xG over all games is 52%; no reliable team news.",
+     "stats": {
+      "homeXg": 2.03,
+      "homeXga": 1.04,
+      "awayXg": 1.2,
+      "awayXga": 1.56,
+      "leagueHome": 1.5,
+      "leagueAway": 1.19,
+      "model": 60.0,
+      "modelOverall": 52.0,
+      "expHome": 2.06,
+      "expAway": 1.03
+     },
+     "record": [
+      {
+       "team": "Avellino",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 20,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Juve Stabia",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 9,
+       "goalsFor": 11,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Avellino",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 18,
+       "goalsFor": 28,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Juve Stabia",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 10,
+       "of": 18,
+       "goalsFor": 22,
+       "goalsAgainst": 26
+      }
+     ],
+     "news": [
+      {
+       "team": "Avellino",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Juve Stabia",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Only 17 of the two sides' 36 games went over 2.5",
+      "XG over all games is 52%",
+      "No reliable team news"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:15",
+     "home": "Leuven",
+     "away": "Westerlo",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.53,
+     "est": 62.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "12 of Westerlo's 15 games went over 2.5, and their games average 4.5 goals.",
+      "xG gives 64% at the venue and 67% overall, both around break-even."
+     ],
+     "against": "the goals-based figure at these venues is 60.8%, nearly 5 points short; Leuven score only 1.1 a game; 7 games a side at the venue; no team news.",
+     "stats": {
+      "homeXg": 1.7,
+      "homeXga": 1.38,
+      "awayXg": 1.18,
+      "awayXga": 2.06,
+      "leagueHome": 1.83,
+      "leagueAway": 1.39,
+      "model": 64.0,
+      "modelOverall": 67.0,
+      "expHome": 2.07,
+      "expAway": 1.22
+     },
+     "record": [
+      {
+       "team": "Leuven",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Westerlo",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Leuven",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 15,
+       "goalsFor": 16,
+       "goalsAgainst": 21
+      },
+      {
+       "team": "Westerlo",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 12,
+       "of": 15,
+       "goalsFor": 30,
+       "goalsAgainst": 37
+      }
+     ],
+     "news": [
+      {
+       "team": "Leuven",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Westerlo",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The goals-based figure at these venues is 60.8%, nearly 5 points short",
+      "Leuven score only 1.1 a game",
+      "7 games a side at the venue",
+      "No team news"
+     ]
+    },
+    {
+     "n": "5",
+     "kickoff": "20:45",
+     "home": "RAAL La Louvière",
+     "away": "Beveren",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.8,
+     "est": 55.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "11 of their 14 games at these venues went over 2.5; La Louvière's last two finished 2-2 and 3-3.",
+      "Beveren concede 2.6 a game away; goals-based figure 64%."
+     ],
+     "against": "the pulled model is 11 points above the fair price, which is a warning sign; Beveren have scored in only 2 of 7 away games; xG over all games is 56%, level with break-even.",
+     "stats": {
+      "homeXg": 1.83,
+      "homeXga": 1.88,
+      "awayXg": 0.96,
+      "awayXga": 2.33,
+      "leagueHome": 1.83,
+      "leagueAway": 1.39,
+      "model": 74.0,
+      "modelOverall": 56.0,
+      "expHome": 2.52,
+      "expAway": 1.35
+     },
+     "record": [
+      {
+       "team": "RAAL La Louvière",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": 12,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Beveren",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 5,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "RAAL La Louvière",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 15,
+       "goalsFor": 20,
+       "goalsAgainst": 32
+      },
+      {
+       "team": "Beveren",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 15,
+       "goalsFor": 18,
+       "goalsAgainst": 24
+      }
+     ],
+     "news": [
+      {
+       "team": "RAAL La Louvière",
+       "player": "Soumaré",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "RAAL La Louvière",
+       "player": "Belkheir",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Beveren",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The pulled model is 11 points above the fair price, which is a warning sign",
+      "Beveren have scored in only 2 of 7 away games",
+      "XG over all games is 56%, level with break-even"
+     ]
     }
    ],
    "rejected": [
     "Everton v Sunderland, both teams score 1.95: the stats still pass (xG 58%, goals-based 54%), but Sunderland are without striker Brobbey, Xhaka and Talbi, with Isidor and Le Fée doubtful. They average only 0.9 goals a game.",
     "Bolton v Burnley, both teams score 1.53: landing about 65% against 65.4% needed; over 2.5 is the better leg and only one is allowed per match.",
-    "RAAL La Louvière v Beveren, over 2.5 1.80: pulled model 64.5% is 11 points above the fair price, a warning sign; Beveren have scored in only 2 of 7 away games.",
-    "Kilmarnock v Rangers, both teams score 1.70: fair 53.4% is more than 5 points under the 58.8% needed; landing about 55.5%, just past the 3-point limit; no current team news.",
     "Kilmarnock v Rangers, over 2.5 1.44: goals-based 62.5% against 69.4% needed.",
-    "Avellino v Juve Stabia, Avellino win 1.79: only 7 wins in 18 games; fair 50.5% against 55.9% needed.",
-    "Leuven v Westerlo, over 2.5 1.53: goals-based 60.8% against 65.4% needed.",
-    "Barnet v Colchester, Barnet win 1.53: goals-based 60.7% against 65.4% needed.",
     "Celtic v Motherwell, both teams score 1.80: xG over all games 49% against 55.6% needed.",
     "Aston Villa v Leeds, Blackburn v Birmingham, Bradford v Stockport, Club Brugge v Charleroi, Kortrijk v Cercle, Hull v Liverpool, Newcastle v Man City (wins, over 2.5 and both teams score where priced 1.40–2.00): goals or xG well below break-even.",
     "WS Wanderers v Newcastle Jets: no current xG data.",
-    "Combo markets were not checked: their prices came from the API."
+    "Combo markets were not checked: their prices came from the API.",
+    "Kilmarnock v Rangers, both teams score 1.70: next in line as a close leg, but the slip had already passed 10x and the fair price is more than 5 points short.",
+    "Avellino v Juve Stabia, Avellino win 1.79: only 7 wins in 18 games; over 2.5 is closer to its price."
    ]
   },
   {
