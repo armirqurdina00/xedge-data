@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T11:41:58+00:00",
+ "generatedAt": "2026-12-24T11:45:08+00:00",
  "slips": [
   {
-   "id": "2026-12-27-acca-3",
+   "id": "2026-12-27-acca-4",
    "date": "2026-12-27",
    "mode": "open",
    "target": null,
@@ -11,10 +11,10 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 11.45,
-   "hitProb": 6.9,
-   "impliedProb": 8.7,
-   "landing": 8.0,
+   "totalOdds": 10.57,
+   "hitProb": 7.6,
+   "impliedProb": 9.5,
+   "landing": 8.5,
    "confidence": 60,
    "confidenceParts": [
     {
@@ -27,19 +27,19 @@
      "name": "Stats",
      "score": 25,
      "max": 30,
-     "why": "15–18 games with xG a side; the Anderlecht leg rests on 7 games at the venue"
+     "why": "15–18 games with xG a side; the two Belgian legs rest on 7 games at the venue"
     },
     {
      "name": "Team news",
      "score": 6,
      "max": 20,
-     "why": "Absences found for Modena, Palermo, Hibernian, Arezzo and Vicenza; nothing for Hearts or the Anderlecht game"
+     "why": "Absences found for Modena, Palermo, Hibernian and Gent; nothing for Hearts, Antwerp or the Anderlecht game"
     },
     {
      "name": "Sources",
      "score": 8,
      "max": 15,
-     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only; no sharp price for two legs"
+     "why": "One xG and results source (football-data.co.uk); prices from betexplorer only; no sharp price for the Hearts and Gent legs"
     },
     {
      "name": "Prices",
@@ -375,109 +375,110 @@
     },
     {
      "n": "4",
-     "kickoff": "15:00",
-     "home": "Arezzo",
-     "away": "Vicenza",
+     "kickoff": "18:30",
+     "home": "Gent",
+     "away": "Antwerp",
      "competition": "",
-     "market": "BTTS",
-     "odds": 1.95,
-     "est": 50.0,
+     "market": "O2.5",
+     "odds": 1.8,
+     "est": 53.0,
      "valueLeg": false,
      "kind": "close",
      "result": "pending",
      "score": "",
      "points": [
-      "Both teams scored in 7 of Vicenza's 9 away games; they scored in 8 of 9 and conceded in 8 of 9.",
-      "Goals-based figure 57%; xG 55% at the venue and 51% overall."
+      "10 of the 14 games at these venues went over 2.5, and 19 of 30 overall; goals-based figure 59%.",
+      "Gent have scored in all 7 home games; Antwerp have scored in 6 of 7 away and concede 2.1 a game there."
      ],
-     "against": "both attacks are modest (about 1.0 xG a game each); Arezzo failed to score in 3 of 8 at home; Vicenza have seven players missing; no sharp price.",
+     "against": "xG at the venue is only 50%; Gent concede 0.6 a game at home; Goore and Delorge are doubtful; no sharp price; 7 games a side at the venue.",
      "stats": {
-      "homeXg": 1.16,
-      "homeXga": 1.33,
-      "awayXg": 1.15,
-      "awayXga": 1.89,
-      "leagueHome": 1.5,
-      "leagueAway": 1.19,
-      "model": 55.0,
-      "modelOverall": 51.0,
-      "expHome": 1.42,
-      "expAway": 1.26
+      "homeXg": 1.27,
+      "homeXga": 0.98,
+      "awayXg": 1.5,
+      "awayXga": 2.12,
+      "leagueHome": 1.83,
+      "leagueAway": 1.39,
+      "model": 50.0,
+      "modelOverall": 56.0,
+      "expHome": 1.59,
+      "expAway": 1.1
      },
      "record": [
       {
-       "team": "Arezzo",
+       "team": "Gent",
        "games": "home",
-       "market": "BTTS",
+       "market": "O2.5",
        "hits": 4,
-       "of": 8,
-       "goalsFor": 7,
-       "goalsAgainst": 12
+       "of": 7,
+       "goalsFor": 14,
+       "goalsAgainst": 4
       },
       {
-       "team": "Vicenza",
+       "team": "Antwerp",
        "games": "away",
-       "market": "BTTS",
-       "hits": 7,
-       "of": 9,
-       "goalsFor": 12,
-       "goalsAgainst": 17
+       "market": "O2.5",
+       "hits": 6,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 15
       },
       {
-       "team": "Arezzo",
+       "team": "Gent",
        "games": "all",
-       "market": "BTTS",
+       "market": "O2.5",
        "hits": 8,
-       "of": 18,
-       "goalsFor": 15,
-       "goalsAgainst": 29
+       "of": 15,
+       "goalsFor": 25,
+       "goalsAgainst": 15
       },
       {
-       "team": "Vicenza",
+       "team": "Antwerp",
        "games": "all",
-       "market": "BTTS",
-       "hits": 13,
-       "of": 18,
-       "goalsFor": 20,
-       "goalsAgainst": 36
+       "market": "O2.5",
+       "hits": 11,
+       "of": 15,
+       "goalsFor": 23,
+       "goalsAgainst": 29
       }
      ],
      "news": [
       {
-       "team": "Arezzo",
-       "player": "Chierico",
+       "team": "Gent",
+       "player": "Burgess",
        "role": "",
        "status": "out"
       },
       {
-       "team": "Arezzo",
-       "player": "Ferrari",
-       "role": "",
-       "status": "doubtful"
-      },
-      {
-       "team": "Arezzo",
-       "player": "Iaccarino",
-       "role": "",
-       "status": "doubtful"
-      },
-      {
-       "team": "Vicenza",
-       "player": "Valoti",
-       "role": "",
-       "status": "suspended"
-      },
-      {
-       "team": "Vicenza",
-       "player": "6 others",
+       "team": "Gent",
+       "player": "Ngom",
        "role": "",
        "status": "out"
+      },
+      {
+       "team": "Gent",
+       "player": "Goore",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Gent",
+       "player": "Delorge",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Antwerp",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
       }
      ],
      "risks": [
-      "Both attacks are modest (about 1.0 xG a game each)",
-      "Arezzo failed to score in 3 of 8 at home",
-      "Vicenza have seven players missing",
-      "No sharp price"
+      "XG at the venue is only 50%",
+      "Gent concede 0.6 a game at home",
+      "Goore and Delorge are doubtful",
+      "No sharp price",
+      "7 games a side at the venue"
      ]
     }
    ],
@@ -489,12 +490,12 @@
     "Coventry v Chelsea, Cesena v Pisa, Genk v Lommel, Mechelen v Waregem, Santa Clara v Estrela (wins, over 2.5 and both teams score where priced 1.40–2.00): goals or xG well below break-even.",
     "Melbourne City v Auckland, Adelaide v Central Coast: no current xG data.",
     "Combo markets were not checked: their prices came from the API.",
-    "Manchester United v Nottingham Forest, both teams score 1.57: close enough on the numbers, but with Anderlecht it stops at 9.22 and with Arezzo at 9.46; the chosen pair reaches 10x with no fifth leg. Forest have 17 goals from about 27 xG.",
-    "Gent v Antwerp, over 2.5 1.80: also a close leg (landing about 54% against 55.6% needed), but not needed to reach 10x."
+    "Arezzo v Vicenza, both teams score 1.95: also a close leg (landing 50%), but Gent v Antwerp is likelier to land and still takes the slip past 10x.",
+    "Manchester United v Nottingham Forest, both teams score 1.57: close enough on the numbers, but it would need a fifth leg or a longer price beside it to reach 10x. Forest have 17 goals from about 27 xG."
    ]
   },
   {
-   "id": "2026-12-26-acca-4",
+   "id": "2026-12-26-acca-5",
    "date": "2026-12-26",
    "mode": "open",
    "target": null,
@@ -503,9 +504,9 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 12.67,
-   "hitProb": 6.2,
-   "impliedProb": 7.9,
+   "totalOdds": 11.96,
+   "hitProb": 6.4,
+   "impliedProb": 8.4,
    "landing": 7.0,
    "confidence": 60,
    "confidenceParts": [
@@ -756,18 +757,18 @@
      "home": "Avellino",
      "away": "Juve Stabia",
      "competition": "",
-     "market": "O2.5",
-     "odds": 1.8,
-     "est": 53.0,
+     "market": "BTTS",
+     "odds": 1.7,
+     "est": 54.0,
      "valueLeg": false,
      "kind": "close",
      "result": "pending",
      "score": "",
      "points": [
-      "Avellino's home games average 3.3 goals and they score 2.2 a game there; goals-based figure 59%.",
-      "Avellino's home xG over the last six is 2.38 a game."
+      "Both teams scored in 12 of the 18 games at these venues and 23 of 36 overall; goals-based figure 58%.",
+      "Avellino scored in 8 of 9 at home, Juve Stabia in 7 of 9 away."
      ],
-     "against": "only 17 of the two sides' 36 games went over 2.5; xG over all games is 52%; no reliable team news.",
+     "against": "nearly 5 points short of break-even, at the edge of the limit; xG over all games is 52%; no sharp price; no reliable team news.",
      "stats": {
       "homeXg": 2.03,
       "homeXga": 1.04,
@@ -775,7 +776,7 @@
       "awayXga": 1.56,
       "leagueHome": 1.5,
       "leagueAway": 1.19,
-      "model": 60.0,
+      "model": 56.0,
       "modelOverall": 52.0,
       "expHome": 2.06,
       "expAway": 1.03
@@ -784,8 +785,8 @@
       {
        "team": "Avellino",
        "games": "home",
-       "market": "O2.5",
-       "hits": 5,
+       "market": "BTTS",
+       "hits": 6,
        "of": 9,
        "goalsFor": 20,
        "goalsAgainst": 10
@@ -793,8 +794,8 @@
       {
        "team": "Juve Stabia",
        "games": "away",
-       "market": "O2.5",
-       "hits": 4,
+       "market": "BTTS",
+       "hits": 6,
        "of": 9,
        "goalsFor": 11,
        "goalsAgainst": 14
@@ -802,8 +803,8 @@
       {
        "team": "Avellino",
        "games": "all",
-       "market": "O2.5",
-       "hits": 7,
+       "market": "BTTS",
+       "hits": 12,
        "of": 18,
        "goalsFor": 28,
        "goalsAgainst": 20
@@ -811,8 +812,8 @@
       {
        "team": "Juve Stabia",
        "games": "all",
-       "market": "O2.5",
-       "hits": 10,
+       "market": "BTTS",
+       "hits": 11,
        "of": 18,
        "goalsFor": 22,
        "goalsAgainst": 26
@@ -833,8 +834,9 @@
       }
      ],
      "risks": [
-      "Only 17 of the two sides' 36 games went over 2.5",
+      "Nearly 5 points short of break-even, at the edge of the limit",
       "XG over all games is 52%",
+      "No sharp price",
       "No reliable team news"
      ]
     },
@@ -1031,7 +1033,10 @@
     "WS Wanderers v Newcastle Jets: no current xG data.",
     "Combo markets were not checked: their prices came from the API.",
     "Kilmarnock v Rangers, both teams score 1.70: next in line as a close leg, but the slip had already passed 10x and the fair price is more than 5 points short.",
-    "Avellino v Juve Stabia, Avellino win 1.79: only 7 wins in 18 games; over 2.5 is closer to its price."
+    "Avellino v Juve Stabia, Avellino win 1.79: only 7 wins in 18 games; over 2.5 is closer to its price.",
+    "Avellino v Juve Stabia, over 2.5 1.80: closer to its price, but the slip still reaches 10x with both teams to score, which is likelier to land.",
+    "RAAL La Louvière v Beveren, both teams score 1.70: Beveren have scored in only 2 of 7 away games.",
+    "Kortrijk v Cercle, both teams score 1.62: Kortrijk have scored in only 4 of 7 home games, 4 goals in all."
    ]
   },
   {
