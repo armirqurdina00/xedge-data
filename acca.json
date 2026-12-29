@@ -1,6 +1,476 @@
 {
- "generatedAt": "2026-12-24T11:46:32+00:00",
+ "generatedAt": "2026-12-29T08:34:24+00:00",
  "slips": [
+  {
+   "id": "2026-12-29-acca",
+   "date": "2026-12-29",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 10.59,
+   "hitProb": 7.4,
+   "impliedProb": 9.4,
+   "landing": 9.0,
+   "confidence": 70,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "41 matches with current xG and a Bet365 price"
+    },
+    {
+     "name": "Stats",
+     "score": 28,
+     "max": 30,
+     "why": "20–21 games with xG a side, 9–10 at the venue; data up to 26 December"
+    },
+    {
+     "name": "Team news",
+     "score": 6,
+     "max": 20,
+     "why": "Injury news for three matches; nothing current for Accrington v Rotherham"
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG and results source (football-data.co.uk); team news partly conflicts"
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand from betexplorer, about 11 hours before kick-off"
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "20:45",
+     "home": "Stockport County",
+     "away": "Huddersfield",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.8,
+     "est": 55.5,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 55.5%.",
+      "The top two in League One, both averaging about 2 goals and 2 xG a game at this venue split",
+      "Close, not solid: the overall xG figure is only 49%"
+     ],
+     "against": "a top-of-the-table game can be tight; Stockport's last six averaged 1.16 xG",
+     "stats": {
+      "homeXg": 1.98,
+      "homeXga": 0.99,
+      "awayXg": 2.05,
+      "awayXga": 1.02,
+      "leagueHome": 1.48,
+      "leagueAway": 1.27,
+      "model": 56.0,
+      "modelOverall": 49.0,
+      "expHome": 1.37,
+      "expAway": 1.56
+     },
+     "record": [
+      {
+       "team": "Stockport County",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 10,
+       "goalsFor": 22,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Huddersfield",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 19,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Stockport County",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 10,
+       "of": 21,
+       "goalsFor": 40,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Huddersfield",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 20,
+       "goalsFor": 38,
+       "goalsAgainst": 19
+      }
+     ],
+     "news": [
+      {
+       "team": "Stockport County",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Huddersfield",
+       "player": "Balker",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Huddersfield",
+       "player": "McGuane",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Huddersfield",
+       "player": "Kasumu",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Huddersfield",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "A top-of-the-table game can be tight",
+      "Stockport's last six averaged 1.16 xG"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "20:45",
+     "home": "Accrington",
+     "away": "Rotherham",
+     "competition": "",
+     "market": "W1",
+     "odds": 2.0,
+     "est": 49.5,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 49.5%.",
+      "Rotherham are bottom, with 1 win in 10 away and 6 goals scored"
+     ],
+     "against": "Accrington have won only 6 of 21 and lost 3-0 on Boxing Day; no current team news",
+     "stats": {
+      "homeXg": 1.56,
+      "homeXga": 0.8,
+      "awayXg": 1.05,
+      "awayXga": 1.3,
+      "leagueHome": 1.58,
+      "leagueAway": 1.13,
+      "model": 52.0,
+      "modelOverall": 52.0,
+      "expHome": 1.38,
+      "expAway": 0.73
+     },
+     "record": [
+      {
+       "team": "Accrington",
+       "games": "home",
+       "market": "W1",
+       "hits": 4,
+       "of": 10,
+       "goalsFor": 17,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Rotherham",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 10,
+       "goalsFor": 6,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Accrington",
+       "games": "all",
+       "market": "W1",
+       "hits": 6,
+       "of": 21,
+       "goalsFor": 32,
+       "goalsAgainst": 29
+      },
+      {
+       "team": "Rotherham",
+       "games": "all",
+       "market": "W2",
+       "hits": 3,
+       "of": 20,
+       "goalsFor": 26,
+       "goalsAgainst": 36
+      }
+     ],
+     "news": [
+      {
+       "team": "Accrington",
+       "player": "Love",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Rotherham",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Accrington have won only 6 of 21 and lost 3-0 on Boxing Day",
+      "No current team news"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "20:45",
+     "home": "Grimsby",
+     "away": "Oldham",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.73,
+     "est": 57.0,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 57%.",
+      "Grimsby have 2.03 xG a game at home; Oldham have 5 goals in 10 away"
+     ],
+     "against": "Foulkes suspended; Grimsby have drawn often, and Oldham's last six show only 0.83 xG conceded a game",
+     "stats": {
+      "homeXg": 2.03,
+      "homeXga": 0.75,
+      "awayXg": 1.14,
+      "awayXga": 1.47,
+      "leagueHome": 1.58,
+      "leagueAway": 1.13,
+      "model": 68.0,
+      "modelOverall": 63.0,
+      "expHome": 2.03,
+      "expAway": 0.74
+     },
+     "record": [
+      {
+       "team": "Grimsby",
+       "games": "home",
+       "market": "W1",
+       "hits": 5,
+       "of": 10,
+       "goalsFor": 16,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Oldham",
+       "games": "away",
+       "market": "W2",
+       "hits": 1,
+       "of": 10,
+       "goalsFor": 5,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Grimsby",
+       "games": "all",
+       "market": "W1",
+       "hits": 8,
+       "of": 21,
+       "goalsFor": 35,
+       "goalsAgainst": 25
+      },
+      {
+       "team": "Oldham",
+       "games": "all",
+       "market": "W2",
+       "hits": 6,
+       "of": 21,
+       "goalsFor": 25,
+       "goalsAgainst": 29
+      }
+     ],
+     "news": [
+      {
+       "team": "Grimsby",
+       "player": "Foulkes",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Oldham",
+       "player": "",
+       "role": "",
+       "status": "no confirmed absentees"
+      }
+     ],
+     "risks": [
+      "Foulkes suspended",
+      "Grimsby have drawn often, and Oldham's last six show only 0.83 xG conceded a game"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "20:45",
+     "home": "Bromley",
+     "away": "Oxford Utd",
+     "competition": "",
+     "market": "W2",
+     "odds": 1.7,
+     "est": 56.0,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 56%.",
+      "Bromley are bottom, with 1 win in 9 at home and a 5-19 goal record there; they lost 5-0 on Boxing Day"
+     ],
+     "against": "Oxford's head coach is linked with Bristol City; they lost 2-0 at home last time",
+     "stats": {
+      "homeXg": 0.67,
+      "homeXga": 1.48,
+      "awayXg": 1.44,
+      "awayXga": 1.72,
+      "leagueHome": 1.48,
+      "leagueAway": 1.27,
+      "model": 58.0,
+      "modelOverall": 60.0,
+      "expHome": 0.78,
+      "expAway": 1.64
+     },
+     "record": [
+      {
+       "team": "Bromley",
+       "games": "home",
+       "market": "W1",
+       "hits": 1,
+       "of": 9,
+       "goalsFor": 5,
+       "goalsAgainst": 19
+      },
+      {
+       "team": "Oxford Utd",
+       "games": "away",
+       "market": "W2",
+       "hits": 4,
+       "of": 10,
+       "goalsFor": 15,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Bromley",
+       "games": "all",
+       "market": "W1",
+       "hits": 3,
+       "of": 20,
+       "goalsFor": 18,
+       "goalsAgainst": 46
+      },
+      {
+       "team": "Oxford Utd",
+       "games": "all",
+       "market": "W2",
+       "hits": 11,
+       "of": 21,
+       "goalsFor": 35,
+       "goalsAgainst": 22
+      }
+     ],
+     "news": [
+      {
+       "team": "Bromley",
+       "player": "Charles",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Bromley",
+       "player": "Jackson",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Bromley",
+       "player": "Patten",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Bromley",
+       "player": "Reece Oxford",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Bromley",
+       "player": "Watson",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Oxford Utd",
+       "player": "McDonnell",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Oxford Utd",
+       "player": "Helik",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Oxford Utd",
+       "player": "Dembele",
+       "role": "winger",
+       "status": "out"
+      },
+      {
+       "team": "Oxford Utd",
+       "player": "Kioso",
+       "role": "defender",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Oxford's head coach is linked with Bristol City",
+      "They lost 2-0 at home last time"
+     ]
+    }
+   ],
+   "rejected": [
+    "Port Vale v Bristol Rovers W1 (1.75): Lynch injured and three other forwards already out",
+    "Burnley v Lincoln O2.5 (1.91): Draper suspended, Melia and Wheatley out, Burnley forwards missing too",
+    "Sheffield Wed v Mansfield O2.5 (1.67): Oates out, McGoldrick doubtful",
+    "Southampton v West Ham O2.5 (1.57, solid): passes, but the best 10x slip with it needs Birmingham to win and lands no more often",
+    "Stockport v Huddersfield BTTS (1.67): passes, one leg per match",
+    "Birmingham v Cardiff W1 (1.85), Middlesbrough v Bolton O2.5 (1.50), Benfica v Sporting O2.5 (1.57), West Brom v Preston BTTS (1.91), Wrexham v Blackburn W1 (1.75): close legs, further from break-even",
+    "Four matches in Israel and one in Australia: no current xG"
+   ]
+  },
   {
    "id": "2026-12-27-acca",
    "date": "2026-12-27",
