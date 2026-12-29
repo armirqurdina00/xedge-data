@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T08:34:24+00:00",
+ "generatedAt": "2026-12-29T09:44:52+00:00",
  "slips": [
   {
-   "id": "2026-12-29-acca",
+   "id": "2026-12-29-acca-2",
    "date": "2026-12-29",
    "mode": "open",
    "target": null,
@@ -11,10 +11,10 @@
    "bookmaker": "Bet365",
    "timezone": "",
    "status": "pending",
-   "totalOdds": 10.59,
-   "hitProb": 7.4,
-   "impliedProb": 9.4,
-   "landing": 9.0,
+   "totalOdds": 10.05,
+   "hitProb": 7.8,
+   "impliedProb": 10.0,
+   "landing": 9.5,
    "confidence": 70,
    "confidenceParts": [
     {
@@ -45,7 +45,7 @@
      "name": "Prices",
      "score": 3,
      "max": 10,
-     "why": "Read second-hand from betexplorer, about 11 hours before kick-off"
+     "why": "Read second-hand from betexplorer, about 10 hours before kick-off"
     }
    ],
    "whyTotal": "",
@@ -58,16 +58,16 @@
      "away": "Huddersfield",
      "competition": "",
      "market": "O2.5",
-     "odds": 1.8,
+     "odds": 1.85,
      "est": 55.5,
      "valueLeg": false,
-     "kind": "close",
+     "kind": "value",
      "result": "pending",
      "score": "",
      "points": [
       "Landing 55.5%.",
       "The top two in League One, both averaging about 2 goals and 2 xG a game at this venue split",
-      "Close, not solid: the overall xG figure is only 49%"
+      "Above break-even at 1.85 (54.1%), but the overall xG figure is only 49%"
      ],
      "against": "a top-of-the-table game can be tight; Stockport's last six averaged 1.16 xG",
      "stats": {
@@ -333,131 +333,125 @@
     },
     {
      "n": "4",
-     "kickoff": "20:45",
-     "home": "Bromley",
-     "away": "Oxford Utd",
+     "kickoff": "21:15",
+     "home": "Southampton",
+     "away": "West Ham",
      "competition": "",
-     "market": "W2",
-     "odds": 1.7,
-     "est": 56.0,
+     "market": "O2.5",
+     "odds": 1.57,
+     "est": 61.5,
      "valueLeg": false,
      "kind": "solid",
      "result": "pending",
      "score": "",
      "points": [
-      "Landing 56%.",
-      "Bromley are bottom, with 1 win in 9 at home and a 5-19 goal record there; they lost 5-0 on Boxing Day"
+      "Landing 61.5%.",
+      "Southampton have 28 goals in 11 at home; West Ham have 22 in 11 away"
      ],
-     "against": "Oxford's head coach is linked with Bristol City; they lost 2-0 at home last time",
+     "against": "Bowen and Solomon may miss out for West Ham; each side has gone over in 12 of 23",
      "stats": {
-      "homeXg": 0.67,
-      "homeXga": 1.48,
-      "awayXg": 1.44,
-      "awayXga": 1.72,
-      "leagueHome": 1.48,
-      "leagueAway": 1.27,
-      "model": 58.0,
-      "modelOverall": 60.0,
-      "expHome": 0.78,
+      "homeXg": 2.24,
+      "homeXga": 1.26,
+      "awayXg": 1.71,
+      "awayXga": 1.32,
+      "leagueHome": 1.59,
+      "leagueAway": 1.25,
+      "model": 68.0,
+      "modelOverall": 67.0,
+      "expHome": 1.85,
       "expAway": 1.64
      },
      "record": [
       {
-       "team": "Bromley",
+       "team": "Southampton",
        "games": "home",
-       "market": "W1",
-       "hits": 1,
-       "of": 9,
-       "goalsFor": 5,
-       "goalsAgainst": 19
+       "market": "O2.5",
+       "hits": 6,
+       "of": 11,
+       "goalsFor": 28,
+       "goalsAgainst": 8
       },
       {
-       "team": "Oxford Utd",
+       "team": "West Ham",
        "games": "away",
-       "market": "W2",
-       "hits": 4,
-       "of": 10,
-       "goalsFor": 15,
-       "goalsAgainst": 11
+       "market": "O2.5",
+       "hits": 6,
+       "of": 11,
+       "goalsFor": 22,
+       "goalsAgainst": 14
       },
       {
-       "team": "Bromley",
+       "team": "Southampton",
        "games": "all",
-       "market": "W1",
-       "hits": 3,
-       "of": 20,
-       "goalsFor": 18,
-       "goalsAgainst": 46
+       "market": "O2.5",
+       "hits": 12,
+       "of": 23,
+       "goalsFor": 41,
+       "goalsAgainst": 29
       },
       {
-       "team": "Oxford Utd",
+       "team": "West Ham",
        "games": "all",
-       "market": "W2",
-       "hits": 11,
-       "of": 21,
-       "goalsFor": 35,
-       "goalsAgainst": 22
+       "market": "O2.5",
+       "hits": 12,
+       "of": 23,
+       "goalsFor": 45,
+       "goalsAgainst": 29
       }
      ],
      "news": [
       {
-       "team": "Bromley",
-       "player": "Charles",
-       "role": "",
+       "team": "Southampton",
+       "player": "Welington",
+       "role": "full-back",
        "status": "out"
       },
       {
-       "team": "Bromley",
-       "player": "Jackson",
-       "role": "",
+       "team": "Southampton",
+       "player": "Bree",
+       "role": "full-back",
        "status": "out"
       },
       {
-       "team": "Bromley",
-       "player": "Patten",
-       "role": "",
+       "team": "Southampton",
+       "player": "Downes",
+       "role": "midfielder",
        "status": "out"
       },
       {
-       "team": "Bromley",
-       "player": "Reece Oxford",
-       "role": "defender",
+       "team": "West Ham",
+       "player": "Bowen",
+       "role": "forward",
        "status": "doubtful"
       },
       {
-       "team": "Bromley",
-       "player": "Watson",
-       "role": "defender",
-       "status": "doubtful"
-      },
-      {
-       "team": "Oxford Utd",
-       "player": "McDonnell",
-       "role": "",
-       "status": "out"
-      },
-      {
-       "team": "Oxford Utd",
-       "player": "Helik",
-       "role": "defender",
-       "status": "out"
-      },
-      {
-       "team": "Oxford Utd",
-       "player": "Dembele",
+       "team": "West Ham",
+       "player": "Solomon",
        "role": "winger",
+       "status": "doubtful"
+      },
+      {
+       "team": "West Ham",
+       "player": "Areola",
+       "role": "goalkeeper",
+       "status": "doubtful"
+      },
+      {
+       "team": "West Ham",
+       "player": "Lamadrid",
+       "role": "",
        "status": "out"
       },
       {
-       "team": "Oxford Utd",
-       "player": "Kioso",
-       "role": "defender",
+       "team": "West Ham",
+       "player": "3 others",
+       "role": "",
        "status": "doubtful"
       }
      ],
      "risks": [
-      "Oxford's head coach is linked with Bristol City",
-      "They lost 2-0 at home last time"
+      "Bowen and Solomon may miss out for West Ham",
+      "Each side has gone over in 12 of 23"
      ]
     }
    ],
@@ -465,7 +459,7 @@
     "Port Vale v Bristol Rovers W1 (1.75): Lynch injured and three other forwards already out",
     "Burnley v Lincoln O2.5 (1.91): Draper suspended, Melia and Wheatley out, Burnley forwards missing too",
     "Sheffield Wed v Mansfield O2.5 (1.67): Oates out, McGoldrick doubtful",
-    "Southampton v West Ham O2.5 (1.57, solid): passes, but the best 10x slip with it needs Birmingham to win and lands no more often",
+    "Bromley v Oxford Utd, Oxford win (1.67, solid): passes, but the slip with it lands less often",
     "Stockport v Huddersfield BTTS (1.67): passes, one leg per match",
     "Birmingham v Cardiff W1 (1.85), Middlesbrough v Bolton O2.5 (1.50), Benfica v Sporting O2.5 (1.57), West Brom v Preston BTTS (1.91), Wrexham v Blackburn W1 (1.75): close legs, further from break-even",
     "Four matches in Israel and one in Australia: no current xG"
