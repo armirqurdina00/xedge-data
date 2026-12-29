@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:44:52+00:00",
+ "generatedAt": "2026-12-29T09:45:00+00:00",
  "slips": [
   {
    "id": "2026-12-29-acca-2",
@@ -59,13 +59,13 @@
      "competition": "",
      "market": "O2.5",
      "odds": 1.85,
-     "est": 55.5,
+     "est": 55.0,
      "valueLeg": false,
      "kind": "value",
      "result": "pending",
      "score": "",
      "points": [
-      "Landing 55.5%.",
+      "Landing 55%.",
       "The top two in League One, both averaging about 2 goals and 2 xG a game at this venue split",
       "Above break-even at 1.85 (54.1%), but the overall xG figure is only 49%"
      ],
