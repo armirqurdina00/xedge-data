@@ -1,6 +1,1489 @@
 {
- "generatedAt": "2026-12-29T09:49:43+00:00",
+ "generatedAt": "2027-01-01T23:09:07+00:00",
  "slips": [
+  {
+   "id": "2027-01-04-acca",
+   "date": "2027-01-04",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 10.38,
+   "hitProb": 7.8,
+   "impliedProb": 9.6,
+   "landing": 9.5,
+   "confidence": 49,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 12,
+     "max": 25,
+     "why": "Only 7 matches with current xG and a Bet365 price"
+    },
+    {
+     "name": "Stats",
+     "score": 22,
+     "max": 30,
+     "why": "15–19 league games a side; Ligue 2 venue samples are 7 games"
+    },
+    {
+     "name": "Team news",
+     "score": 4,
+     "max": 20,
+     "why": "Good for Betis v Alaves, partial for Reims and Metz, nothing current for Eldense v Ceuta"
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG and results source; team news from search summaries"
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand from betexplorer almost three days before kick-off"
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "20:45",
+     "home": "Reims",
+     "away": "Laval",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.73,
+     "est": 58.8,
+     "valueLeg": false,
+     "kind": "value",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 58.8%, break-even 57.8%.",
+      "The goals figure and venue xG are both well above break-even"
+     ],
+     "against": "the overall xG figure is 54%; landed in 4 of 7 for both at this venue split; no news on Laval",
+     "stats": {
+      "homeXg": 1.41,
+      "homeXga": 1.48,
+      "awayXg": 1.49,
+      "awayXga": 1.65,
+      "leagueHome": 1.4,
+      "leagueAway": 1.33,
+      "model": 67.0,
+      "modelOverall": 54.0,
+      "expHome": 1.67,
+      "expAway": 1.79
+     },
+     "record": [
+      {
+       "team": "Reims",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 15,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Laval",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 9,
+       "goalsAgainst": 16
+      },
+      {
+       "team": "Reims",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 8,
+       "of": 15,
+       "goalsFor": 27,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Laval",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 15,
+       "goalsFor": 20,
+       "goalsAgainst": 30
+      }
+     ],
+     "news": [
+      {
+       "team": "Reims",
+       "player": "one Danish international",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Laval",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "The overall xG figure is 54%",
+      "Landed in 4 of 7 for both at this venue split",
+      "No news on Laval"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "20:45",
+     "home": "Metz",
+     "away": "Nancy",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.95,
+     "est": 51.2,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 51.2%, break-even 51.3%.",
+      "7 of Metz's 8 home games went over 2.5"
+     ],
+     "against": "only 4 of Nancy's 15 games did; a derby can be tight",
+     "stats": {
+      "homeXg": 1.63,
+      "homeXga": 1.53,
+      "awayXg": 1.37,
+      "awayXga": 0.87,
+      "leagueHome": 1.4,
+      "leagueAway": 1.33,
+      "model": 51.0,
+      "modelOverall": 48.0,
+      "expHome": 1.02,
+      "expAway": 1.7
+     },
+     "record": [
+      {
+       "team": "Metz",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 8,
+       "goalsFor": 16,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Nancy",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 7,
+       "goalsFor": 11,
+       "goalsAgainst": 6
+      },
+      {
+       "team": "Metz",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 10,
+       "of": 15,
+       "goalsFor": 26,
+       "goalsAgainst": 22
+      },
+      {
+       "team": "Nancy",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 15,
+       "goalsFor": 19,
+       "goalsAgainst": 10
+      }
+     ],
+     "news": [
+      {
+       "team": "Metz",
+       "player": "Nampalys Mendy",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Metz",
+       "player": "Duarte",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Metz",
+       "player": "Mangondo",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Nancy",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "Only 4 of Nancy's 15 games did",
+      "A derby can be tight"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "21:00",
+     "home": "Eldense",
+     "away": "Ceuta",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.9,
+     "est": 54.0,
+     "valueLeg": false,
+     "kind": "value",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 54.0%, break-even 52.6%.",
+      "6 of 9 for Eldense at home and 7 of 9 for Ceuta away"
+     ],
+     "against": "no current team news for either side; the two sources for Segunda xG differ",
+     "stats": {
+      "homeXg": 1.69,
+      "homeXga": 0.98,
+      "awayXg": 1.13,
+      "awayXga": 1.86,
+      "leagueHome": 1.54,
+      "leagueAway": 1.13,
+      "model": 59.0,
+      "modelOverall": 58.0,
+      "expHome": 2.1,
+      "expAway": 0.97
+     },
+     "record": [
+      {
+       "team": "Eldense",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 15,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Ceuta",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 9,
+       "goalsFor": 8,
+       "goalsAgainst": 26
+      },
+      {
+       "team": "Eldense",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 19,
+       "goalsFor": 23,
+       "goalsAgainst": 27
+      },
+      {
+       "team": "Ceuta",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 16,
+       "goalsAgainst": 43
+      }
+     ],
+     "news": [
+      {
+       "team": "Eldense",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Ceuta",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      }
+     ],
+     "risks": [
+      "No current team news for either side",
+      "The two sources for Segunda xG differ"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "21:00",
+     "home": "Betis",
+     "away": "Alaves",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.62,
+     "est": 58.9,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 58.9%, break-even 61.7%.",
+      "11 of Alaves' 17 games and 10 of Betis' 17 had both teams scoring"
+     ],
+     "against": "Antony out for Betis, Rebbach suspended for Alaves; 4 of 8 at Betis",
+     "stats": {
+      "homeXg": 1.66,
+      "homeXga": 1.73,
+      "awayXg": 1.27,
+      "awayXga": 1.73,
+      "leagueHome": 1.62,
+      "leagueAway": 1.42,
+      "model": 66.0,
+      "modelOverall": 66.0,
+      "expHome": 1.75,
+      "expAway": 1.62
+     },
+     "record": [
+      {
+       "team": "Betis",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 13,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Alaves",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 9,
+       "goalsAgainst": 15
+      },
+      {
+       "team": "Betis",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 10,
+       "of": 17,
+       "goalsFor": 29,
+       "goalsAgainst": 25
+      },
+      {
+       "team": "Alaves",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 11,
+       "of": 17,
+       "goalsFor": 27,
+       "goalsAgainst": 24
+      }
+     ],
+     "news": [
+      {
+       "team": "Betis",
+       "player": "Antony",
+       "role": "winger",
+       "status": "out"
+      },
+      {
+       "team": "Betis",
+       "player": "Ceballos",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Betis",
+       "player": "Bellerín",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Alaves",
+       "player": "Rebbach",
+       "role": "winger",
+       "status": "suspended"
+      },
+      {
+       "team": "Alaves",
+       "player": "Garcés",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Alaves",
+       "player": "Novoa",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Alaves",
+       "player": "Mikel Rodríguez",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Antony out for Betis, Rebbach suspended for Alaves",
+      "4 of 8 at Betis"
+     ]
+    }
+   ],
+   "rejected": [
+    "Reims v Laval BTTS (1.67): solid; a slip with it in place of over 2.5 rates 0.13 points higher, but the rules keep the value leg, and one leg per match",
+    "Betis v Alaves O2.5 (1.67), Leganes v Celta Vigo B O2.5 (1.75) and BTTS (1.67), Annecy v St Etienne O2.5 (1.70): close legs, not needed",
+    "Eldense v Ceuta BTTS (1.83) and W1 (1.62): solid, one leg per match",
+    "Hapoel Tel Aviv v Maccabi Tel Aviv: no current xG"
+   ]
+  },
+  {
+   "id": "2027-01-03-acca",
+   "date": "2027-01-03",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 10.26,
+   "hitProb": 8.1,
+   "impliedProb": 9.7,
+   "landing": 8.5,
+   "confidence": 68,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "25 matches with current xG and a Bet365 price"
+    },
+    {
+     "name": "Stats",
+     "score": 22,
+     "max": 30,
+     "why": "16–21 league games a side; Serie A venue samples are 7–8 games"
+    },
+    {
+     "name": "Team news",
+     "score": 10,
+     "max": 20,
+     "why": "Predicted lineups for the Serie A matches; injuries or suspensions only for the other two"
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG and results source; team news from search summaries"
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand from betexplorer about a day and a half before kick-off"
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "14:00",
+     "home": "Cordoba",
+     "away": "Andorra",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.86,
+     "est": 51.0,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 51.0%, break-even 53.8%.",
+      "Cordoba have won 6 of 9 at home; Andorra have won 2 of 9 away"
+     ],
+     "against": "Andorra had a very strong December; the overall xG figure is only 48%; Budesca suspended",
+     "stats": {
+      "homeXg": 2.12,
+      "homeXga": 1.17,
+      "awayXg": 0.98,
+      "awayXga": 1.51,
+      "leagueHome": 1.54,
+      "leagueAway": 1.13,
+      "model": 63.0,
+      "modelOverall": 48.0,
+      "expHome": 2.13,
+      "expAway": 1.01
+     },
+     "record": [
+      {
+       "team": "Cordoba",
+       "games": "home",
+       "market": "W1",
+       "hits": 6,
+       "of": 9,
+       "goalsFor": 19,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Andorra",
+       "games": "away",
+       "market": "W2",
+       "hits": 2,
+       "of": 9,
+       "goalsFor": 11,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Cordoba",
+       "games": "all",
+       "market": "W1",
+       "hits": 9,
+       "of": 19,
+       "goalsFor": 38,
+       "goalsAgainst": 33
+      },
+      {
+       "team": "Andorra",
+       "games": "all",
+       "market": "W2",
+       "hits": 7,
+       "of": 19,
+       "goalsFor": 25,
+       "goalsAgainst": 32
+      }
+     ],
+     "news": [
+      {
+       "team": "Cordoba",
+       "player": "Budesca",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Cordoba",
+       "player": "Jacobo Martí",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Andorra",
+       "player": "Solozábal",
+       "role": "midfielder",
+       "status": "suspended"
+      },
+      {
+       "team": "Andorra",
+       "player": "Owono",
+       "role": "goalkeeper",
+       "status": "suspended"
+      },
+      {
+       "team": "Andorra",
+       "player": "Le Normand",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Andorra had a very strong December",
+      "The overall xG figure is only 48%",
+      "Budesca suspended"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "15:00",
+     "home": "Udinese",
+     "away": "Atalanta",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.67,
+     "est": 57.6,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 57.6%, break-even 59.9%.",
+      "13 of Atalanta's 16 games went over 2.5",
+      "Atalanta are without goalkeeper Carnesecchi and defender Hien"
+     ],
+     "against": "Davis is out for Udinese",
+     "stats": {
+      "homeXg": 1.23,
+      "homeXga": 2.11,
+      "awayXg": 1.33,
+      "awayXga": 1.79,
+      "leagueHome": 1.66,
+      "leagueAway": 1.45,
+      "model": 64.0,
+      "modelOverall": 67.0,
+      "expHome": 1.36,
+      "expAway": 1.92
+     },
+     "record": [
+      {
+       "team": "Udinese",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 7,
+       "goalsAgainst": 17
+      },
+      {
+       "team": "Atalanta",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Udinese",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 9,
+       "of": 16,
+       "goalsFor": 18,
+       "goalsAgainst": 33
+      },
+      {
+       "team": "Atalanta",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 13,
+       "of": 16,
+       "goalsFor": 30,
+       "goalsAgainst": 29
+      }
+     ],
+     "news": [
+      {
+       "team": "Udinese",
+       "player": "Davis",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Udinese",
+       "player": "Bertola",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Carnesecchi",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Atalanta",
+       "player": "Hien",
+       "role": "defender",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Davis is out for Udinese"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "15:30",
+     "home": "St. Mirren",
+     "away": "Aberdeen",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 1.73,
+     "est": 59.3,
+     "valueLeg": false,
+     "kind": "value",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 59.3%, break-even 57.8%.",
+      "7 of 10 at this venue split for both sides"
+     ],
+     "against": "the overall xG figure is a little under break-even; Phillips and Mochrie doubtful",
+     "stats": {
+      "homeXg": 1.43,
+      "homeXga": 2.07,
+      "awayXg": 1.04,
+      "awayXga": 2.02,
+      "leagueHome": 1.54,
+      "leagueAway": 1.52,
+      "model": 62.0,
+      "modelOverall": 56.0,
+      "expHome": 1.71,
+      "expAway": 1.46
+     },
+     "record": [
+      {
+       "team": "St. Mirren",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 10,
+       "goalsFor": 11,
+       "goalsAgainst": 23
+      },
+      {
+       "team": "Aberdeen",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 10,
+       "goalsFor": 17,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "St. Mirren",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 12,
+       "of": 21,
+       "goalsFor": 24,
+       "goalsAgainst": 42
+      },
+      {
+       "team": "Aberdeen",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 12,
+       "of": 21,
+       "goalsFor": 26,
+       "goalsAgainst": 35
+      }
+     ],
+     "news": [
+      {
+       "team": "St. Mirren",
+       "player": "Ayunga",
+       "role": "forward",
+       "status": "out"
+      },
+      {
+       "team": "St. Mirren",
+       "player": "Baccus",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "St. Mirren",
+       "player": "Mullen",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "St. Mirren",
+       "player": "Phillips",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "St. Mirren",
+       "player": "Mochrie",
+       "role": "midfielder",
+       "status": "doubtful"
+      },
+      {
+       "team": "Aberdeen",
+       "player": "Gyamfi",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Aberdeen",
+       "player": "Mayo",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Aberdeen",
+       "player": "Lyons",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Aberdeen",
+       "player": "Ronan",
+       "role": "midfielder",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "The overall xG figure is a little under break-even",
+      "Phillips and Mochrie doubtful"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "18:00",
+     "home": "Parma",
+     "away": "Napoli",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.91,
+     "est": 48.7,
+     "valueLeg": false,
+     "kind": "close",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 48.7%, break-even 52.4%.",
+      "The weakest leg, 3.7 points short of break-even; needed to reach 10x"
+     ],
+     "against": "De Bruyne out for Napoli; landed in 7 of Parma's 16 games",
+     "stats": {
+      "homeXg": 1.09,
+      "homeXga": 1.84,
+      "awayXg": 1.54,
+      "awayXga": 1.39,
+      "leagueHome": 1.66,
+      "leagueAway": 1.45,
+      "model": 52.0,
+      "modelOverall": 46.0,
+      "expHome": 0.94,
+      "expAway": 1.94
+     },
+     "record": [
+      {
+       "team": "Parma",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 6,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Napoli",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 11,
+       "goalsAgainst": 10
+      },
+      {
+       "team": "Parma",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 7,
+       "of": 16,
+       "goalsFor": 12,
+       "goalsAgainst": 30
+      },
+      {
+       "team": "Napoli",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 8,
+       "of": 16,
+       "goalsFor": 22,
+       "goalsAgainst": 18
+      }
+     ],
+     "news": [
+      {
+       "team": "Parma",
+       "player": "Diego Carlos",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Parma",
+       "player": "Almqvist",
+       "role": "winger",
+       "status": "out"
+      },
+      {
+       "team": "Parma",
+       "player": "Britschgi",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Napoli",
+       "player": "De Bruyne",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Napoli",
+       "player": "Buongiorno",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Napoli",
+       "player": "Rrahmani",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Napoli",
+       "player": "Meret",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Napoli",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "De Bruyne out for Napoli",
+      "Landed in 7 of Parma's 16 games"
+     ]
+    }
+   ],
+   "rejected": [
+    "Bologna v Juventus BTTS (1.95): Dovbyk and Ferguson out for Bologna",
+    "Inter v Sassuolo BTTS (1.67): Berardi suspended",
+    "Racing Santander v Athletic BTTS (1.44): Vicente and Iñaki Williams suspended, Andrés Martín out",
+    "Malaga v Elche O2.5 (1.73) with Paris FC v Le Havre BTTS (1.80): a slip with these in place of Udinese and Parma rates 0.15 points higher, but it drops a solid leg for close ones, which the rules do not allow",
+    "Rangers v Celtic, Cadiz v Albacete O2.5, Lille v Strasbourg W1: close legs further from break-even; team news not checked",
+    "Four matches in Australia, India and Israel: no current xG"
+   ]
+  },
+  {
+   "id": "2027-01-02-acca",
+   "date": "2027-01-02",
+   "mode": "open",
+   "target": null,
+   "variant": "open",
+   "label": "Main slip",
+   "bookmaker": "Bet365",
+   "timezone": "",
+   "status": "pending",
+   "totalOdds": 10.08,
+   "hitProb": 8.0,
+   "impliedProb": 9.9,
+   "landing": 10.0,
+   "confidence": 68,
+   "confidenceParts": [
+    {
+     "name": "Choice of games",
+     "score": 25,
+     "max": 25,
+     "why": "41 matches with current xG and a Bet365 price"
+    },
+    {
+     "name": "Stats",
+     "score": 22,
+     "max": 30,
+     "why": "14–19 league games a side; Ligue 1 venue samples are only 6–7 games"
+    },
+    {
+     "name": "Team news",
+     "score": 10,
+     "max": 20,
+     "why": "Predicted lineups and injuries for three matches; only Burgos's suspensions for Valladolid v Burgos"
+    },
+    {
+     "name": "Sources",
+     "score": 8,
+     "max": 15,
+     "why": "One xG and results source; team news from search summaries, partly conflicting"
+    },
+    {
+     "name": "Prices",
+     "score": 3,
+     "max": 10,
+     "why": "Read second-hand from betexplorer just after midnight, 13–21 hours before kick-off"
+    }
+   ],
+   "whyTotal": "",
+   "pricesNote": "",
+   "legs": [
+    {
+     "n": "1",
+     "kickoff": "13:30",
+     "home": "Brighton",
+     "away": "Manchester Utd",
+     "competition": "",
+     "market": "W1",
+     "odds": 1.8,
+     "est": 58.6,
+     "valueLeg": false,
+     "kind": "value",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 58.6%, break-even 55.6%.",
+      "United are winless in 9 away league games"
+     ],
+     "against": "United's results may be worse than their play; Brighton without Dunk and Mitoma",
+     "stats": {
+      "homeXg": 2.3,
+      "homeXga": 1.08,
+      "awayXg": 1.55,
+      "awayXga": 1.94,
+      "leagueHome": 1.51,
+      "leagueAway": 1.32,
+      "model": 70.0,
+      "modelOverall": 61.0,
+      "expHome": 2.74,
+      "expAway": 1.19
+     },
+     "record": [
+      {
+       "team": "Brighton",
+       "games": "home",
+       "market": "W1",
+       "hits": 6,
+       "of": 8,
+       "goalsFor": 21,
+       "goalsAgainst": 3
+      },
+      {
+       "team": "Manchester Utd",
+       "games": "away",
+       "market": "W2",
+       "hits": 0,
+       "of": 9,
+       "goalsFor": 8,
+       "goalsAgainst": 19
+      },
+      {
+       "team": "Brighton",
+       "games": "all",
+       "market": "W1",
+       "hits": 10,
+       "of": 18,
+       "goalsFor": 37,
+       "goalsAgainst": 12
+      },
+      {
+       "team": "Manchester Utd",
+       "games": "all",
+       "market": "W2",
+       "hits": 4,
+       "of": 18,
+       "goalsFor": 25,
+       "goalsAgainst": 35
+      }
+     ],
+     "news": [
+      {
+       "team": "Brighton",
+       "player": "Dunk",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Brighton",
+       "player": "Mitoma",
+       "role": "winger",
+       "status": "out"
+      },
+      {
+       "team": "Brighton",
+       "player": "Ferguson",
+       "role": "striker",
+       "status": "out"
+      },
+      {
+       "team": "Manchester Utd",
+       "player": "Mount",
+       "role": "midfielder",
+       "status": "out"
+      },
+      {
+       "team": "Manchester Utd",
+       "player": "Andrey Santos",
+       "role": "midfielder",
+       "status": "suspended"
+      },
+      {
+       "team": "Manchester Utd",
+       "player": "Cunha",
+       "role": "forward",
+       "status": "doubtful"
+      },
+      {
+       "team": "Manchester Utd",
+       "player": "Martinez",
+       "role": "defender",
+       "status": "doubtful"
+      },
+      {
+       "team": "Manchester Utd",
+       "player": "De Ligt",
+       "role": "defender",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "United's results may be worse than their play",
+      "Brighton without Dunk and Mitoma"
+     ]
+    },
+    {
+     "n": "2",
+     "kickoff": "18:30",
+     "home": "Valladolid",
+     "away": "Burgos CF",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.83,
+     "est": 53.6,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 53.6%, break-even 54.6%.",
+      "xG at the venue and overall, and the goals figure, are all above break-even"
+     ],
+     "against": "Burgos have three suspended; both have landed in only 4 of 8 Burgos away games; the two sources for Segunda xG differ",
+     "stats": {
+      "homeXg": 1.82,
+      "homeXga": 1.45,
+      "awayXg": 1.14,
+      "awayXga": 1.47,
+      "leagueHome": 1.54,
+      "leagueAway": 1.13,
+      "model": 64.0,
+      "modelOverall": 57.0,
+      "expHome": 1.78,
+      "expAway": 1.45
+     },
+     "record": [
+      {
+       "team": "Valladolid",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 9,
+       "goalsFor": 20,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Burgos CF",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 8,
+       "goalsFor": 7,
+       "goalsAgainst": 13
+      },
+      {
+       "team": "Valladolid",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 12,
+       "of": 19,
+       "goalsFor": 31,
+       "goalsAgainst": 27
+      },
+      {
+       "team": "Burgos CF",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 11,
+       "of": 19,
+       "goalsFor": 28,
+       "goalsAgainst": 25
+      }
+     ],
+     "news": [
+      {
+       "team": "Valladolid",
+       "player": "",
+       "role": "",
+       "status": "nothing verified"
+      },
+      {
+       "team": "Burgos CF",
+       "player": "Lisancos",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Burgos CF",
+       "player": "Galdames",
+       "role": "",
+       "status": "suspended"
+      },
+      {
+       "team": "Burgos CF",
+       "player": "Vencedor",
+       "role": "",
+       "status": "suspended"
+      }
+     ],
+     "risks": [
+      "Burgos have three suspended",
+      "Both have landed in only 4 of 8 Burgos away games",
+      "The two sources for Segunda xG differ"
+     ]
+    },
+    {
+     "n": "3",
+     "kickoff": "21:00",
+     "home": "Troyes",
+     "away": "Rennes",
+     "competition": "",
+     "market": "BTTS",
+     "odds": 1.53,
+     "est": 64.8,
+     "valueLeg": false,
+     "kind": "solid",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 64.8%, break-even 65.4%.",
+      "11 of Rennes' 14 games had both teams scoring",
+      "Rennes are without first-choice goalkeeper Samba"
+     ],
+     "against": "Ripart and Le Douaron are both doubtful for Troyes; Troyes have landed it in only 6 of 14 overall",
+     "stats": {
+      "homeXg": 1.7,
+      "homeXga": 1.41,
+      "awayXg": 1.99,
+      "awayXga": 2.61,
+      "leagueHome": 1.59,
+      "leagueAway": 1.33,
+      "model": 80.0,
+      "modelOverall": 70.0,
+      "expHome": 2.54,
+      "expAway": 2.0
+     },
+     "record": [
+      {
+       "team": "Troyes",
+       "games": "home",
+       "market": "BTTS",
+       "hits": 4,
+       "of": 7,
+       "goalsFor": 9,
+       "goalsAgainst": 14
+      },
+      {
+       "team": "Rennes",
+       "games": "away",
+       "market": "BTTS",
+       "hits": 5,
+       "of": 6,
+       "goalsFor": 10,
+       "goalsAgainst": 18
+      },
+      {
+       "team": "Troyes",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 6,
+       "of": 14,
+       "goalsFor": 13,
+       "goalsAgainst": 24
+      },
+      {
+       "team": "Rennes",
+       "games": "all",
+       "market": "BTTS",
+       "hits": 11,
+       "of": 14,
+       "goalsFor": 32,
+       "goalsAgainst": 30
+      }
+     ],
+     "news": [
+      {
+       "team": "Troyes",
+       "player": "Ripart",
+       "role": "forward",
+       "status": "doubtful"
+      },
+      {
+       "team": "Troyes",
+       "player": "Le Douaron",
+       "role": "forward",
+       "status": "doubtful"
+      },
+      {
+       "team": "Troyes",
+       "player": "3 others",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Rennes",
+       "player": "Samba",
+       "role": "goalkeeper",
+       "status": "out"
+      },
+      {
+       "team": "Rennes",
+       "player": "Merlin",
+       "role": "defender",
+       "status": "out"
+      },
+      {
+       "team": "Rennes",
+       "player": "Do Marcolino",
+       "role": "",
+       "status": "out"
+      }
+     ],
+     "risks": [
+      "Ripart and Le Douaron are both doubtful for Troyes",
+      "Troyes have landed it in only 6 of 14 overall"
+     ]
+    },
+    {
+     "n": "4",
+     "kickoff": "21:00",
+     "home": "Lorient",
+     "away": "Auxerre",
+     "competition": "",
+     "market": "O2.5",
+     "odds": 2.0,
+     "est": 50.0,
+     "valueLeg": false,
+     "kind": "value",
+     "result": "pending",
+     "score": "",
+     "points": [
+      "Landing 50.0%, break-even 50.0%.",
+      "Exactly at break-even after team news"
+     ],
+     "against": "only 3 of Lorient's 14 games went over 2.5; Bamba doubtful, Auxerre's Namaso unlikely to play",
+     "stats": {
+      "homeXg": 1.53,
+      "homeXga": 1.19,
+      "awayXg": 1.3,
+      "awayXga": 2.94,
+      "leagueHome": 1.59,
+      "leagueAway": 1.33,
+      "model": 71.0,
+      "modelOverall": 58.0,
+      "expHome": 2.57,
+      "expAway": 1.1
+     },
+     "record": [
+      {
+       "team": "Lorient",
+       "games": "home",
+       "market": "O2.5",
+       "hits": 2,
+       "of": 7,
+       "goalsFor": 8,
+       "goalsAgainst": 7
+      },
+      {
+       "team": "Auxerre",
+       "games": "away",
+       "market": "O2.5",
+       "hits": 5,
+       "of": 7,
+       "goalsFor": 10,
+       "goalsAgainst": 20
+      },
+      {
+       "team": "Lorient",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 3,
+       "of": 14,
+       "goalsFor": 14,
+       "goalsAgainst": 11
+      },
+      {
+       "team": "Auxerre",
+       "games": "all",
+       "market": "O2.5",
+       "hits": 7,
+       "of": 14,
+       "goalsFor": 16,
+       "goalsAgainst": 29
+      }
+     ],
+     "news": [
+      {
+       "team": "Lorient",
+       "player": "Balde",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Lorient",
+       "player": "Bamba",
+       "role": "forward",
+       "status": "doubtful"
+      },
+      {
+       "team": "Lorient",
+       "player": "Fadiga",
+       "role": "",
+       "status": "doubtful"
+      },
+      {
+       "team": "Auxerre",
+       "player": "Namaso",
+       "role": "forward",
+       "status": "doubtful"
+      },
+      {
+       "team": "Auxerre",
+       "player": "Fofana",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Auxerre",
+       "player": "Dioussé",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Auxerre",
+       "player": "Lamine Sy",
+       "role": "",
+       "status": "out"
+      },
+      {
+       "team": "Auxerre",
+       "player": "Diomandé",
+       "role": "defender",
+       "status": "doubtful"
+      }
+     ],
+     "risks": [
+      "Only 3 of Lorient's 14 games went over 2.5",
+      "Bamba doubtful, Auxerre's Namaso unlikely to play"
+     ]
+    }
+   ],
+   "rejected": [
+    "Troyes v Rennes O2.5 (1.62) and Fiorentina v Lazio O2.5 (1.62): value legs; the likeliest set reaching 10x does not need them",
+    "Brentford v Crystal Palace O2.5 (1.62): solid, but Mateta and Sarr are out for Palace",
+    "Brentford v Crystal Palace BTTS (1.67): Mateta and Sarr out",
+    "Monaco v Nice W1 (1.91), Toulouse v Angers BTTS (1.80), Real Sociedad v Osasuna BTTS (1.62), Eibar v Real Sociedad B BTTS (1.73): close legs, not needed",
+    "Ten matches in Australia, Israel and Saudi Arabia: no current xG"
+   ]
+  },
   {
    "id": "2026-12-29-acca-2",
    "date": "2026-12-29",
